@@ -36,7 +36,11 @@ jobs:
           $llvm = "$env:ProgramFiles\LLVM\bin"
           if (-not (Test-Path "$llvm\libclang.dll")) { throw "Missing LLVM libclang" }
           "LIBCLANG_PATH=$llvm" >> $env:GITHUB_ENV
-          rustup show active-toolchain
+          $toolchain = (Select-String -Path rust-toolchain.toml -Pattern '^channel\s*=\s*"([0-9.]+)"').Matches.Groups[1].Value
+          if (-not $toolchain) { throw "Missing Rust version in rust-toolchain.toml" }
+          rustup toolchain install "$toolchain-x86_64-pc-windows-msvc" --profile minimal --component rustfmt,clippy
+          if ($LASTEXITCODE) { throw "Rust installation failed" }
+          rustc --version
           if ($LASTEXITCODE) { throw "Unable to load the pinned Rust toolchain" }
       - name: Check the offline theme editor
         run: node KaraChat/check-studio.cjs
