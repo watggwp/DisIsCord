@@ -1,10 +1,5 @@
 name: native-client
 on:
-  push:
-    branches: [main]
-    # Docs-only PRs skip CI (no bare `**.md`: Rust compiles some Markdown in, e.g.
-    # `vendor/hpke-rs/Readme.md`). Locales run the narrow fluent.yml instead.
-    # Main pushes are unfiltered.
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
     paths-ignore:

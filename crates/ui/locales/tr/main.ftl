@@ -1766,7 +1766,7 @@ main-restoring-checking-your-saved-login = Kayıtlı giriş bilgileriniz kontrol
 # Context: restoring
 main-restoring-connecting-to-discord = Discord'a bağlanma
 # Context: restoring_screen
-main-restoring-screen-serein = Serin
+main-restoring-screen-serein = KaraChat
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = Farklı bir hesap kullanın
 # Context: restoring_screen
@@ -1797,7 +1797,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = Örnek konuşm
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = Bağımsız ve açık kaynak. Discord'a bağlı değildir.
 # Context: sign_in_screen
-main-sign-in-screen-serein = Serin
+main-sign-in-screen-serein = KaraChat
 # Context: ui
 main-ui-cancel = İptal etmek
 # Context: ui

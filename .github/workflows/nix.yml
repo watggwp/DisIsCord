@@ -1,21 +1,5 @@
 name: Nix test build
 on:
-  push:
-    branches: [main]
-    paths:
-      - "flake.*"
-      - "packaging/nix/**"
-      - ".github/workflows/nix.yml"
-      - "**/Cargo.*"
-      - "rust-toolchain.toml"
-      - "crates/**"
-      - "apps/**"
-      - "vendor/**"
-      - "packaging/**"
-      - "assets/**"
-      - "LICENSE*"
-      - "THIRD_PARTY_NOTICES.md"
-      - "README.md"
   workflow_dispatch:
 
 concurrency:

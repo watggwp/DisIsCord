@@ -256,7 +256,11 @@ pub(super) fn rail_indicator(
 		egui::vec2(4.0, height),
 	);
 	let palette = design::palette(ui);
-	let color = if selected { palette.link } else { palette.text_strong };
+	let color = if selected {
+		palette.link
+	} else {
+		palette.text_strong
+	};
 	ui.painter().rect_filled(pill, 2, color);
 }
 /// Mention badge that pops in when `count` first becomes non-zero.

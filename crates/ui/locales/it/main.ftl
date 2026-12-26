@@ -1765,7 +1765,7 @@ main-restoring-checking-your-saved-login = Controllo del login salvato
 # Context: restoring
 main-restoring-connecting-to-discord = Connessione a Discord
 # Context: restoring_screen
-main-restoring-screen-serein = Sereno
+main-restoring-screen-serein = KaraChat
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = Utilizza un account diverso
 # Context: restoring_screen
@@ -1796,7 +1796,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = Conversazioni 
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = Indipendente e open source. Non affiliato con Discord.
 # Context: sign_in_screen
-main-sign-in-screen-serein = Sereno
+main-sign-in-screen-serein = KaraChat
 # Context: ui
 main-ui-cancel = Cancellare
 # Context: ui

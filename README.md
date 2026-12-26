@@ -1,3 +1,13 @@
+# DisIsCord
+
+Personal Windows x64 build of [Serein](https://github.com/ViceVerse-cz/Serein). The app uses the KaraChat name and stores its settings separately.
+
+Open [GitHub Actions](https://github.com/watggwp/DisIsCord/actions/workflows/windows-x64.yml), select a successful run and download **DisIsCord-Windows-x64** under Artifacts. Extract the archive and run **DisIsCord.exe**. See the [theme editor and local build guide](KaraChat/README.md).
+
+The original project documentation follows. Its release links and installers are for upstream Serein.
+
+---
+
 # Serein
 
 <p align="center">
@@ -152,5 +162,3 @@ Original Serein code is dual-licensed under either:
 - **Apache License, Version 2.0** ([LICENSE-APACHE](LICENSE-APACHE))
 
 at your option. Third-party library notices, bundled font licenses (Inter, Noto Sans CJK/Arabic), and Twemoji graphics licenses are cataloged in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-#   D i s I s C o r d  
- 
