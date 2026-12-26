@@ -3,7 +3,7 @@
 language-system = System
 language-group = Język
 language-label = Język interfejsu
-language-description = Wybierz język interfejsu Serein. Treści z Discorda nie są tłumaczone.
+language-description = Wybierz język interfejsu KaraChat. Treści z Discorda nie są tłumaczone.
 section-app = Ustawienia aplikacji
 section-customization = Personalizacja
 page-account = Moje konto
@@ -24,16 +24,16 @@ page-themes = Motywy
 description-account = Konto Discord używane na tym urządzeniu.
 description-profile = Dostosuj wygląd swojego profilu na Discordzie.
 description-general = Uruchamianie aplikacji, zachowanie okien i ustawienia grafiki.
-description-network = Proxy i omijanie DPI dla własnych połączeń Sereina na tym urządzeniu.
+description-network = Proxy i omijanie DPI dla własnych połączeń KaraChata na tym urządzeniu.
 description-appearance = Motyw, kolory, efekty okien i układ.
 description-chat = Ustawienia wiadomości, multimediów, linków i przewijania.
 description-messaging-permissions = Kontroluj, kto może się z Tobą kontaktować i w jaki sposób wiadomości są filtrowane.
 description-notifications = Wybierz, jakie powiadomienia chcesz otrzymywać i jak mają się wyświetlać.
 description-registered-games = Pokazuj, w co grasz, poprawiaj wykryte gry lub dodawaj nowe.
 description-voice = Mikrofon, głośniki, kamera i przetwarzanie głosu.
-description-keybinds = Skróty klawiszowe aplikacji Serein.
-description-storage = Dane przechowywane przez Serein na tym urządzeniu.
-description-updates = Aktualizuj Serein na tym urządzeniu.
+description-keybinds = Skróty klawiszowe aplikacji KaraChat.
+description-storage = Dane przechowywane przez KaraChat na tym urządzeniu.
+description-updates = Osobista wersja KaraChat. Aby ją zaktualizować, skompiluj ponownie kod źródłowy.
 description-extensions = Zarządzaj wtyczkami społeczności.
 description-themes = Wybierz motyw utworzony przez społeczność.
 theme-maker = Kreator motywów
@@ -45,40 +45,40 @@ log-out = Wyloguj się
 unofficial = Nieoficjalna aplikacja · niezatwierdzona przez Discorda
 offline-preview = Podgląd offline · zmiany pozostają w tej sesji i nigdy nie są wysyłane.
 general-startup = Uruchamianie
-general-open-at-startup = Uruchamiaj Serein przy starcie systemu
-general-open-at-startup-description = Serein loguje się i łączy w tle.
+general-open-at-startup = Uruchamiaj KaraChat przy starcie systemu
+general-open-at-startup-description = KaraChat loguje się i łączy w tle.
 general-start-minimized = Uruchamiaj w tle
 general-start-minimized-description = Uruchamiaj aplikację w tle, bez otwierania okna.
 general-startup-unavailable = Automatyczne uruchamianie jest dostępne w systemach Windows i macOS.
 general-window = Okno
 general-hide-decorations = Bez paska tytułu
-general-hide-decorations-description = Dla kafelkowych menedżerów okien. Ukrywa wszystkie paski tytułu i obramowania, również w Serein. Przenoś, zamykaj i zmieniaj rozmiar okna za pomocą menedżera okien.
+general-hide-decorations-description = Dla kafelkowych menedżerów okien. Ukrywa wszystkie paski tytułu i obramowania, również w KaraChat. Przenoś, zamykaj i zmieniaj rozmiar okna za pomocą menedżera okien.
 general-custom-title-bar = Własny pasek tytułu
-general-custom-title-bar-description = Zastępuje systemowy pasek tytułu paskiem Serein w stylu GTK 4.
-general-hide-title-bar = Ukryj pasek tytułu Serein
+general-custom-title-bar-description = Zastępuje systemowy pasek tytułu paskiem KaraChat w stylu GTK 4.
+general-hide-title-bar = Ukryj pasek tytułu KaraChat
 general-hide-title-bar-description = Aplikacja użyje systemowego paska tytułu i przycisków okna.
-general-keep-menu-bar = Pozostaw Serein na pasku menu
-general-keep-system-tray = Pozostaw Serein w zasobniku systemowym
-general-menu-bar-description = Po zamknięciu okna Serein nadal działa na pasku menu. Aby zakończyć działanie aplikacji, wybierz odpowiednią opcję w jej menu.
-general-linux-tray-description = Po zamknięciu okna Serein nadal działa. W zasobniku możesz pokazać lub zminimalizować okno albo zamknąć aplikację.
-general-windows-tray-description = Po zamknięciu okna Serein pozostaje w obszarze powiadomień. Aby zakończyć działanie aplikacji, wybierz odpowiednią opcję w jej menu.
+general-keep-menu-bar = Pozostaw KaraChat na pasku menu
+general-keep-system-tray = Pozostaw KaraChat w zasobniku systemowym
+general-menu-bar-description = Po zamknięciu okna KaraChat nadal działa na pasku menu. Aby zakończyć działanie aplikacji, wybierz odpowiednią opcję w jej menu.
+general-linux-tray-description = Po zamknięciu okna KaraChat nadal działa. W zasobniku możesz pokazać lub zminimalizować okno albo zamknąć aplikację.
+general-windows-tray-description = Po zamknięciu okna KaraChat pozostaje w obszarze powiadomień. Aby zakończyć działanie aplikacji, wybierz odpowiednią opcję w jej menu.
 general-tray-unavailable = Zasobnik systemowy jest niedostępny na tej platformie.
 general-tray-host-lost = Utracono hosta zasobnika systemowego. Ikona wróci po uruchomieniu hosta StatusNotifier.
 general-graphics = Grafika
 general-render-with = Renderuj za pomocą
-general-gpu-restart = Zmiana zadziała po ponownym uruchomieniu Serein.
+general-gpu-restart = Zmiana zadziała po ponownym uruchomieniu KaraChat.
 general-gpu-current-prefix = Aktualnie używany układ graficzny:
 general-steady-refresh-rate = Stała częstotliwość odświeżania
-general-steady-refresh-rate-description = Gdy okno Serein jest aktywne, aplikacja odświeża obraz z częstotliwością ekranu. Pozwala to ekranom ze zmienną częstotliwością odświeżania (VRR, G-SYNC, FreeSync) utrzymać stałą częstotliwość i uniknąć migotania. Zużywa więcej energii.
+general-steady-refresh-rate-description = Gdy okno KaraChat jest aktywne, aplikacja odświeża obraz z częstotliwością ekranu. Pozwala to ekranom ze zmienną częstotliwością odświeżania (VRR, G-SYNC, FreeSync) utrzymać stałą częstotliwość i uniknąć migotania. Zużywa więcej energii.
 steady-refresh-prompt-title = Wykryto ekran G-SYNC
-steady-refresh-prompt-body = Serein odświeża obraz tylko wtedy, gdy coś się zmienia. Przez to ekran G-SYNC może migotać, gdy okno Serein jest aktywne. Stała częstotliwość odświeżania zapobiega migotaniu, bo aplikacja odświeża obraz z częstotliwością ekranu. Zużywa jednak więcej energii. Włączyć tę opcję?
+steady-refresh-prompt-body = KaraChat odświeża obraz tylko wtedy, gdy coś się zmienia. Przez to ekran G-SYNC może migotać, gdy okno KaraChat jest aktywne. Stała częstotliwość odświeżania zapobiega migotaniu, bo aplikacja odświeża obraz z częstotliwością ekranu. Zużywa jednak więcej energii. Włączyć tę opcję?
 steady-refresh-prompt-turn-on = Włącz
 steady-refresh-prompt-keep-off = Nie, dziękuję
 steady-refresh-prompt-settings = Możesz to później zmienić w ustawieniach, w sekcji { $page } > { $group }.
 gpu-automatic = Automatycznie
 gpu-high-performance = Wysoka wydajność
 gpu-power-saving = Oszczędność energii
-gpu-automatic-description = Serein wybierze układ graficzny, który może wyświetlić to okno.
+gpu-automatic-description = KaraChat wybierze układ graficzny, który może wyświetlić to okno.
 gpu-high-performance-description = Używaj dedykowanej karty graficznej, jeśli jest dostępna.
 gpu-power-saving-description = Użyj zintegrowanej grafiki, aby oszczędzać baterię.
 direct-messages = Wiadomości prywatne
@@ -236,7 +236,7 @@ account-menu-custom-status-editor-clear-after = Wyczyść po
 # Context: custom_status_editor
 account-menu-custom-status-editor-no-custom-status = Brak niestandardowego statusu
 # Context: custom_status_editor
-account-menu-custom-status-editor-serein-clears-it = Serein wyczyści status
+account-menu-custom-status-editor-serein-clears-it = KaraChat wyczyści status
 # Context: custom_status_editor
 account-menu-custom-status-editor-status-text = Treść statusu
 # Context: custom_status_editor
@@ -1122,7 +1122,7 @@ fonts-show-interface-font = Czcionka interfejsu
 # Context: show
 fonts-show-reset = Przywróć domyślne
 # Context: show
-fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = Czcionki zainstalowane na tym urządzeniu, do 32 MiB. Serein zapisuje ich kopię. Kod nadal używa czcionki o stałej szerokości znaków.
+fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = Czcionki zainstalowane na tym urządzeniu, do 32 MiB. KaraChat zapisuje ich kopię. Kod nadal używa czcionki o stałej szerokości znaków.
 # Context: show
 fonts-show-typography = Typografia
 
@@ -1636,7 +1636,7 @@ keybinds-row-reset = Przywróć domyślny
 # Context: show_voice
 keybinds-show-voice-enable-global-keybinds = Włącz globalne skróty klawiszowe
 # Context: show_voice
-keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Używaj skrótów głosowych także wtedy, gdy aktywna jest inna aplikacja. Po wyłączeniu opcji skróty działają tylko w aktywnym oknie Serein.
+keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Używaj skrótów głosowych także wtedy, gdy aktywna jest inna aplikacja. Po wyłączeniu opcji skróty działają tylko w aktywnym oknie KaraChat.
 
 ## crates/ui/src/lib.rs
 # Context: account_card
@@ -1714,7 +1714,7 @@ main-restoring-checking-your-saved-login = Sprawdzanie zapisanych danych logowan
 # Context: restoring
 main-restoring-connecting-to-discord = Łączenie z Discordem
 # Context: restoring_screen
-main-restoring-screen-serein = Serein
+main-restoring-screen-serein = KaraChat
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = Użyj innego konta
 # Context: restoring_screen
@@ -1722,7 +1722,7 @@ main-restoring-screen-welcome-back = Witaj ponownie
 # Context: sign_in_accounts
 main-sign-in-accounts-saved-accounts = Zapisane konta
 # Context: sign_in_disclosures
-main-sign-in-disclosures-about-serein = O Sereinie
+main-sign-in-disclosures-about-serein = O KaraChatie
 # Context: sign_in_disclosures
 main-sign-in-disclosures-connect-with-this-token = Połącz się za pomocą tego tokena
 # Context: sign_in_disclosures
@@ -1736,7 +1736,7 @@ main-sign-in-header-sign-in-with-your-discord-account-to-get-started = Zaloguj s
 # Context: sign_in_header
 main-sign-in-header-welcome-back = Witaj ponownie
 # Context: sign_in_header
-main-sign-in-header-welcome-to-serein = Witamy w Sereinie
+main-sign-in-header-welcome-to-serein = Witamy w KaraChatie
 # Context: sign_in_preview
 main-sign-in-status-copy-failure-details = Kopiuj szczegóły błędu
 main-sign-in-preview-explore-the-offline-preview = Wypróbuj podgląd offline
@@ -1745,7 +1745,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = Przykładowe r
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = Niezależna aplikacja open source · Niepowiązana z Discordem
 # Context: sign_in_screen
-main-sign-in-screen-serein = Serein
+main-sign-in-screen-serein = KaraChat
 # Context: ui
 main-ui-cancel = Anuluj
 # Context: ui
@@ -2394,13 +2394,13 @@ screen-body-refresh = Odśwież
 # Context: body
 screen-body-screen-or-window = Ekran lub okno
 # Context: body
-screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Udostępniaj dźwięk z Maca razem z obrazem. Dźwięk rozmowy z Serein nie jest udostępniany.
+screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Udostępniaj dźwięk z Maca razem z obrazem. Dźwięk rozmowy z KaraChat nie jest udostępniany.
 # Context: body
-screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Udostępniaj dźwięk z innych aplikacji, także podczas udostępniania jednego okna. Dźwięk z Serein nie jest udostępniany.
+screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Udostępniaj dźwięk z innych aplikacji, także podczas udostępniania jednego okna. Dźwięk z KaraChat nie jest udostępniany.
 # Context: body
 screen-body-share-system-audio = Udostępnij dźwięk systemowy
 # Context: body
-screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Udostępniaj dźwięk wybranej aplikacji. Jeśli udostępniasz cały ekran, słychać dźwięk wszystkich innych aplikacji. Dźwięk z Serein nie jest udostępniany.
+screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Udostępniaj dźwięk wybranej aplikacji. Jeśli udostępniasz cały ekran, słychać dźwięk wszystkich innych aplikacji. Dźwięk z KaraChat nie jest udostępniany.
 # Context: body
 screen-body-show-cursor = Pokaż kursor
 # Context: body
@@ -3540,7 +3540,7 @@ settings-activity-added-games = Dodane gry
 # Context: activity_settings
 settings-activity-no-games-added = Brak dodanych gier
 # Context: activity_settings
-settings-activity-hidden = Ukryta. Serein nie będzie wykrywać tej gry.
+settings-activity-hidden = Ukryta. KaraChat nie będzie wykrywać tej gry.
 # Context: activity_settings
 settings-activity-detected = Wykryto automatycznie
 # Context: activity_settings
@@ -3562,7 +3562,7 @@ settings-activity-click-to-rename = Kliknij, aby zmienić nazwę
 # Context: activity_settings
 settings-activity-add-a-game = Dodaj grę
 # Context: activity_settings
-settings-activity-choose-program = Wybierz uruchomiony program. Gdy będzie działać, Serein pokaże go w aktywności jako Twoją grę.
+settings-activity-choose-program = Wybierz uruchomiony program. Gdy będzie działać, KaraChat pokaże go w aktywności jako Twoją grę.
 # Context: activity_settings
 settings-activity-search-programs = Szukaj uruchomionych programów
 # Context: activity_settings
@@ -3584,7 +3584,7 @@ settings-appearance-settings-primary-color = Kolor podstawowy
 # Context: appearance_settings
 settings-appearance-settings-reset = Zresetuj
 # Context: appearance_settings
-settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Po zmianie tego ustawienia uruchom ponownie Serein. Motywy mogą dostosowywać efekty, gdy są włączone.
+settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Po zmianie tego ustawienia uruchom ponownie KaraChat. Motywy mogą dostosowywać efekty, gdy są włączone.
 # Context: appearance_settings
 settings-appearance-settings-the-active-theme-brings-its-own-accent-it-takes-over = Gdy motyw jest aktywny, obowiązuje jego kolor akcentu.
 # Context: appearance_settings
@@ -3619,11 +3619,11 @@ settings-storage-page-clear-cache = Wyczyść pamięć podręczną
 # Context: storage_page
 settings-storage-page-local-storage = Dane lokalne
 # Context: storage_page
-settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Wiadomości i szkice są zapisywane w pamięci podręcznej na tym urządzeniu. Pliki mają ustalone limity i są oddzielne dla każdego konta. Serein nie szyfruje pamięci podręcznej. Zapisane tokeny logowania trafiają do systemowego magazynu poświadczeń. Jeśli system nie udostępnia takiego magazynu, Serein zapisuje zapamiętane dane logowania w lokalnych plikach bez szyfrowania.
+settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Wiadomości i szkice są zapisywane w pamięci podręcznej na tym urządzeniu. Pliki mają ustalone limity i są oddzielne dla każdego konta. KaraChat nie szyfruje pamięci podręcznej. Zapisane tokeny logowania trafiają do systemowego magazynu poświadczeń. Jeśli system nie udostępnia takiego magazynu, KaraChat zapisuje zapamiętane dane logowania w lokalnych plikach bez szyfrowania.
 # Context: storage_page
 settings-storage-page-removes-cached-messages-and-media-drafts-and-your-login-stay = Usuwa wiadomości i multimedia z pamięci podręcznej. Szkice i dane logowania pozostają.
 # Context: storage_page
-settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = Serein nie zbiera telemetrii ani nie przesyła danych diagnostycznych. Discord przechowuje dane we własnej usłudze zgodnie ze swoimi zasadami.
+settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = KaraChat nie zbiera telemetrii ani nie przesyła danych diagnostycznych. Discord przechowuje dane we własnej usłudze zgodnie ze swoimi zasadami.
 # Context: storage_page
 settings-storage-page-your-privacy = Twoja prywatność
 # Context: cosmetic_settings
@@ -4243,7 +4243,7 @@ verification-show-verification-required = Wymagana weryfikacja
 # Context: show
 verification-show-verify = Zweryfikuj
 # Context: show
-verification-show-safer-in-the-official-discord-app = Bezpieczniej przejść tę weryfikację w oficjalnej aplikacji Discord. Po weryfikacji w Serein Discord może wymagać potwierdzenia numeru telefonu w przypadku nowszych kont.
+verification-show-safer-in-the-official-discord-app = Bezpieczniej przejść tę weryfikację w oficjalnej aplikacji Discord. Po weryfikacji w KaraChat Discord może wymagać potwierdzenia numeru telefonu w przypadku nowszych kont.
 # Context: show
 verification-show-open-discord = Otwórz Discorda
 
@@ -4627,7 +4627,7 @@ onboarding-rules-heading = Zasady serwera
 # Context: rules
 onboarding-rules-review = Moderator sprawdzi odpowiedzi, zanim zaczniesz pisać.
 # Context: field
-onboarding-field-unsupported = Ten serwer zadaje pytanie, którego Serein nie potrafi jeszcze wyświetlić. Dokończ dołączanie w aplikacji Discord.
+onboarding-field-unsupported = Ten serwer zadaje pytanie, którego KaraChat nie potrafi jeszcze wyświetlić. Dokończ dołączanie w aplikacji Discord.
 
 ## crates/ui/src/lib.rs
 # Context: composer
@@ -4772,7 +4772,7 @@ reading-double-click-reaction = Reakcja po dwukrotnym kliknięciu
 
 ## crates/platform/src/app_menu.rs
 # Context: macos_menu_bar
-app-menu-about = Serein – informacje
+app-menu-about = KaraChat – informacje
 # Context: macos_menu_bar
 app-menu-updates = Sprawdź aktualizacje…
 # Context: macos_menu_bar
@@ -4780,13 +4780,13 @@ app-menu-settings = Ustawienia…
 # Context: macos_menu_bar
 app-menu-services = Usługi
 # Context: macos_menu_bar
-app-menu-hide = Ukryj Serein
+app-menu-hide = Ukryj KaraChat
 # Context: macos_menu_bar
 app-menu-hide-others = Ukryj pozostałe
 # Context: macos_menu_bar
 app-menu-show-all = Pokaż wszystkie aplikacje
 # Context: macos_menu_bar
-app-menu-quit = Zakończ Serein
+app-menu-quit = Zakończ KaraChat
 # Context: macos_menu_bar
 app-menu-file = Plik
 # Context: macos_menu_bar
@@ -5126,9 +5126,9 @@ network-mode-system-description = Używa zmiennych środowiskowych HTTP_PROXY, H
 network-mode-auto = Automatycznie
 network-mode-auto-description = Przy uruchomieniu próbuje połączenia bezpośredniego, potem omijania DPI, a na końcu już działającego proxy Cloudflare WARP.
 network-mode-dpi = Omijanie DPI
-network-mode-dpi-description = Dzieli komunikat TLS ClientHello i rozwiązuje nazwy domen przez HTTPS wyłącznie w aplikacji Serein. Nie wymaga sterowników ani uprawnień administratora.
+network-mode-dpi-description = Dzieli komunikat TLS ClientHello i rozwiązuje nazwy domen przez HTTPS wyłącznie w aplikacji KaraChat. Nie wymaga sterowników ani uprawnień administratora.
 network-mode-warp = Cloudflare WARP
-network-mode-warp-description = Używa lokalnego trybu proxy WARP. Przełącz WARP w tryb proxy samodzielnie; Serein nigdy go nie zmienia.
+network-mode-warp-description = Używa lokalnego trybu proxy WARP. Przełącz WARP w tryb proxy samodzielnie; KaraChat nigdy go nie zmienia.
 network-mode-custom = Własne proxy
 network-mode-custom-description = Używa proxy SOCKS5 lub HTTP(S).
 network-auto-group = Automatyczne sprawdzanie
@@ -5139,7 +5139,7 @@ network-probe-checking = Sprawdzanie, jak połączyć się z Discordem…
 network-probe-direct = Połączono bezpośrednio.
 network-probe-dpi = Połączono z omijaniem DPI (fragmenty po { $size } B).
 network-probe-warp = Połączono przez Cloudflare WARP.
-network-probe-failed = Nie udało się dotrzeć do Discorda żadną trasą. Serein pozostaje przy dotychczasowej trasie, a jeśli jej nie było, wybiera tryb bezpośredni.
+network-probe-failed = Nie udało się dotrzeć do Discorda żadną trasą. KaraChat pozostaje przy dotychczasowej trasie, a jeśli jej nie było, wybiera tryb bezpośredni.
 network-dpi-group = Omijanie DPI
 network-dpi-split = Dziel TLS ClientHello
 network-dpi-split-description = Wysyła początkowy komunikat negocjacji TLS w dwóch rekordach i segmentach TCP. Może to ominąć niektóre filtry SNI, ale nie ukrywa nazwy serwera.
@@ -5168,7 +5168,7 @@ network-auth-busy = Poczekaj na zakończenie bieżącej zmiany danych logowania.
 network-auth-invalid = Użyj nazwy użytkownika o długości od 1 do 256 bajtów bez dwukropka i hasła do 1024 bajtów, bez znaków sterujących. SOCKS5 dopuszcza maksymalnie 255 bajtów dla każdego z nich i wymaga hasła.
 network-apply = Zastosuj
 network-revert = Cofnij zmiany
-network-isolation-note = Z tej trasy korzystają wyłącznie połączenia aplikacji Serein. Ustawienia innych aplikacji ani systemowe ustawienia sieci nie są zmieniane. Dźwięk i obraz rozmów nadal są przesyłane bezpośrednio przez UDP.
+network-isolation-note = Z tej trasy korzystają wyłącznie połączenia aplikacji KaraChat. Ustawienia innych aplikacji ani systemowe ustawienia sieci nie są zmieniane. Dźwięk i obraz rozmów nadal są przesyłane bezpośrednio przez UDP.
 network-error-too-long = Adres jest za długi.
 network-error-chunk = Rozmiar fragmentu musi wynosić od 1 do 64 bajtów.
 network-error-proxy-missing = Wprowadź adres proxy.
@@ -5177,10 +5177,10 @@ network-error-proxy-scheme = Użyj socks5://, socks5h://, http:// lub https://.
 network-error-proxy-port = Port musi mieć wartość od 1 do 65535.
 network-error-doh = Adres serwera DNS przez HTTPS musi zaczynać się od https://.
 network-error-saved = Zapisane ustawienia sieci są nieprawidłowe. Żądania do Discorda są wstrzymane, dopóki nie zastosujesz nowych ustawień.
-network-error-relay = Serein nie mógł uruchomić lokalnego przekaźnika proxy i ponawia próby. Do tego czasu żądania do Discorda kończą się błędem; wybierz Bezpośrednio, aby łączyć się bez niego.
+network-error-relay = KaraChat nie mógł uruchomić lokalnego przekaźnika proxy i ponawia próby. Do tego czasu żądania do Discorda kończą się błędem; wybierz Bezpośrednio, aby łączyć się bez niego.
 network-captcha-unavailable = Trasa sieciowa nie jest jeszcze gotowa, więc strona weryfikacji nie została otwarta. Sprawdź ustawienia w sekcji „Sieć” i spróbuj ponownie.
 general-graphics-api = API grafiki
-general-graphics-api-description = Zmiana zacznie obowiązywać po ponownym uruchomieniu Serein. Jeśli wybrany interfejs API nie może wyświetlić tego okna, zostanie użyty tryb automatyczny.
+general-graphics-api-description = Zmiana zacznie obowiązywać po ponownym uruchomieniu KaraChat. Jeśli wybrany interfejs API nie może wyświetlić tego okna, zostanie użyty tryb automatyczny.
 general-graphics-api-env-override = Zmienna WGPU_BACKEND określa interfejs API dla bieżącego uruchomienia. Usuń tę zmienną środowiskową, aby korzystać z tego ustawienia.
 archives-show-no-older-thread-matches-this-search = Brak starszych wątków pasujących do wyszukiwania.
 attachments-viewer-zoom-in = Powiększ
@@ -5327,7 +5327,7 @@ public-upload-host-litterbox = Do 1 GB · plik tymczasowy, usuwany po 72 godzina
 public-upload-over-limit = { $size } · powyżej Twojego limitu przesyłania na Discordzie ({ $limit })
 public-upload-over-limit-server = { $size } · powyżej limitu przesyłania tego serwera ({ $limit })
 public-upload-uploading = Przesyłanie do { $host } · { $sent } z { $total }
-public-upload-privacy = Każda osoba posiadająca link może otworzyć ten plik. Plik jest przesyłany poza Discordem bez zmian, wraz z metadanymi. Serein nie może go później usunąć.
+public-upload-privacy = Każda osoba posiadająca link może otworzyć ten plik. Plik jest przesyłany poza Discordem bez zmian, wraz z metadanymi. KaraChat nie może go później usunąć.
 public-upload-review = Nie wysłano jeszcze żadnej wiadomości. Dodaj link do szkicu lub go skopiuj, a następnie wyślij samodzielnie.
 public-upload-return = Wróć do pierwotnej rozmowy, aby dodać link.
 public-upload-preparing = Przygotowywanie do publicznego przesłania…
@@ -5429,17 +5429,17 @@ typing-badge-typing = Pisze…
 setup-appearance-title = Dostosuj wygląd
 setup-appearance-body = Zmiany trybu i kolorów są stosowane natychmiast
 setup-window-title = Przezroczystość okna
-setup-window-body = Pokaż pulpit przez panele Serein
+setup-window-body = Pokaż pulpit przez panele KaraChat
 setup-window-transparency-description = Gdy efekt jest włączony, motywy mogą dostosowywać jego wygląd.
-setup-window-restart = Włączenie lub wyłączenie przezroczystości wymaga ponownego uruchomienia Serein. Twój wybór został zapisany.
-setup-desktop-title = Serein na pulpicie
-setup-desktop-body = Uruchamianie Serein wraz z komputerem, pasek tytułu i zasobnik systemowy
+setup-window-restart = Włączenie lub wyłączenie przezroczystości wymaga ponownego uruchomienia KaraChat. Twój wybór został zapisany.
+setup-desktop-title = KaraChat na pulpicie
+setup-desktop-body = Uruchamianie KaraChat wraz z komputerem, pasek tytułu i zasobnik systemowy
 setup-profiles-title = Ozdoby profilu
 setup-profiles-body = Ozdoby wyświetlane na tym urządzeniu przy awatarach, profilach i nazwach użytkowników
 setup-chat-title = Wygląd czatu
 setup-chat-body = Rozmiar tekstu, odstępy między wiadomościami i godziny ich wysłania
 setup-notifications-title = Powiadomienia
-setup-notifications-body = Co robi Serein, gdy otrzymujesz wiadomość podczas nieobecności
+setup-notifications-body = Co robi KaraChat, gdy otrzymujesz wiadomość podczas nieobecności
 setup-notifications-desktop-description = Banery powiadomień o wiadomościach prywatnych i wzmiankach. Ustawienia poszczególnych serwerów i kanałów możesz dostosować w ich menu.
 setup-notifications-sounds = Dźwięki powiadomień
 setup-notifications-sounds-description = Dźwięki wiadomości, połączeń i zdarzeń w rozmowach głosowych. Poszczególne dźwięki możesz wybrać w ustawieniach.
@@ -5518,8 +5518,8 @@ native-login-qr-not-me = To nie ja. Zacznij od nowa
 native-login-settings = Ustawienia
 native-login-more-token = Token sesji
 native-login-more-web = Logowanie przez przeglądarkę
-native-login-token-detail = Wklej posiadany token sesji, na przykład z innej instalacji Serein.
-native-login-about-risk = Korzystanie z nieoficjalnych klientów, takich jak Serein, może narazić Twoje konto Discord na ryzyko.
+native-login-token-detail = Wklej posiadany token sesji, na przykład z innej instalacji KaraChat.
+native-login-about-risk = Korzystanie z nieoficjalnych klientów, takich jak KaraChat, może narazić Twoje konto Discord na ryzyko.
 native-login-about-storage = Wiadomości i szkice są przechowywane w pamięci podręcznej tego urządzenia. Dane logowania są przechowywane w systemowym magazynie poświadczeń.
 native-login-web-detail = Otwiera stronę logowania Discorda w tymczasowym oknie. Jest to wymagane w przypadku kluczy bezpieczeństwa i kluczy dostępu.
 native-login-web-open = Otwórz stronę logowania Discorda
@@ -5988,7 +5988,7 @@ extensions-capability-server-control = Proponowanie zmian ustawień serwera, zap
 extensions-capability-role-control = Proponowanie zmian ról serwera do zatwierdzenia
 extensions-capability-moderation-control = Proponowanie działań dotyczących ról, pseudonimów, wyrzucania i usuwania nieaktywnych członków do zatwierdzenia
 extensions-capability-media-control = Proponowanie zmian kamery, udostępniania ekranu i lokalnych urządzeń multimedialnych do zatwierdzenia
-extensions-capability-action-feedback = Informacja, czy potwierdzone działanie aplikacji zostało przyjęte przez Serein
+extensions-capability-action-feedback = Informacja, czy potwierdzone działanie aplikacji zostało przyjęte przez KaraChat
 extensions-capability-data-queries = Żądanie i odczyt ograniczonych wyników wyszukiwania, przypięć, wątków, członków, profili i GIF-ów
 extensions-capability-messaging-settings = Odczyt i proponowanie zmian prywatności wiadomości konta do zatwierdzenia
 extensions-capability-guild-folders = Odczyt i proponowanie zmian folderów serwerów do zatwierdzenia
@@ -6465,11 +6465,11 @@ guild-tag-error-rate-limited = Przekroczono limit żądań. Poczekaj chwilę i s
 guild-tag-error-network = Połączenie nie powiodło się.
 
 # Native system tray menu
-tray-show = Pokaż Serein
-tray-minimize = Zminimalizuj Serein
+tray-show = Pokaż KaraChat
+tray-minimize = Zminimalizuj KaraChat
 tray-mute = Wycisz mikrofon
 tray-deafen = Wycisz dźwięk
-tray-restart = Uruchom ponownie Serein
+tray-restart = Uruchom ponownie KaraChat
 tray-unread = Nieprzeczytane wzmianki i wiadomości prywatne: { $count }
 tray-in-voice = Kanał głosowy: { $channel }
 
@@ -6518,7 +6518,7 @@ keybinds-action-push-to-mute = Naciśnij, aby wyciszyć
 keybinds-action-toggle-mute = Włącz lub wyłącz wyciszenie mikrofonu
 keybinds-action-toggle-deafen = Włącz lub wyłącz wyciszenie dźwięku i mikrofonu
 keybinds-action-copy-issue-diagnostics = Kopiuj dane diagnostyczne
-keybinds-section-navigation-description = Poruszaj się po Serein bez używania myszy.
+keybinds-section-navigation-description = Poruszaj się po KaraChat bez używania myszy.
 keybinds-section-chat = Czat
 keybinds-section-chat-description = Wykonuj czynności w otwartej rozmowie.
 keybinds-section-messages-description = Skróty pola wiadomości działają tylko podczas pisania.
@@ -6528,7 +6528,7 @@ keybinds-section-voice-description = Steruj mikrofonem i dźwiękiem przychodzą
 keybinds-release-delay = Opóźnienie zakończenia nadawania
 keybinds-release-delay-description = Kontynuuj nadawanie przez chwilę po zwolnieniu klawisza, aby nie ucinać końcówek słów.
 keybinds-conflict = Skrót jest już przypisany do czynności: { $name }.
-keybinds-status-no-global-voice = Żaden skrót głosowy nie działa globalnie. Skróty działają, gdy okno Serein jest aktywne.
+keybinds-status-no-global-voice = Żaden skrót głosowy nie działa globalnie. Skróty działają, gdy okno KaraChat jest aktywne.
 
 # Runtime settings localization
 messaging-permissions-spam-all = Filtruj cały spam
@@ -6576,13 +6576,13 @@ voice-camera-loaded = Wczytano listę kamer
 voice-camera-discovery-stopped = Wyszukiwanie kamer zostało przerwane
 voice-camera-discovery-failed = Wyszukiwanie kamer nie powiodło się
 keybinds-status-ready = Globalne skróty głosowe są włączone.
-keybinds-status-disabled = Globalne skróty są wyłączone. Skróty działają, gdy okno Serein jest aktywne.
+keybinds-status-disabled = Globalne skróty są wyłączone. Skróty działają, gdy okno KaraChat jest aktywne.
 keybinds-status-wayland-pending = Zatwierdź globalne skróty głosowe w oknie dialogowym środowiska graficznego.
-keybinds-status-wayland-unavailable = Odmówiono dostępu do globalnych skrótów głosowych lub portal GlobalShortcuts jest niedostępny; skróty nadal działają w aktywnym oknie Serein.
-keybinds-status-unavailable = Globalne skróty głosowe są niedostępne w tym systemie; działają w aktywnym oknie Serein.
-keybinds-status-invalid = Nie można zarejestrować globalnie co najmniej jednego skrótu głosowego; nadal działa on w aktywnym oknie Serein.
-keybinds-status-modifier-required = Dodaj Ctrl, Alt, Shift lub Command, aby używać skrótu globalnie. Nadal działa on w aktywnym oknie Serein.
-keybinds-status-input-monitoring = Zezwól Serein na monitorowanie wprowadzania danych w Ustawieniach systemowych > Prywatność i ochrona > Monitorowanie wprowadzania, aby używać pojedynczych klawiszy w innych aplikacjach.
+keybinds-status-wayland-unavailable = Odmówiono dostępu do globalnych skrótów głosowych lub portal GlobalShortcuts jest niedostępny; skróty nadal działają w aktywnym oknie KaraChat.
+keybinds-status-unavailable = Globalne skróty głosowe są niedostępne w tym systemie; działają w aktywnym oknie KaraChat.
+keybinds-status-invalid = Nie można zarejestrować globalnie co najmniej jednego skrótu głosowego; nadal działa on w aktywnym oknie KaraChat.
+keybinds-status-modifier-required = Dodaj Ctrl, Alt, Shift lub Command, aby używać skrótu globalnie. Nadal działa on w aktywnym oknie KaraChat.
+keybinds-status-input-monitoring = Zezwól KaraChat na monitorowanie wprowadzania danych w Ustawieniach systemowych > Prywatność i ochrona > Monitorowanie wprowadzania, aby używać pojedynczych klawiszy w innych aplikacjach.
 extensions-ui-add-tool = Dodaj nowe narzędzie do swoich rozmów.
 extensions-ui-description-anonymise-file-names = Nadaje załączanym plikom losowe nazwy, aby nie wysyłać oryginalnych nazw. Dostępne na wszystkich platformach.
 extensions-ui-description-clear-urls = Automatycznie usuwa elementy śledzące z wysyłanych adresów URL. Dostępne na wszystkich platformach.
@@ -6698,13 +6698,13 @@ sign-in-status-crashed = Okno logowania nieoczekiwanie się zamknęło. Spróbuj
 sign-in-status-webkit = Do otwarcia tego okna potrzebny jest WebKitGTK 6.0. Zainstaluj go i spróbuj ponownie.
 sign-in-status-incomplete = Nie ukończono logowania. Spróbuj ponownie.
 sign-in-status-expired = Sesja wygasła. Zaloguj się ponownie.
-sign-in-status-challenged = Discord wymaga weryfikacji zabezpieczeń, której Serein nie obsługuje. Dokończ ją w oficjalnej aplikacji Discord.
+sign-in-status-challenged = Discord wymaga weryfikacji zabezpieczeń, której KaraChat nie obsługuje. Dokończ ją w oficjalnej aplikacji Discord.
 sign-in-status-forbidden = Odmowa dostępu
 sign-in-status-restricted = Twoje konto Discord wymaga uwagi. Sprawdź szczegóły w oficjalnej aplikacji.
 sign-in-status-blocked = Discord zablokował to żądanie. Sprawdź szczegóły w oficjalnej aplikacji.
 sign-in-status-network = Nie udało się połączyć
 sign-in-status-ambiguous = Nie udało się potwierdzić wykonania operacji. Zanim spróbujesz ponownie, sprawdź wynik w oficjalnej aplikacji.
-sign-in-status-protocol = Serein nie może odczytać odpowiedzi Discorda.
+sign-in-status-protocol = KaraChat nie może odczytać odpowiedzi Discorda.
 sign-in-status-capacity = Za dużo danych do bezpiecznego przetworzenia. Połączenie przerwano.
 sign-in-status-invalid = Sesja użytkownika jest nieprawidłowa.
 sign-in-status-removing = Usuwanie zapisanych danych logowania…
@@ -6715,7 +6715,7 @@ sign-in-status-account-removed = Usunięto zapisane konto z tego urządzenia
 sign-in-status-missing = Brak zapisanych danych logowania do tego konta. Zaloguj się ponownie, aby je odświeżyć.
 sign-in-status-switch-failed = Nie udało się zapisać konta do szybkiego przełączania. Spróbuj zalogować się ponownie.
 sign-in-status-stored = Dane logowania zapisano w systemowym magazynie poświadczeń
-sign-in-status-file = Nie znaleziono systemowego magazynu kluczy. Dane logowania zapisano w prywatnym pliku w katalogu danych aplikacji Serein.
+sign-in-status-file = Nie znaleziono systemowego magazynu kluczy. Dane logowania zapisano w prywatnym pliku w katalogu danych aplikacji KaraChat.
 sign-in-status-save-failed = Nie udało się zapisać danych logowania. Następnym razem trzeba będzie zalogować się ponownie.
 sign-in-status-removed = Usunięto zapisane dane logowania
 sign-in-status-remove-failed = Nie udało się usunąć danych logowania z systemowego magazynu poświadczeń.

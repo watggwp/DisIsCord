@@ -542,6 +542,22 @@ fn layer(ctx: &egui::Context, cell: u32) -> TextureHandle {
 /// Paint `icon` centred in `rect` with `color`.
 pub fn paint(painter: &egui::Painter, icon: Icon, rect: Rect, color: Color32) {
 	let size = rect.width().min(rect.height());
+	if icon == Icon::Serein {
+		// Split K monogram. Render at the actual button size for crisp high-DPI edges.
+		let origin = rect.center() - Vec2::splat(size * 0.5);
+		let point = |x: f32, y: f32| origin + egui::vec2(x, y) * size;
+		let stroke = egui::Stroke::new(size * 0.14, color);
+		for (a, b) in [
+			(point(0.20, 0.15), point(0.20, 0.85)),
+			(point(0.42, 0.50), point(0.80, 0.15)),
+			(point(0.42, 0.50), point(0.80, 0.85)),
+		] {
+			painter.line_segment([a, b], stroke);
+			painter.circle_filled(a, size * 0.07, color);
+			painter.circle_filled(b, size * 0.07, color);
+		}
+		return;
+	}
 	let ppp = painter.pixels_per_point();
 	let drawn = size * (CELL / GLYPH);
 	let rect = Rect::from_center_size(rect.center(), Vec2::splat(drawn)).round_to_pixels(ppp);

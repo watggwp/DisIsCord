@@ -252,11 +252,12 @@ pub(super) fn rail_indicator(
 		return;
 	}
 	let pill = egui::Rect::from_center_size(
-		egui::pos2(rect.left() - f32::from(RAIL_MARGIN) + 1.0, rect.center().y),
-		egui::vec2(8.0, height),
+		egui::pos2(rect.left() - f32::from(RAIL_MARGIN) + 4.0, rect.center().y),
+		egui::vec2(4.0, height),
 	);
-	ui.painter()
-		.rect_filled(pill, 4, design::palette(ui).text_strong);
+	let palette = design::palette(ui);
+	let color = if selected { palette.link } else { palette.text_strong };
+	ui.painter().rect_filled(pill, 2, color);
 }
 /// Mention badge that pops in when `count` first becomes non-zero.
 pub(super) fn rail_badge(ui: &egui::Ui, id: egui::Id, rect: egui::Rect, count: u32, ring: Color32) {

@@ -3,7 +3,7 @@
 language-system = Systém
 language-group = Jazyk
 language-label = Jazyk zobrazení
-language-description = Zvolte jazyk aplikace Serein. Obsah Discordu se nepřekládá.
+language-description = Zvolte jazyk aplikace KaraChat. Obsah Discordu se nepřekládá.
 section-app = Nastavení aplikace
 section-customization = Přizpůsobení
 page-account = Můj účet
@@ -24,16 +24,16 @@ page-themes = Motivy
 description-account = Účet Discord přihlášený na tomto zařízení.
 description-profile = Zvolte, jak se zobrazujete na Discordu.
 description-general = Spouštění, okno a grafika na tomto zařízení.
-description-network = Proxy a obcházení DPI pro vlastní připojení Sereinu v tomto zařízení.
+description-network = Proxy a obcházení DPI pro vlastní připojení KaraChatu v tomto zařízení.
 description-appearance = Motiv, barvy, efekty okna a rozvržení.
 description-chat = Chování zpráv, médií, odkazů a posouvání.
 description-messaging-permissions = Určete, kdo vás může kontaktovat a jak se filtrují zprávy.
 description-notifications = Zvolte, která oznámení dostáváte a jak se zobrazují.
-description-registered-games = Sdílejte, co hrajete, a opravte nebo přidejte hry, které Serein rozpozná.
+description-registered-games = Sdílejte, co hrajete, a opravte nebo přidejte hry, které KaraChat rozpozná.
 description-voice = Mikrofon, reproduktory, kamera a zpracování hlasu.
-description-keybinds = Klávesové zkratky aplikace Serein.
-description-storage = Co Serein uchovává na tomto zařízení.
-description-updates = Udržujte Serein na tomto zařízení aktuální.
+description-keybinds = Klávesové zkratky aplikace KaraChat.
+description-storage = Co KaraChat uchovává na tomto zařízení.
+description-updates = Osobní sestavení KaraChat. Aktualizace vyžadují nové sestavení ze zdrojového kódu.
 description-extensions = Správa komunitních pluginů.
 description-themes = Výběr komunitního motivu.
 theme-maker = Tvůrce motivů
@@ -45,44 +45,44 @@ log-out = Odhlásit se
 unofficial = Neoficiální · bez podpory Discordu
 offline-preview = Offline náhled · změny zůstanou v této relaci a nikdy se neodešlou.
 general-startup = Spouštění
-general-open-at-startup = Otevřít Serein při spuštění počítače
-general-open-at-startup-description = Serein se přihlásí a připojí na pozadí.
+general-open-at-startup = Otevřít KaraChat při spuštění počítače
+general-open-at-startup-description = KaraChat se přihlásí a připojí na pozadí.
 general-start-minimized = Spustit minimalizovaně
 general-start-minimized-description = Spustí se na pozadí, aby vám nepřekážel.
 general-startup-unavailable = Automatické spuštění je dostupné ve Windows a macOS.
 general-window = Okno
 general-hide-decorations = Bez záhlaví okna
-general-hide-decorations-description = Pro dlaždicové správce oken: odebere všechna záhlaví a okraje včetně záhlaví Serein. K přesunu, změně velikosti nebo zavření použijte správce oken.
+general-hide-decorations-description = Pro dlaždicové správce oken: odebere všechna záhlaví a okraje včetně záhlaví KaraChat. K přesunu, změně velikosti nebo zavření použijte správce oken.
 general-custom-title-bar = Vlastní záhlaví okna
-general-custom-title-bar-description = Nahradí systémový titulní pruh záhlavím Serein ve stylu GTK 4.
-general-hide-title-bar = Skrýt titulní pruh Sereinu
+general-custom-title-bar-description = Nahradí systémový titulní pruh záhlavím KaraChat ve stylu GTK 4.
+general-hide-title-bar = Skrýt titulní pruh KaraChatu
 general-hide-title-bar-description = Místo něj použije systémový titulní pruh a tlačítka okna.
 general-hide-title-bar-driver-required = Vyžadováno ve Windows s Intel OpenGL, aby obsah okna správně lícoval s jeho rámem.
-general-keep-menu-bar = Ponechat Serein v řádku nabídek
-general-keep-system-tray = Ponechat Serein v oznamovací oblasti
-general-menu-bar-description = Zavřením okna zůstane Serein v řádku nabídek. Ukončíte ho z jeho nabídky.
-general-linux-tray-description = Po zavření zůstane Serein spuštěný. Pomocí ikony ho zobrazíte, minimalizujete nebo ukončíte.
-general-windows-tray-description = Zavřením okna zůstane Serein v oznamovací oblasti. Ukončíte ho z její nabídky.
+general-keep-menu-bar = Ponechat KaraChat v řádku nabídek
+general-keep-system-tray = Ponechat KaraChat v oznamovací oblasti
+general-menu-bar-description = Zavřením okna zůstane KaraChat v řádku nabídek. Ukončíte ho z jeho nabídky.
+general-linux-tray-description = Po zavření zůstane KaraChat spuštěný. Pomocí ikony ho zobrazíte, minimalizujete nebo ukončíte.
+general-windows-tray-description = Zavřením okna zůstane KaraChat v oznamovací oblasti. Ukončíte ho z její nabídky.
 general-tray-unavailable = Oznamovací oblast není na této platformě dostupná.
 general-tray-host-lost = Hostitel oznamovací oblasti není dostupný. Ikona se vrátí po spuštění hostitele StatusNotifier.
 general-graphics = Grafika
 general-render-with = Vykreslovat pomocí
 general-graphics-api = Grafické API
-general-graphics-api-description = Projeví se po restartu Sereinu. Pokud vybrané API nedokáže vykreslit okno, použije se automatický výběr.
+general-graphics-api-description = Projeví se po restartu KaraChatu. Pokud vybrané API nedokáže vykreslit okno, použije se automatický výběr.
 general-graphics-api-env-override = API pro toto spuštění určuje WGPU_BACKEND. Pro použití tohoto nastavení odeberte proměnnou prostředí.
-general-gpu-restart = Projeví se při příštím spuštění Sereinu.
+general-gpu-restart = Projeví se při příštím spuštění KaraChatu.
 general-gpu-current-prefix = Aktuálně vykresluje
 general-steady-refresh-rate = Stálá obnovovací frekvence
-general-steady-refresh-rate-description = Dokud je Serein aktivním oknem, vykresluje na obnovovací frekvenci displeje, takže monitory s proměnlivou obnovovací frekvencí (VRR, G-SYNC, FreeSync) mohou držet jednu frekvenci a neblikat. Spotřebovává více energie.
+general-steady-refresh-rate-description = Dokud je KaraChat aktivním oknem, vykresluje na obnovovací frekvenci displeje, takže monitory s proměnlivou obnovovací frekvencí (VRR, G-SYNC, FreeSync) mohou držet jednu frekvenci a neblikat. Spotřebovává více energie.
 steady-refresh-prompt-title = Zjištěn displej s G-SYNC
-steady-refresh-prompt-body = Serein překresluje jen tehdy, když se něco změní, a displej s G-SYNC proto může blikat, dokud je Serein aktivním oknem. Stálá obnovovací frekvence tomu zabrání vykreslováním na obnovovací frekvenci displeje, spotřebuje ale více energie. Zapnout ji?
+steady-refresh-prompt-body = KaraChat překresluje jen tehdy, když se něco změní, a displej s G-SYNC proto může blikat, dokud je KaraChat aktivním oknem. Stálá obnovovací frekvence tomu zabrání vykreslováním na obnovovací frekvenci displeje, spotřebuje ale více energie. Zapnout ji?
 steady-refresh-prompt-turn-on = Zapnout
 steady-refresh-prompt-keep-off = Ne, děkuji
 steady-refresh-prompt-settings = Později to můžete změnit v Nastavení v části { $page } > { $group }.
 gpu-automatic = Automaticky
 gpu-high-performance = Vysoký výkon
 gpu-power-saving = Úspora energie
-gpu-automatic-description = Nechá Serein vybrat grafický procesor, který dokáže vykreslit toto okno.
+gpu-automatic-description = Nechá KaraChat vybrat grafický procesor, který dokáže vykreslit toto okno.
 gpu-high-performance-description = Použije samostatnou grafickou kartu, pokud je dostupná.
 gpu-power-saving-description = Použije integrovanou grafiku a šetří baterii.
 direct-messages = Přímé zprávy
@@ -240,7 +240,7 @@ account-menu-custom-status-editor-clear-after = Po vymazání
 # Context: custom_status_editor
 account-menu-custom-status-editor-no-custom-status = Žádný vlastní stav
 # Context: custom_status_editor
-account-menu-custom-status-editor-serein-clears-it = Serein jej vymaže
+account-menu-custom-status-editor-serein-clears-it = KaraChat jej vymaže
 # Context: custom_status_editor
 account-menu-custom-status-editor-status-text = Stavový text
 # Context: custom_status_editor
@@ -1186,7 +1186,7 @@ fonts-show-loading = Načítání nainstalovaných písem…
 fonts-show-no-match = Hledání neodpovídá žádné nainstalované písmo.
 fonts-show-none-installed = V tomto systému nebyla nalezena žádná nainstalovaná písma.
 # Context: show
-fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = Písma nainstalovaná v tomto zařízení, až 32 MiB. Kopie se uloží pro Serein. Kód si zachovává jednoprostorové písmo.
+fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = Písma nainstalovaná v tomto zařízení, až 32 MiB. Kopie se uloží pro KaraChat. Kód si zachovává jednoprostorové písmo.
 # Context: show
 fonts-show-typography = Typografie
 
@@ -1706,7 +1706,7 @@ keybinds-row-reset = Resetovat
 # Context: show_voice
 keybinds-show-voice-enable-global-keybinds = Povolit globální klávesové zkratky
 # Context: show_voice
-keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Používejte hlasové zkratky, když je zaměřena jiná aplikace. Když je vypnuto, zkratky fungují pouze při zaostření Serein.
+keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Používejte hlasové zkratky, když je zaměřena jiná aplikace. Když je vypnuto, zkratky fungují pouze při zaostření KaraChat.
 
 ## crates/ui/src/lib.rs
 # Context: account_card
@@ -1784,7 +1784,7 @@ main-restoring-checking-your-saved-login = Kontrola uložených přihlašovacíc
 # Context: restoring
 main-restoring-connecting-to-discord = Připojování k Discordu
 # Context: restoring_screen
-main-restoring-screen-serein = Serein
+main-restoring-screen-serein = KaraChat
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = Použijte jiný účet
 # Context: restoring_screen
@@ -1792,7 +1792,7 @@ main-restoring-screen-welcome-back = Vítejte zpět
 # Context: sign_in_accounts
 main-sign-in-accounts-saved-accounts = Uložené účty
 # Context: sign_in_disclosures
-main-sign-in-disclosures-about-serein = O Serein
+main-sign-in-disclosures-about-serein = O KaraChat
 # Context: sign_in_disclosures
 main-sign-in-disclosures-connect-with-this-token = Spojte se s tímto tokenem
 # Context: sign_in_disclosures
@@ -1806,7 +1806,7 @@ main-sign-in-header-sign-in-with-your-discord-account-to-get-started = Chcete-li
 # Context: sign_in_header
 main-sign-in-header-welcome-back = Vítejte zpět
 # Context: sign_in_header
-main-sign-in-header-welcome-to-serein = Vítejte v destinaci Serein
+main-sign-in-header-welcome-to-serein = Vítejte v destinaci KaraChat
 # Context: sign_in_preview
 main-sign-in-status-copy-failure-details = Kopírovat podrobnosti o chybě
 main-sign-in-preview-explore-the-offline-preview = Prozkoumejte offline náhled
@@ -1815,7 +1815,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = Ukázkové roz
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = Nezávislý a otevřený zdroj. Není spojen s Discordem.
 # Context: sign_in_screen
-main-sign-in-screen-serein = Serein
+main-sign-in-screen-serein = KaraChat
 # Context: ui
 main-ui-cancel = Zrušit
 # Context: ui
@@ -2473,13 +2473,13 @@ screen-body-refresh = Obnovit
 # Context: body
 screen-body-screen-or-window = Obrazovka nebo okno
 # Context: body
-screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Odesílejte, co váš Mac hraje, spolu s obrazovkou. Serein vlastní zvuk hovoru je vynechán.
+screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Odesílejte, co váš Mac hraje, spolu s obrazovkou. KaraChat vlastní zvuk hovoru je vynechán.
 # Context: body
-screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Sdílejte zvuk z jiných aplikací, i když sdílíte jedno okno. Serein vlastní zvuk je vynechán.
+screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Sdílejte zvuk z jiných aplikací, i když sdílíte jedno okno. KaraChat vlastní zvuk je vynechán.
 # Context: body
 screen-body-share-system-audio = Sdílejte systémový zvuk
 # Context: body
-screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Sdílejte zvuk sdílené aplikace, nebo při sdílení obrazovky zvuk všech ostatních aplikací. Serein vlastní zvuk je vynechán.
+screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Sdílejte zvuk sdílené aplikace, nebo při sdílení obrazovky zvuk všech ostatních aplikací. KaraChat vlastní zvuk je vynechán.
 # Context: body
 screen-body-show-cursor = Zobrazit kurzor
 # Context: body
@@ -3658,7 +3658,7 @@ settings-activity-added-games = Přidané hry
 # Context: activity_settings
 settings-activity-no-games-added = Žádné přidané hry
 # Context: activity_settings
-settings-activity-hidden = Skryto. Serein tuto hru nebude rozpoznávat.
+settings-activity-hidden = Skryto. KaraChat tuto hru nebude rozpoznávat.
 # Context: activity_settings
 settings-activity-detected = Rozpoznáno automaticky
 # Context: activity_settings
@@ -3680,7 +3680,7 @@ settings-activity-click-to-rename = Kliknutím přejmenujete
 # Context: activity_settings
 settings-activity-add-a-game = Přidat hru
 # Context: activity_settings
-settings-activity-choose-program = Vyberte spuštěný program. Serein ho zobrazí jako vaši hru, kdykoli poběží.
+settings-activity-choose-program = Vyberte spuštěný program. KaraChat ho zobrazí jako vaši hru, kdykoli poběží.
 # Context: activity_settings
 settings-activity-search-programs = Hledat spuštěné programy
 # Context: activity_settings
@@ -3702,7 +3702,7 @@ settings-appearance-settings-primary-color = Základní barva
 # Context: appearance_settings
 settings-appearance-settings-reset = Resetovat
 # Context: appearance_settings
-settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Po změně restartujte Serein. Motivy mohou upravovat efekty, když jsou povoleny.
+settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Po změně restartujte KaraChat. Motivy mohou upravovat efekty, když jsou povoleny.
 # Context: appearance_settings
 settings-appearance-settings-the-active-theme-brings-its-own-accent-it-takes-over = Aktivní téma přináší svůj vlastní akcent; přebírá to, když se téma používá.
 # Context: appearance_settings
@@ -3737,11 +3737,11 @@ settings-storage-page-clear-cache = Vymazat mezipaměť
 # Context: storage_page
 settings-storage-page-local-storage = Místní úložiště
 # Context: storage_page
-settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Zprávy a koncepty se v tomto zařízení ukládají do mezipaměti v ohraničených souborech izolovaných na účtech. Data mezipaměti nejsou zašifrována Sereinem; uložené přihlašovací tokeny používají úložiště pověření OS.
+settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Zprávy a koncepty se v tomto zařízení ukládají do mezipaměti v ohraničených souborech izolovaných na účtech. Data mezipaměti nejsou zašifrována KaraChatem; uložené přihlašovací tokeny používají úložiště pověření OS.
 # Context: storage_page
 settings-storage-page-removes-cached-messages-and-media-drafts-and-your-login-stay = Odstraní zprávy a média z mezipaměti. Koncepty a vaše přihlášení zůstávají.
 # Context: storage_page
-settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = Serein neshromažďuje telemetrii ani nenahrává diagnostiku. Discord uchovává data na straně služeb podle svých vlastních zásad.
+settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = KaraChat neshromažďuje telemetrii ani nenahrává diagnostiku. Discord uchovává data na straně služeb podle svých vlastních zásad.
 # Context: storage_page
 settings-storage-page-your-privacy = Vaše soukromí
 # Context: cosmetic_settings
@@ -4360,7 +4360,7 @@ verification-show-verification-required = Vyžaduje se ověření
 # Context: show
 verification-show-verify = Ověřte
 # Context: show
-verification-show-safer-in-the-official-discord-app = Bezpečnější je dokončit tuto kontrolu v oficiální aplikaci Discord. Po kontrole vyřešené v Sereinu může Discord u novějších účtů vyžadovat ověření telefonního čísla.
+verification-show-safer-in-the-official-discord-app = Bezpečnější je dokončit tuto kontrolu v oficiální aplikaci Discord. Po kontrole vyřešené v KaraChatu může Discord u novějších účtů vyžadovat ověření telefonního čísla.
 # Context: show
 verification-show-open-discord = Otevřít Discord
 
@@ -4774,7 +4774,7 @@ onboarding-rules-heading = Pravidla serveru
 # Context: rules
 onboarding-rules-review = Než budeš moct psát, moderátor tyto odpovědi zkontroluje.
 # Context: field
-onboarding-field-unsupported = Tento server klade otázku, kterou Serein zatím neumí zobrazit. Dokonči připojení v aplikaci Discord.
+onboarding-field-unsupported = Tento server klade otázku, kterou KaraChat zatím neumí zobrazit. Dokonči připojení v aplikaci Discord.
 
 ## crates/ui/src/lib.rs
 # Context: composer
@@ -4825,7 +4825,7 @@ public-upload-host-litterbox = Až 1 GB · dočasné, smazáno po 72 hodinách
 public-upload-over-limit = { $size } · nad vaším limitem nahrávání na Discord ({ $limit })
 public-upload-over-limit-server = { $size } · nad limitem nahrávání tohoto serveru ({ $limit })
 public-upload-uploading = Nahrávání na { $host } · { $sent } z { $total }
-public-upload-privacy = Kdokoli s odkazem může soubor otevřít. Nahraje se beze změny včetně metadat mimo Discord a Serein jej později nemůže smazat.
+public-upload-privacy = Kdokoli s odkazem může soubor otevřít. Nahraje se beze změny včetně metadat mimo Discord a KaraChat jej později nemůže smazat.
 public-upload-review = Zatím se nic neodesílá. Přidejte odkaz do konceptu nebo jej zkopírujte a pak jej sami odešlete.
 public-upload-return = Pro přidání odkazu se vraťte do původní konverzace.
 public-upload-preparing = Příprava veřejného nahrávání…
@@ -5018,7 +5018,7 @@ reading-double-click-reaction = Double-click reaction
 
 ## crates/platform/src/app_menu.rs
 # Context: macos_menu_bar
-app-menu-about = O aplikaci Serein
+app-menu-about = O aplikaci KaraChat
 # Context: macos_menu_bar
 app-menu-updates = Vyhledat aktualizace…
 # Context: macos_menu_bar
@@ -5026,13 +5026,13 @@ app-menu-settings = Nastavení…
 # Context: macos_menu_bar
 app-menu-services = Služby
 # Context: macos_menu_bar
-app-menu-hide = Skrýt Serein
+app-menu-hide = Skrýt KaraChat
 # Context: macos_menu_bar
 app-menu-hide-others = Skrýt ostatní
 # Context: macos_menu_bar
 app-menu-show-all = Zobrazit vše
 # Context: macos_menu_bar
-app-menu-quit = Ukončit Serein
+app-menu-quit = Ukončit KaraChat
 # Context: macos_menu_bar
 app-menu-file = Soubor
 # Context: macos_menu_bar
@@ -5331,17 +5331,17 @@ new-message-cancel = Zrušit
 setup-appearance-title = Přizpůsobte si ho
 setup-appearance-body = Režim a barvy se projeví hned při výběru
 setup-window-title = Průhledné okno
-setup-window-body = Nechte plochu prosvítat za panely Serein
+setup-window-body = Nechte plochu prosvítat za panely KaraChat
 setup-window-transparency-description = Motivy mohou efekt doladit, dokud je zapnutý.
-setup-window-restart = Zapnutí nebo vypnutí průhlednosti vyžaduje restart Serein. Vaše volba je už uložena.
+setup-window-restart = Zapnutí nebo vypnutí průhlednosti vyžaduje restart KaraChat. Vaše volba je už uložena.
 setup-desktop-title = Na vaší ploše
-setup-desktop-body = Zda se Serein spouští s počítačem, jeho záhlaví okna a oznamovací oblast
+setup-desktop-body = Zda se KaraChat spouští s počítačem, jeho záhlaví okna a oznamovací oblast
 setup-profiles-title = Kosmetika profilu
 setup-profiles-body = Co toto zařízení vykresluje kolem lidí a jejich jmen
 setup-chat-title = Jak se chat čte
 setup-chat-body = Velikost textu, rozestupy zpráv a čas u každé zprávy
 setup-notifications-title = Co se k vám dostane
-setup-notifications-body = Co Serein udělá, když přijde zpráva, zatímco jste jinde
+setup-notifications-body = Co KaraChat udělá, když přijde zpráva, zatímco jste jinde
 setup-notifications-desktop-description = Bannery pro přímé zprávy a zmínky. Servery a kanály doladíte v jejich nabídkách.
 setup-notifications-sounds = Zvuky oznámení
 setup-notifications-sounds-description = Zvuky zpráv, hovorů a hlasu. Jednotlivé zvuky vyberete v Nastavení.
@@ -5452,8 +5452,8 @@ native-login-qr-not-me = Nejsem to já, začít znovu
 native-login-settings = Nastavení
 native-login-more-token = Token relace
 native-login-more-web = Webové přihlášení
-native-login-token-detail = Vložte token relace, který už máte, například z jiné instalace Serein.
-native-login-about-risk = Neoficiální klienti jako Serein mohou ohrozit váš účet Discord.
+native-login-token-detail = Vložte token relace, který už máte, například z jiné instalace KaraChat.
+native-login-about-risk = Neoficiální klienti jako KaraChat mohou ohrozit váš účet Discord.
 native-login-about-storage = Zprávy a koncepty se ukládají do mezipaměti v tomto zařízení. Vaše přihlášení je uloženo v úložišti pověření OS.
 native-login-web-detail = Otevře přihlašovací stránku Discordu v dočasném okně. Je potřeba pro bezpečnostní klíče a přístupové klíče.
 native-login-web-open = Otevřít přihlašovací stránku Discordu
@@ -5477,9 +5477,9 @@ network-mode-system-description = Použije proměnné prostředí HTTP_PROXY, HT
 network-mode-auto = Automaticky
 network-mode-auto-description = Při spuštění zkusí přímé připojení, potom obcházení DPI a nakonec už spuštěnou proxy Cloudflare WARP.
 network-mode-dpi = Obcházení DPI
-network-mode-dpi-description = Rozdělí TLS ClientHello a překládá názvy přes HTTPS, jen uvnitř Sereinu. Nepotřebuje ovladače ani administrátorská práva.
+network-mode-dpi-description = Rozdělí TLS ClientHello a překládá názvy přes HTTPS, jen uvnitř KaraChatu. Nepotřebuje ovladače ani administrátorská práva.
 network-mode-warp = Cloudflare WARP
-network-mode-warp-description = Použije místní režim proxy aplikace WARP. Režim proxy ve WARP nastavte sami; Serein ho nikdy nemění.
+network-mode-warp-description = Použije místní režim proxy aplikace WARP. Režim proxy ve WARP nastavte sami; KaraChat ho nikdy nemění.
 network-mode-custom = Vlastní proxy
 network-mode-custom-description = Použije proxy SOCKS5 nebo HTTP(S).
 network-auto-group = Automatická kontrola
@@ -5490,7 +5490,7 @@ network-probe-checking = Zjišťuje se, jak se připojit k Discordu…
 network-probe-direct = Připojeno přímo.
 network-probe-dpi = Připojeno s obcházením DPI (fragmenty { $size } B).
 network-probe-warp = Připojeno přes Cloudflare WARP.
-network-probe-failed = Kontrola nedosáhla na Discord žádnou trasou. Serein ponechá dosavadní trasu, nebo Přímo, pokud žádná nebyla.
+network-probe-failed = Kontrola nedosáhla na Discord žádnou trasou. KaraChat ponechá dosavadní trasu, nebo Přímo, pokud žádná nebyla.
 network-dpi-group = Obcházení DPI
 network-dpi-split = Rozdělit TLS ClientHello
 network-dpi-split-description = Odešle první TLS handshake ve dvou záznamech a segmentech TCP. Může tak projít některými filtry SNI, název serveru ale neskryje.
@@ -5519,7 +5519,7 @@ network-auth-busy = Počkejte, až se dokončí aktuální změna přihlašovac�
 network-auth-invalid = Použijte uživatelské jméno o délce 1 až 256 bajtů bez dvojtečky a heslo do 1024 bajtů, obojí bez řídicích znaků. SOCKS5 povoluje u každého nejvýše 255 bajtů a vyžaduje heslo.
 network-apply = Použít
 network-revert = Vrátit změny
-network-isolation-note = Tuto trasu používají jen vlastní připojení Sereinu. Ostatní aplikace ani systémová nastavení sítě se nemění. Hlasová a video data dál používají přímé UDP.
+network-isolation-note = Tuto trasu používají jen vlastní připojení KaraChatu. Ostatní aplikace ani systémová nastavení sítě se nemění. Hlasová a video data dál používají přímé UDP.
 network-error-too-long = Adresa je příliš dlouhá.
 network-error-chunk = Velikost fragmentu musí být 1 až 64 bajtů.
 network-error-proxy-missing = Zadejte adresu proxy.
@@ -5528,7 +5528,7 @@ network-error-proxy-scheme = Použijte socks5://, socks5h://, http:// nebo https
 network-error-proxy-port = Port musí být 1 až 65535.
 network-error-doh = Server DNS přes HTTPS musí začínat na https://.
 network-error-saved = Uložená nastavení sítě jsou neplatná. Požadavky na Discord jsou pozastavené, dokud nepoužijete nová nastavení.
-network-error-relay = Serein nemohl spustit místní přeposílání přes proxy a zkouší to znovu. Požadavky na Discord do té doby selžou; pro připojení bez něj zvolte Přímo.
+network-error-relay = KaraChat nemohl spustit místní přeposílání přes proxy a zkouší to znovu. Požadavky na Discord do té doby selžou; pro připojení bez něj zvolte Přímo.
 network-captcha-unavailable = Síťová trasa zatím není použitelná, proto se ověřovací stránka neotevřela. Zkontrolujte nastavení Síť a zkuste to znovu.
 
 server-privacy-title = Nastavení soukromí
@@ -5974,7 +5974,7 @@ extensions-capability-server-control = Navrhovat změny nastavení serveru, pozv
 extensions-capability-role-control = Navrhovat změny rolí serveru ke schválení
 extensions-capability-moderation-control = Navrhovat akce s rolemi, přezdívkami, vyhozením a pročištěním členů ke schválení
 extensions-capability-media-control = Navrhovat změny kamery, sdílení obrazovky a místních médií ke schválení
-extensions-capability-action-feedback = Dozvědět se, zda Serein přijal potvrzenou akci aplikace
+extensions-capability-action-feedback = Dozvědět se, zda KaraChat přijal potvrzenou akci aplikace
 extensions-capability-data-queries = Žádat a číst omezené výsledky hledání, připnutí, vláken, členů, profilů a GIFů
 extensions-capability-messaging-settings = Číst a navrhovat změny soukromí zpráv účtu ke schválení
 extensions-capability-guild-folders = Číst a navrhovat změny složek serverů ke schválení
@@ -6450,11 +6450,11 @@ guild-tag-error-rate-limited = Překročen limit požadavků. Chvíli počkejte 
 guild-tag-error-network = Připojení se nezdařilo.
 
 # Native system tray menu
-tray-show = Zobrazit Serein
-tray-minimize = Minimalizovat Serein
+tray-show = Zobrazit KaraChat
+tray-minimize = Minimalizovat KaraChat
 tray-mute = Ztlumit mikrofon
 tray-deafen = Ztlumit zvuk
-tray-restart = Restartovat Serein
+tray-restart = Restartovat KaraChat
 tray-unread = Nepřečtené zmínky a soukromé zprávy: { $count }
 tray-in-voice = V hlasovém kanálu: { $channel }
 
@@ -6503,7 +6503,7 @@ keybinds-action-push-to-mute = Stisknutím ztlumit
 keybinds-action-toggle-mute = Přepnout ztlumení mikrofonu
 keybinds-action-toggle-deafen = Přepnout ztlumení zvuku a mikrofonu
 keybinds-action-copy-issue-diagnostics = Zkopírovat diagnostické údaje
-keybinds-section-navigation-description = Pohybujte se v Serein bez myši.
+keybinds-section-navigation-description = Pohybujte se v KaraChat bez myši.
 keybinds-section-chat = Chat
 keybinds-section-chat-description = Provádějte akce v otevřené konverzaci.
 keybinds-section-messages-description = Zkratky editoru fungují jen při psaní.
@@ -6513,7 +6513,7 @@ keybinds-section-voice-description = Ovládejte mikrofon a příchozí zvuk běh
 keybinds-release-delay = Prodleva po uvolnění tlačítka hovoru
 keybinds-release-delay-description = Po uvolnění klávesy ještě krátce vysílejte, aby se neodřízl konec slova.
 keybinds-conflict = Již přiřazeno k akci { $name }.
-keybinds-status-no-global-voice = Žádné hlasové zkratky nejsou nastaveny globálně. Fungují, když je Serein aktivní.
+keybinds-status-no-global-voice = Žádné hlasové zkratky nejsou nastaveny globálně. Fungují, když je KaraChat aktivní.
 
 # Runtime settings localization
 messaging-permissions-spam-all = Filtrovat veškerý spam
@@ -6561,13 +6561,13 @@ voice-camera-loaded = Kamery načteny
 voice-camera-discovery-stopped = Hledání kamer bylo zastaveno
 voice-camera-discovery-failed = Hledání kamer selhalo
 keybinds-status-ready = Globální hlasové zkratky jsou povoleny.
-keybinds-status-disabled = Globální zkratky jsou vypnuty. Fungují, když je Serein aktivní.
+keybinds-status-disabled = Globální zkratky jsou vypnuty. Fungují, když je KaraChat aktivní.
 keybinds-status-wayland-pending = Schvalte globální hlasové zkratky v dialogu prostředí.
-keybinds-status-wayland-unavailable = Globální zkratky byly zamítnuty nebo portál GlobalShortcuts není dostupný; fungují v aktivním Serein.
-keybinds-status-unavailable = Globální hlasové zkratky nejsou v systému dostupné; fungují v aktivním Serein.
-keybinds-status-invalid = Některé zkratky nelze globálně zaregistrovat; fungují v aktivním Serein.
-keybinds-status-modifier-required = Přidejte Ctrl, Alt, Shift nebo Command pro globální zkratku; funguje v aktivním Serein.
-keybinds-status-input-monitoring = Povolte Serein v Nastavení systému > Soukromí a zabezpečení > Monitorování vstupu pro zkratky jedné klávesy v jiných aplikacích.
+keybinds-status-wayland-unavailable = Globální zkratky byly zamítnuty nebo portál GlobalShortcuts není dostupný; fungují v aktivním KaraChat.
+keybinds-status-unavailable = Globální hlasové zkratky nejsou v systému dostupné; fungují v aktivním KaraChat.
+keybinds-status-invalid = Některé zkratky nelze globálně zaregistrovat; fungují v aktivním KaraChat.
+keybinds-status-modifier-required = Přidejte Ctrl, Alt, Shift nebo Command pro globální zkratku; funguje v aktivním KaraChat.
+keybinds-status-input-monitoring = Povolte KaraChat v Nastavení systému > Soukromí a zabezpečení > Monitorování vstupu pro zkratky jedné klávesy v jiných aplikacích.
 extensions-ui-add-tool = Přidejte nový nástroj do svých konverzací.
 extensions-ui-description-anonymise-file-names = Připojeným souborům přidělí náhodný název, aby se původní název neodeslal. Dostupné na všech platformách.
 extensions-ui-description-clear-urls = Automaticky odstraňuje sledovací prvky z odesílaných adres URL. Dostupné na všech platformách.
@@ -6683,13 +6683,13 @@ sign-in-status-crashed = Přihlašovací okno se nečekaně zavřelo. Zkuste to 
 sign-in-status-webkit = K otevření tohoto okna je potřeba WebKitGTK 6.0. Nainstalujte ho a zkuste to znovu.
 sign-in-status-incomplete = Přihlášení nebylo dokončeno. Zkuste to znovu.
 sign-in-status-expired = Platnost relace vypršela. Přihlaste se znovu.
-sign-in-status-challenged = Discord vyžaduje bezpečnostní kontrolu, kterou Serein nedokáže provést. Dokončete ji v oficiální aplikaci.
+sign-in-status-challenged = Discord vyžaduje bezpečnostní kontrolu, kterou KaraChat nedokáže provést. Dokončete ji v oficiální aplikaci.
 sign-in-status-forbidden = Přístup odepřen
 sign-in-status-restricted = Váš účet Discord vyžaduje pozornost. Zkontrolujte ho v oficiální aplikaci.
 sign-in-status-blocked = Discord tento požadavek zablokoval. Podívejte se do oficiální aplikace.
 sign-in-status-network = Připojení se nezdařilo
 sign-in-status-ambiguous = Výsledek operace se nepodařilo ověřit. Před dalším pokusem ho zkontrolujte v oficiální aplikaci.
-sign-in-status-protocol = Discord odeslal odpověď, kterou Serein nedokáže přečíst.
+sign-in-status-protocol = Discord odeslal odpověď, kterou KaraChat nedokáže přečíst.
 sign-in-status-capacity = Příliš mnoho dat pro bezpečné zpracování. Připojení bylo ukončeno.
 sign-in-status-invalid = Tato uživatelská relace není platná.
 sign-in-status-removing = Odebírání uložených přihlašovacích údajů…
@@ -6700,7 +6700,7 @@ sign-in-status-account-removed = Uložený účet byl z tohoto zařízení odebr
 sign-in-status-missing = Pro tento účet nejsou uložené přihlašovací údaje. Obnovte je opětovným přihlášením.
 sign-in-status-switch-failed = Účet se nepodařilo uložit pro přepínání účtů. Zkuste se znovu přihlásit.
 sign-in-status-stored = Přihlašovací údaje byly uloženy do systémového úložiště
-sign-in-status-file = Systémová klíčenka nebyla nalezena. Přihlašovací údaje jsou uloženy v soukromém souboru v datové složce aplikace Serein.
+sign-in-status-file = Systémová klíčenka nebyla nalezena. Přihlašovací údaje jsou uloženy v soukromém souboru v datové složce aplikace KaraChat.
 sign-in-status-save-failed = Přihlašovací údaje se nepodařilo uložit. Příště se budete muset znovu přihlásit.
 sign-in-status-removed = Uložené přihlašovací údaje byly odebrány
 sign-in-status-remove-failed = Uložené přihlašovací údaje se nepodařilo odebrat ze systémového úložiště.

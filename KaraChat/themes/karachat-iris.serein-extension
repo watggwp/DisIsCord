@@ -1,0 +1,61 @@
+{
+  "manifest": {
+    "api_version": 1,
+    "id": "karachat-iris",
+    "name": "KaraChat Iris",
+    "version": "1.0.0",
+    "author": "KaraMaiL",
+    "license": "MIT",
+    "source": "",
+    "kind": "theme",
+    "capabilities": [],
+    "actions": []
+  },
+  "theme": {
+    "dark": {
+      "colors": {
+        "base": "#100f1c",
+        "sidebar": "#191727",
+        "chat": "#201e31",
+        "raised": "#2c2941",
+        "hover": "#34304b",
+        "selected": "#443966",
+        "border": "#3a3552",
+        "text": "#e2e0ed",
+        "text_strong": "#faf8ff",
+        "muted": "#b3b0c4",
+        "link": "#bcaaff",
+        "accent": "#7050d9",
+        "accent_text": "#ffffff",
+        "mention_bg": "#7050d948",
+        "mention_text": "#bcaaff"
+      }
+    },
+    "light": {
+      "colors": {
+        "base": "#e5e1f5",
+        "sidebar": "#f1eefc",
+        "chat": "#fcfbff",
+        "raised": "#eeeaff",
+        "hover": "#eae4fb",
+        "selected": "#ded5ff",
+        "border": "#ddd7ef",
+        "text": "#322d41",
+        "text_strong": "#17142b",
+        "muted": "#5d586c",
+        "link": "#7050d9",
+        "accent": "#7050d9",
+        "accent_text": "#ffffff",
+        "mention_bg": "#7050d91c",
+        "mention_text": "#7050d9"
+      }
+    },
+    "style": {
+      "body_size": 16,
+      "widget_radius": 10,
+      "window_radius": 14,
+      "menu_radius": 12,
+      "control_height": 34
+    }
+  }
+}

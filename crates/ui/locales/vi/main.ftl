@@ -3,7 +3,7 @@
 language-system = Hệ thống
 language-group = Ngôn ngữ
 language-label = Ngôn ngữ hiển thị
-language-description = Chọn ngôn ngữ của Serein. Nội dung Discord không được dịch.
+language-description = Chọn ngôn ngữ của KaraChat. Nội dung Discord không được dịch.
 section-app = Cài đặt ứng dụng
 section-customization = Tùy chỉnh
 page-account = Tài khoản của tôi
@@ -24,16 +24,16 @@ page-themes = Chủ đề giao diện
 description-account = Tài khoản Discord đã đăng nhập trên thiết bị này.
 description-profile = Chọn cách bạn xuất hiện trên Discord.
 description-general = Hoạt động khởi động, cửa sổ và đồ họa trên thiết bị này.
-description-network = Proxy và vượt DPI cho các kết nối riêng của Serein trên thiết bị này.
+description-network = Proxy và vượt DPI cho các kết nối riêng của KaraChat trên thiết bị này.
 description-appearance = Chủ đề, màu sắc, hiệu ứng cửa sổ và bố cục.
 description-chat = Cách hoạt động của tin nhắn, phương tiện, liên kết và thao tác cuộn.
 description-messaging-permissions = Kiểm soát ai có thể liên hệ với bạn và cách lọc tin nhắn.
 description-notifications = Chọn thông báo bạn nhận được và cách chúng xuất hiện.
-description-registered-games = Chia sẻ những gì bạn chơi và sửa hoặc thêm các trò chơi mà Serein phát hiện.
+description-registered-games = Chia sẻ những gì bạn chơi và sửa hoặc thêm các trò chơi mà KaraChat phát hiện.
 description-voice = Xử lý micro, loa, camera và giọng nói.
-description-keybinds = Phím tắt cho Serein.
-description-storage = Serein lưu giữ những gì trên thiết bị này.
-description-updates = Luôn cập nhật Serein trên thiết bị này.
+description-keybinds = Phím tắt cho KaraChat.
+description-storage = KaraChat lưu giữ những gì trên thiết bị này.
+description-updates = Bản KaraChat cá nhân. Biên dịch lại mã nguồn để cập nhật.
 description-extensions = Quản lý plugin cộng đồng.
 description-themes = Chọn một chủ đề cộng đồng.
 theme-maker = Tạo chủ đề giao diện
@@ -45,44 +45,44 @@ log-out = Đăng xuất
 unofficial = Không chính thức · không được Discord chứng thực
 offline-preview = Xem trước ngoại tuyến · các thay đổi vẫn còn trong phiên này và không bao giờ được gửi.
 general-startup = Khởi động
-general-open-at-startup = Mở Serein khi máy tính của bạn khởi động
-general-open-at-startup-description = Serein đăng nhập và kết nối ở chế độ nền.
+general-open-at-startup = Mở KaraChat khi máy tính của bạn khởi động
+general-open-at-startup-description = KaraChat đăng nhập và kết nối ở chế độ nền.
 general-start-minimized = Bắt đầu thu nhỏ
 general-start-minimized-description = Bắt đầu ở chế độ nền, tránh xa bạn.
 general-startup-unavailable = Tự động khởi động có sẵn trên Windows và macOS.
 general-window = Cửa sổ
 general-hide-decorations = Không có thanh tiêu đề
-general-hide-decorations-description = Đối với trình quản lý cửa sổ xếp kề: xóa mọi thanh tiêu đề và đường viền, bao gồm cả thanh tiêu đề và đường viền của Serein. Di chuyển, thay đổi kích thước và đóng Serein bằng trình quản lý cửa sổ của bạn.
+general-hide-decorations-description = Đối với trình quản lý cửa sổ xếp kề: xóa mọi thanh tiêu đề và đường viền, bao gồm cả thanh tiêu đề và đường viền của KaraChat. Di chuyển, thay đổi kích thước và đóng KaraChat bằng trình quản lý cửa sổ của bạn.
 general-custom-title-bar = Thanh tiêu đề tùy chỉnh
-general-custom-title-bar-description = Thay thế thanh tiêu đề hệ thống bằng thanh tiêu đề kiểu GTK 4 của riêng Serein.
-general-hide-title-bar = Ẩn thanh tiêu đề Serein
+general-custom-title-bar-description = Thay thế thanh tiêu đề hệ thống bằng thanh tiêu đề kiểu GTK 4 của riêng KaraChat.
+general-hide-title-bar = Ẩn thanh tiêu đề KaraChat
 general-hide-title-bar-description = Thay vào đó hãy sử dụng thanh tiêu đề hệ thống và các nút cửa sổ.
 general-hide-title-bar-driver-required = Bắt buộc trên Windows với Intel OpenGL để nội dung cửa sổ khớp với khung cửa sổ.
-general-keep-menu-bar = Giữ Serein trong thanh menu
-general-keep-system-tray = Giữ Serein trong khay hệ thống
-general-menu-bar-description = Đóng cửa sổ vẫn giữ Serein ở thanh menu. Thoát khỏi menu của nó để thoát.
-general-linux-tray-description = Việc đóng giúp Serein tiếp tục chạy. Sử dụng khay để hiển thị, thu nhỏ hoặc thoát.
-general-windows-tray-description = Đóng cửa sổ sẽ giữ Serein ở vùng thông báo. Thoát khỏi menu của nó để thoát.
+general-keep-menu-bar = Giữ KaraChat trong thanh menu
+general-keep-system-tray = Giữ KaraChat trong khay hệ thống
+general-menu-bar-description = Đóng cửa sổ vẫn giữ KaraChat ở thanh menu. Thoát khỏi menu của nó để thoát.
+general-linux-tray-description = Việc đóng giúp KaraChat tiếp tục chạy. Sử dụng khay để hiển thị, thu nhỏ hoặc thoát.
+general-windows-tray-description = Đóng cửa sổ sẽ giữ KaraChat ở vùng thông báo. Thoát khỏi menu của nó để thoát.
 general-tray-unavailable = Khay không có sẵn trên nền tảng này.
 general-tray-host-lost = Đã mất trình quản lý khay. Biểu tượng sẽ trở lại khi một trình quản lý StatusNotifier khởi động.
 general-graphics = đồ họa
 general-render-with = Kết xuất với
 general-graphics-api = API đồ họa
-general-graphics-api-description = Có hiệu lực sau khi khởi động lại Serein. Sử dụng Tự động nếu API đã chọn không thể vẽ cửa sổ này.
+general-graphics-api-description = Có hiệu lực sau khi khởi động lại KaraChat. Sử dụng Tự động nếu API đã chọn không thể vẽ cửa sổ này.
 general-graphics-api-env-override = WGPU_BACKEND kiểm soát API cho lần ra mắt này. Hãy xóa ghi đè môi trường đó để sử dụng cài đặt này.
-general-gpu-restart = Có hiệu lực vào lần tiếp theo Serein bắt đầu.
+general-gpu-restart = Có hiệu lực vào lần tiếp theo KaraChat bắt đầu.
 general-gpu-current-prefix = Hiện đang vẽ bằng
 general-steady-refresh-rate = Tốc độ làm mới ổn định
-general-steady-refresh-rate-description = Mặc dù Serein là cửa sổ đang hoạt động, hãy vẽ ở tốc độ làm mới của màn hình để màn hình có tốc độ làm mới thay đổi (VRR, G-SYNC, FreeSync) có thể giữ một tốc độ thay vì nhấp nháy. Sử dụng nhiều năng lượng hơn.
+general-steady-refresh-rate-description = Mặc dù KaraChat là cửa sổ đang hoạt động, hãy vẽ ở tốc độ làm mới của màn hình để màn hình có tốc độ làm mới thay đổi (VRR, G-SYNC, FreeSync) có thể giữ một tốc độ thay vì nhấp nháy. Sử dụng nhiều năng lượng hơn.
 steady-refresh-prompt-title = Đã phát hiện thấy màn hình G-SYNC
-steady-refresh-prompt-body = Serein chỉ vẽ lại khi có gì đó thay đổi, điều này có thể làm cho màn hình G-SYNC nhấp nháy trong khi Serein là cửa sổ đang hoạt động. Tốc độ làm mới ổn định sẽ tránh điều đó bằng cách vẽ ở tốc độ làm mới của màn hình và sử dụng nhiều năng lượng hơn. Bật nó lên?
+steady-refresh-prompt-body = KaraChat chỉ vẽ lại khi có gì đó thay đổi, điều này có thể làm cho màn hình G-SYNC nhấp nháy trong khi KaraChat là cửa sổ đang hoạt động. Tốc độ làm mới ổn định sẽ tránh điều đó bằng cách vẽ ở tốc độ làm mới của màn hình và sử dụng nhiều năng lượng hơn. Bật nó lên?
 steady-refresh-prompt-turn-on = Bật
 steady-refresh-prompt-keep-off = Không, cảm ơn
 steady-refresh-prompt-settings = Thay đổi nó sau trong Cài đặt > { $page } > { $group }.
 gpu-automatic = tự động
 gpu-high-performance = Hiệu suất cao
 gpu-power-saving = Tiết kiệm điện
-gpu-automatic-description = Hãy để Serein chọn GPU có thể vẽ được cửa sổ này.
+gpu-automatic-description = Hãy để KaraChat chọn GPU có thể vẽ được cửa sổ này.
 gpu-high-performance-description = Sử dụng card đồ họa rời khi có sẵn.
 gpu-power-saving-description = Sử dụng đồ họa tích hợp để tiết kiệm pin.
 direct-messages = Tin nhắn trực tiếp
@@ -236,7 +236,7 @@ account-menu-custom-status-editor-clear-after = Xóa sau
 # Context: custom_status_editor
 account-menu-custom-status-editor-no-custom-status = Không có trạng thái tùy chỉnh
 # Context: custom_status_editor
-account-menu-custom-status-editor-serein-clears-it = Serein xóa nó
+account-menu-custom-status-editor-serein-clears-it = KaraChat xóa nó
 # Context: custom_status_editor
 account-menu-custom-status-editor-status-text = Văn bản trạng thái
 # Context: custom_status_editor
@@ -1216,7 +1216,7 @@ fonts-show-loading = Đang tải phông chữ đã cài đặt…
 fonts-show-no-match = Không có phông chữ được cài đặt nào phù hợp với tìm kiếm của bạn.
 fonts-show-none-installed = Không tìm thấy phông chữ nào được cài đặt trên hệ thống này.
 # Context: show
-fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = Phông chữ được cài đặt trên thiết bị này, tối đa 32 MiB. Một bản sao được lưu cho Serein. Mã giữ phông chữ đơn cách của nó.
+fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = Phông chữ được cài đặt trên thiết bị này, tối đa 32 MiB. Một bản sao được lưu cho KaraChat. Mã giữ phông chữ đơn cách của nó.
 # Context: show
 fonts-show-typography = kiểu chữ
 
@@ -1736,7 +1736,7 @@ keybinds-row-reset = Đặt lại
 # Context: show_voice
 keybinds-show-voice-enable-global-keybinds = Kích hoạt tổ hợp phím chung
 # Context: show_voice
-keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Sử dụng phím tắt bằng giọng nói trong khi ứng dụng khác đang được tập trung. Khi tắt, các phím tắt chỉ hoạt động khi Serein đang tập trung.
+keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Sử dụng phím tắt bằng giọng nói trong khi ứng dụng khác đang được tập trung. Khi tắt, các phím tắt chỉ hoạt động khi KaraChat đang tập trung.
 
 ## crates/ui/src/lib.rs
 # Context: account_card
@@ -1814,7 +1814,7 @@ main-restoring-checking-your-saved-login = Kiểm tra thông tin đăng nhập �
 # Context: restoring
 main-restoring-connecting-to-discord = Kết nối với Discord
 # Context: restoring_screen
-main-restoring-screen-serein = Serein
+main-restoring-screen-serein = KaraChat
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = Sử dụng một tài khoản khác
 # Context: restoring_screen
@@ -1824,11 +1824,11 @@ main-sign-in-accounts-saved-accounts = Tài khoản đã lưu
 # Context: sign_in_consent
 main-sign-in-consent-passwords-and-2fa-stay-on-discord-s-own-login-page = Mật khẩu và 2FA vẫn ở trên trang đăng nhập của Discord. Chỉ mã thông báo phiên được lưu giữ trong kho thông tin xác thực hệ điều hành của bạn.
 # Context: sign_in_disclosures
-main-sign-in-disclosures-about-serein = Về Serein
+main-sign-in-disclosures-about-serein = Về KaraChat
 # Context: sign_in_disclosures
 main-sign-in-disclosures-connect-with-this-token = Kết nối với mã thông báo này
 # Context: sign_in_disclosures
-main-sign-in-disclosures-for-owners-who-already-hold-a-valid-discord-session-token = Dành cho chủ sở hữu đã giữ mã thông báo phiên Discord hợp lệ, chẳng hạn như từ một bản cài đặt Serein đã đăng nhập khác. Mật khẩu và 2FA không bao giờ được sử dụng ở đây; điều này bỏ qua hoàn toàn trang đăng nhập được lưu trữ của Discord.
+main-sign-in-disclosures-for-owners-who-already-hold-a-valid-discord-session-token = Dành cho chủ sở hữu đã giữ mã thông báo phiên Discord hợp lệ, chẳng hạn như từ một bản cài đặt KaraChat đã đăng nhập khác. Mật khẩu và 2FA không bao giờ được sử dụng ở đây; điều này bỏ qua hoàn toàn trang đăng nhập được lưu trữ của Discord.
 # Context: sign_in_disclosures
 main-sign-in-disclosures-forget-saved-login = Quên thông tin đăng nhập đã lưu
 # Context: sign_in_disclosures
@@ -1842,7 +1842,7 @@ main-sign-in-header-sign-in-with-your-discord-account-to-get-started = Đăng nh
 # Context: sign_in_header
 main-sign-in-header-welcome-back = Chào mừng trở lại
 # Context: sign_in_header
-main-sign-in-header-welcome-to-serein = Chào mừng đến với Serein
+main-sign-in-header-welcome-to-serein = Chào mừng đến với KaraChat
 # Context: sign_in_preview
 main-sign-in-status-copy-failure-details = Sao chép chi tiết lỗi
 main-sign-in-preview-explore-the-offline-preview = Khám phá bản xem trước ngoại tuyến
@@ -1851,7 +1851,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = Cuộc trò ch
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = Nguồn mở và độc lập · Không liên kết với Discord
 # Context: sign_in_screen
-main-sign-in-screen-serein = Serein
+main-sign-in-screen-serein = KaraChat
 # Context: ui
 main-ui-cancel = Hủy bỏ
 # Context: ui
@@ -2521,13 +2521,13 @@ screen-body-refresh = Làm mới
 # Context: body
 screen-body-screen-or-window = Màn hình hoặc cửa sổ
 # Context: body
-screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Gửi những gì máy Mac của bạn phát cùng với màn hình. Âm thanh cuộc gọi của Serein bị bỏ qua.
+screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Gửi những gì máy Mac của bạn phát cùng với màn hình. Âm thanh cuộc gọi của KaraChat bị bỏ qua.
 # Context: body
-screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Chia sẻ âm thanh từ các ứng dụng khác, ngay cả khi chia sẻ một cửa sổ. Âm thanh của Serein bị bỏ đi.
+screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Chia sẻ âm thanh từ các ứng dụng khác, ngay cả khi chia sẻ một cửa sổ. Âm thanh của KaraChat bị bỏ đi.
 # Context: body
 screen-body-share-system-audio = Chia sẻ âm thanh hệ thống
 # Context: body
-screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Chia sẻ âm thanh của ứng dụng được chia sẻ hoặc âm thanh của mọi ứng dụng khác khi chia sẻ màn hình. Âm thanh của Serein bị bỏ đi.
+screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Chia sẻ âm thanh của ứng dụng được chia sẻ hoặc âm thanh của mọi ứng dụng khác khi chia sẻ màn hình. Âm thanh của KaraChat bị bỏ đi.
 # Context: body
 screen-body-show-cursor = Hiển thị con trỏ
 # Context: body
@@ -3690,7 +3690,7 @@ settings-activity-added-games = Trò chơi đã thêm
 # Context: activity_settings
 settings-activity-no-games-added = Không có trò chơi nào được thêm vào
 # Context: activity_settings
-settings-activity-hidden = Ẩn. Serein sẽ không phát hiện ra trò chơi này.
+settings-activity-hidden = Ẩn. KaraChat sẽ không phát hiện ra trò chơi này.
 # Context: activity_settings
 settings-activity-detected = Được phát hiện tự động
 # Context: activity_settings
@@ -3712,7 +3712,7 @@ settings-activity-click-to-rename = Bấm để đổi tên
 # Context: activity_settings
 settings-activity-add-a-game = Thêm một trò chơi
 # Context: activity_settings
-settings-activity-choose-program = Chọn một chương trình đang chạy. Serein hiển thị nó dưới dạng trò chơi của bạn bất cứ khi nào nó chạy.
+settings-activity-choose-program = Chọn một chương trình đang chạy. KaraChat hiển thị nó dưới dạng trò chơi của bạn bất cứ khi nào nó chạy.
 # Context: activity_settings
 settings-activity-search-programs = Tìm kiếm các chương trình đang chạy
 # Context: activity_settings
@@ -3740,7 +3740,7 @@ settings-appearance-settings-primary-color = Màu cơ bản
 # Context: appearance_settings
 settings-appearance-settings-reset = Đặt lại
 # Context: appearance_settings
-settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Khởi động lại Serein sau khi thay đổi điều này. Chủ đề có thể tùy chỉnh hiệu ứng khi được bật.
+settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Khởi động lại KaraChat sau khi thay đổi điều này. Chủ đề có thể tùy chỉnh hiệu ứng khi được bật.
 # Context: appearance_settings
 settings-appearance-settings-the-active-theme-brings-its-own-accent-it-takes-over = Chủ đề đang hoạt động mang lại điểm nhấn riêng; nó sẽ tiếp quản trong khi chủ đề đang được sử dụng.
 # Context: appearance_settings
@@ -3775,11 +3775,11 @@ settings-storage-page-clear-cache = Xóa bộ nhớ đệm
 # Context: storage_page
 settings-storage-page-local-storage = Bộ nhớ cục bộ
 # Context: storage_page
-settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Tin nhắn và bản nháp được lưu vào bộ nhớ đệm trên thiết bị này bên trong các tệp được giới hạn, tách biệt với tài khoản. Dữ liệu bộ đệm không được Serein mã hóa; mã thông báo đăng nhập đã lưu sử dụng kho thông tin xác thực của hệ điều hành.
+settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Tin nhắn và bản nháp được lưu vào bộ nhớ đệm trên thiết bị này bên trong các tệp được giới hạn, tách biệt với tài khoản. Dữ liệu bộ đệm không được KaraChat mã hóa; mã thông báo đăng nhập đã lưu sử dụng kho thông tin xác thực của hệ điều hành.
 # Context: storage_page
 settings-storage-page-removes-cached-messages-and-media-drafts-and-your-login-stay = Xóa tin nhắn và phương tiện được lưu trong bộ nhớ cache. Bản nháp và thời gian đăng nhập của bạn.
 # Context: storage_page
-settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = Serein không thu thập dữ liệu đo từ xa hoặc tải lên chẩn đoán. Discord giữ lại dữ liệu phía dịch vụ theo chính sách riêng của mình.
+settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = KaraChat không thu thập dữ liệu đo từ xa hoặc tải lên chẩn đoán. Discord giữ lại dữ liệu phía dịch vụ theo chính sách riêng của mình.
 # Context: storage_page
 settings-storage-page-your-privacy = Quyền riêng tư của bạn
 # Context: cosmetic_settings
@@ -4396,7 +4396,7 @@ verification-show-verification-required = Yêu cầu xác minh
 # Context: show
 verification-show-verify = Xác minh
 # Context: show
-verification-show-safer-in-the-official-discord-app = Việc hoàn thành bước kiểm tra này trong ứng dụng Discord chính thức sẽ an toàn hơn. Discord có thể yêu cầu các tài khoản mới hơn xác minh số điện thoại sau khi kiểm tra được giải quyết trong Serein.
+verification-show-safer-in-the-official-discord-app = Việc hoàn thành bước kiểm tra này trong ứng dụng Discord chính thức sẽ an toàn hơn. Discord có thể yêu cầu các tài khoản mới hơn xác minh số điện thoại sau khi kiểm tra được giải quyết trong KaraChat.
 # Context: show
 verification-show-open-discord = Mở Discord
 
@@ -4809,7 +4809,7 @@ onboarding-rules-heading = Quy tắc máy chủ
 # Context: rules
 onboarding-rules-review = Người điều hành sẽ xem xét những câu trả lời này trước khi bạn có thể trò chuyện.
 # Context: field
-onboarding-field-unsupported = Máy chủ này đặt câu hỏi Serein chưa thể hiển thị. Hoàn tất việc tham gia vào ứng dụng Discord.
+onboarding-field-unsupported = Máy chủ này đặt câu hỏi KaraChat chưa thể hiển thị. Hoàn tất việc tham gia vào ứng dụng Discord.
 
 ## crates/ui/src/lib.rs
 # Context: composer
@@ -4860,7 +4860,7 @@ public-upload-host-litterbox = Lên tới 1 GB · tạm thời, xóa sau 72 gi�
 public-upload-over-limit = { $size } · vượt quá giới hạn tải lên Discord { $limit } của bạn
 public-upload-over-limit-server = { $size } · vượt quá giới hạn tải lên { $limit } của máy chủ này
 public-upload-uploading = Đang tải lên { $host } · { $sent } của { $total }
-public-upload-privacy = Bất kỳ ai có liên kết đều có thể mở tệp này. Nó được tải lên không thay đổi, bao gồm siêu dữ liệu, bên ngoài Discord và Serein không thể xóa nó sau này.
+public-upload-privacy = Bất kỳ ai có liên kết đều có thể mở tệp này. Nó được tải lên không thay đổi, bao gồm siêu dữ liệu, bên ngoài Discord và KaraChat không thể xóa nó sau này.
 public-upload-review = Chưa có gì được gửi. Thêm liên kết vào bản nháp của bạn hoặc sao chép nó, sau đó tự gửi.
 public-upload-return = Quay lại cuộc trò chuyện ban đầu để thêm liên kết của nó.
 public-upload-preparing = Đang chuẩn bị tải lên công khai…
@@ -5052,7 +5052,7 @@ reading-double-click-reaction = Phản ứng nhấp đúp
 
 ## crates/platform/src/app_menu.rs
 # Context: macos_menu_bar
-app-menu-about = Về Serein
+app-menu-about = Về KaraChat
 # Context: macos_menu_bar
 app-menu-updates = Kiểm tra cập nhật…
 # Context: macos_menu_bar
@@ -5060,13 +5060,13 @@ app-menu-settings = Cài đặt…
 # Context: macos_menu_bar
 app-menu-services = Dịch vụ
 # Context: macos_menu_bar
-app-menu-hide = Ẩn Serein
+app-menu-hide = Ẩn KaraChat
 # Context: macos_menu_bar
 app-menu-hide-others = Ẩn người khác
 # Context: macos_menu_bar
 app-menu-show-all = Hiển thị tất cả
 # Context: macos_menu_bar
-app-menu-quit = Thoát khỏi Serein
+app-menu-quit = Thoát khỏi KaraChat
 # Context: macos_menu_bar
 app-menu-file = Tập tin
 # Context: macos_menu_bar
@@ -5368,17 +5368,17 @@ new-message-cancel = Hủy bỏ
 setup-appearance-title = Biến nó thành của bạn
 setup-appearance-body = Chế độ và màu sắc áp dụng khi bạn chọn chúng
 setup-window-title = Nhìn qua cửa sổ
-setup-window-body = Hãy để màn hình của bạn hiển thị phía sau bảng điều khiển của Serein
+setup-window-body = Hãy để màn hình của bạn hiển thị phía sau bảng điều khiển của KaraChat
 setup-window-transparency-description = Chủ đề có thể điều chỉnh hiệu ứng khi nó được bật.
-setup-window-restart = Serein cần khởi động lại trước khi bật hoặc tắt độ trong suốt. Sự lựa chọn của bạn bây giờ đã được lưu.
+setup-window-restart = KaraChat cần khởi động lại trước khi bật hoặc tắt độ trong suốt. Sự lựa chọn của bạn bây giờ đã được lưu.
 setup-desktop-title = Trên máy tính để bàn của bạn
-setup-desktop-body = Serein có mở bằng máy tính của bạn, thanh tiêu đề và khay hay không
+setup-desktop-body = KaraChat có mở bằng máy tính của bạn, thanh tiêu đề và khay hay không
 setup-profiles-title = Hồ sơ mỹ phẩm
 setup-profiles-body = Thiết bị này thu hút những gì về mọi người và tên của họ
 setup-chat-title = Cách trò chuyện đọc
 setup-chat-body = Kích thước văn bản, khoảng cách tin nhắn và đồng hồ trên mỗi tin nhắn
 setup-notifications-title = Điều gì đến với bạn
-setup-notifications-body = Serein làm gì khi có tin nhắn đến khi bạn đang ở nơi khác
+setup-notifications-body = KaraChat làm gì khi có tin nhắn đến khi bạn đang ở nơi khác
 setup-notifications-desktop-description = Biểu ngữ cho tin nhắn trực tiếp và đề cập. Tinh chỉnh các máy chủ và kênh từ menu của chúng.
 setup-notifications-sounds = Âm thanh thông báo
 setup-notifications-sounds-description = Âm thanh tin nhắn, cuộc gọi và giọng nói. Chọn từng cái riêng lẻ trong Cài đặt.
@@ -5491,8 +5491,8 @@ native-login-qr-not-me = Không phải tôi, bắt đầu lại
 native-login-settings = Cài đặt
 native-login-more-token = Mã thông báo phiên
 native-login-more-web = Đăng nhập qua web
-native-login-token-detail = Dán mã thông báo phiên bạn đã có, ví dụ từ một bản cài đặt Serein khác.
-native-login-about-risk = Các ứng dụng không chính thức như Serein có thể khiến tài khoản Discord của bạn gặp rủi ro.
+native-login-token-detail = Dán mã thông báo phiên bạn đã có, ví dụ từ một bản cài đặt KaraChat khác.
+native-login-about-risk = Các ứng dụng không chính thức như KaraChat có thể khiến tài khoản Discord của bạn gặp rủi ro.
 native-login-about-storage = Tin nhắn và bản nháp được lưu đệm trên thiết bị này. Thông tin đăng nhập của bạn được giữ trong kho thông tin xác thực của hệ điều hành.
 native-login-web-detail = Mở trang đăng nhập của Discord trong một cửa sổ tạm thời. Cần cho khóa bảo mật và passkey.
 native-login-web-open = Mở trang đăng nhập của Discord
@@ -5701,9 +5701,9 @@ network-mode-system-description = Dùng các biến môi trường HTTP_PROXY, H
 network-mode-auto = Tự động
 network-mode-auto-description = Khi khởi động, thử kết nối trực tiếp, sau đó vượt DPI, rồi đến proxy Cloudflare WARP đang chạy sẵn.
 network-mode-dpi = Vượt DPI
-network-mode-dpi-description = Tách TLS ClientHello và phân giải tên miền qua HTTPS, chỉ bên trong Serein. Không cần driver hay quyền quản trị.
+network-mode-dpi-description = Tách TLS ClientHello và phân giải tên miền qua HTTPS, chỉ bên trong KaraChat. Không cần driver hay quyền quản trị.
 network-mode-warp = Cloudflare WARP
-network-mode-warp-description = Dùng chế độ proxy cục bộ của WARP. Bạn cần tự chuyển WARP sang chế độ proxy; Serein không bao giờ thay đổi nó.
+network-mode-warp-description = Dùng chế độ proxy cục bộ của WARP. Bạn cần tự chuyển WARP sang chế độ proxy; KaraChat không bao giờ thay đổi nó.
 network-mode-custom = Proxy tùy chỉnh
 network-mode-custom-description = Dùng proxy SOCKS5 hoặc HTTP(S).
 network-auto-group = Kiểm tra tự động
@@ -5714,7 +5714,7 @@ network-probe-checking = Đang kiểm tra cách kết nối tới Discord…
 network-probe-direct = Đã kết nối trực tiếp.
 network-probe-dpi = Đã kết nối bằng vượt DPI (phân mảnh { $size } B).
 network-probe-warp = Đã kết nối qua Cloudflare WARP.
-network-probe-failed = Lần kiểm tra không kết nối được tới Discord bằng tuyến nào. Serein giữ tuyến đang dùng, hoặc Trực tiếp nếu chưa có tuyến nào.
+network-probe-failed = Lần kiểm tra không kết nối được tới Discord bằng tuyến nào. KaraChat giữ tuyến đang dùng, hoặc Trực tiếp nếu chưa có tuyến nào.
 network-dpi-group = Vượt DPI
 network-dpi-split = Tách TLS ClientHello
 network-dpi-split-description = Gửi lần bắt tay TLS đầu tiên thành hai bản ghi và phân đoạn TCP. Cách này có thể vượt qua một số bộ lọc SNI nhưng không ẩn tên máy chủ.
@@ -5743,7 +5743,7 @@ network-auth-busy = Hãy đợi thay đổi thông tin xác thực hiện tại 
 network-auth-invalid = Dùng tên người dùng từ 1 đến 256 byte, không có dấu hai chấm, và mật khẩu tối đa 1024 byte; cả hai đều không được chứa ký tự điều khiển. SOCKS5 cho phép tối đa 255 byte cho mỗi mục và yêu cầu mật khẩu.
 network-apply = Áp dụng
 network-revert = Hoàn tác
-network-isolation-note = Chỉ các kết nối riêng của Serein dùng tuyến này. Các ứng dụng khác và cài đặt mạng của hệ thống không bị thay đổi. Âm thanh và video trong cuộc gọi vẫn dùng UDP trực tiếp.
+network-isolation-note = Chỉ các kết nối riêng của KaraChat dùng tuyến này. Các ứng dụng khác và cài đặt mạng của hệ thống không bị thay đổi. Âm thanh và video trong cuộc gọi vẫn dùng UDP trực tiếp.
 network-error-too-long = Địa chỉ quá dài.
 network-error-chunk = Kích thước phân mảnh phải từ 1 đến 64 byte.
 network-error-proxy-missing = Nhập địa chỉ proxy.
@@ -5752,7 +5752,7 @@ network-error-proxy-scheme = Dùng socks5://, socks5h://, http:// hoặc https:/
 network-error-proxy-port = Cổng phải từ 1 đến 65535.
 network-error-doh = Máy chủ DNS qua HTTPS phải bắt đầu bằng https://.
 network-error-saved = Cài đặt mạng đã lưu không hợp lệ. Các yêu cầu tới Discord bị tạm dừng cho đến khi bạn áp dụng cài đặt mới.
-network-error-relay = Serein không thể khởi động bộ chuyển tiếp proxy cục bộ và đang thử lại. Các yêu cầu tới Discord sẽ thất bại cho đến khi nó khởi động; chọn Trực tiếp để kết nối không qua nó.
+network-error-relay = KaraChat không thể khởi động bộ chuyển tiếp proxy cục bộ và đang thử lại. Các yêu cầu tới Discord sẽ thất bại cho đến khi nó khởi động; chọn Trực tiếp để kết nối không qua nó.
 network-captcha-unavailable = Tuyến mạng chưa dùng được nên trang xác minh chưa được mở. Hãy kiểm tra cài đặt Mạng rồi thử lại.
 
 server-privacy-title = Cài đặt quyền riêng tư
@@ -5919,7 +5919,7 @@ extensions-capability-server-control = Đề xuất thay đổi cài đặt máy
 extensions-capability-role-control = Đề xuất thay đổi vai trò máy chủ để phê duyệt
 extensions-capability-moderation-control = Đề xuất thay đổi vai trò, biệt danh, đuổi và dọn dẹp thành viên để phê duyệt
 extensions-capability-media-control = Đề xuất thay đổi camera, chia sẻ màn hình và thiết bị đa phương tiện cục bộ để phê duyệt
-extensions-capability-action-feedback = Nhận thông tin Serein có chấp nhận thao tác đã xác nhận hay không
+extensions-capability-action-feedback = Nhận thông tin KaraChat có chấp nhận thao tác đã xác nhận hay không
 extensions-capability-data-queries = Yêu cầu và đọc kết quả có giới hạn về tìm kiếm, ghim, chủ đề, thành viên, hồ sơ và GIF
 extensions-capability-messaging-settings = Đọc và đề xuất thay đổi quyền riêng tư nhắn tin của tài khoản để phê duyệt
 extensions-capability-guild-folders = Đọc và đề xuất thay đổi thư mục máy chủ để phê duyệt
@@ -6391,11 +6391,11 @@ guild-tag-error-rate-limited = Đã vượt quá giới hạn tốc độ. Vui l
 guild-tag-error-network = Kết nối thất bại.
 
 # Native system tray menu
-tray-show = Hiện Serein
-tray-minimize = Thu nhỏ Serein
+tray-show = Hiện KaraChat
+tray-minimize = Thu nhỏ KaraChat
 tray-mute = Tắt tiếng micrô
 tray-deafen = Tắt âm thanh
-tray-restart = Khởi động lại Serein
+tray-restart = Khởi động lại KaraChat
 tray-unread = Lượt nhắc đến và tin nhắn riêng chưa đọc: { $count }
 tray-in-voice = Trong kênh thoại: { $channel }
 
@@ -6444,7 +6444,7 @@ keybinds-action-push-to-mute = Nhấn để tắt micrô
 keybinds-action-toggle-mute = Bật hoặc tắt tiếng micrô
 keybinds-action-toggle-deafen = Bật hoặc tắt tiếng âm thanh và micrô
 keybinds-action-copy-issue-diagnostics = Sao chép thông tin chẩn đoán
-keybinds-section-navigation-description = Di chuyển trong Serein mà không cần dùng chuột.
+keybinds-section-navigation-description = Di chuyển trong KaraChat mà không cần dùng chuột.
 keybinds-section-chat = Trò chuyện
 keybinds-section-chat-description = Thực hiện thao tác trong cuộc trò chuyện đang mở.
 keybinds-section-messages-description = Phím tắt của ô soạn thảo chỉ hoạt động khi bạn đang viết.
@@ -6454,7 +6454,7 @@ keybinds-section-voice-description = Điều khiển micrô và âm thanh đến
 keybinds-release-delay = Độ trễ khi nhả phím nhấn để nói
 keybinds-release-delay-description = Tiếp tục truyền âm thanh trong chốc lát sau khi nhả phím để phần cuối của từ không bị cắt.
 keybinds-conflict = Đã được gán cho { $name }.
-keybinds-status-no-global-voice = Không có phím tắt giọng nói nào được đặt để hoạt động toàn cục. Chúng hoạt động khi cửa sổ Serein được lấy tiêu điểm.
+keybinds-status-no-global-voice = Không có phím tắt giọng nói nào được đặt để hoạt động toàn cục. Chúng hoạt động khi cửa sổ KaraChat được lấy tiêu điểm.
 
 # Runtime settings localization
 messaging-permissions-spam-all = Lọc mọi thư rác
@@ -6502,13 +6502,13 @@ voice-camera-loaded = Đã tải danh sách camera
 voice-camera-discovery-stopped = Đã dừng tìm camera
 voice-camera-discovery-failed = Tìm camera thất bại
 keybinds-status-ready = Đã bật phím tắt giọng nói toàn cục.
-keybinds-status-disabled = Đã tắt phím tắt toàn cục. Chúng hoạt động khi cửa sổ Serein có tiêu điểm.
+keybinds-status-disabled = Đã tắt phím tắt toàn cục. Chúng hoạt động khi cửa sổ KaraChat có tiêu điểm.
 keybinds-status-wayland-pending = Phê duyệt phím tắt giọng nói toàn cục trong hộp thoại desktop.
-keybinds-status-wayland-unavailable = Phím tắt toàn cục bị từ chối hoặc cổng GlobalShortcuts không khả dụng; vẫn hoạt động khi Serein có tiêu điểm.
-keybinds-status-unavailable = Phím tắt giọng nói toàn cục không khả dụng trên hệ thống này; hoạt động khi Serein có tiêu điểm.
-keybinds-status-invalid = Không thể đăng ký toàn cục một số phím tắt; vẫn hoạt động khi Serein có tiêu điểm.
-keybinds-status-modifier-required = Thêm Ctrl, Alt, Shift hoặc Command để dùng phím tắt toàn cục; vẫn hoạt động khi Serein có tiêu điểm.
-keybinds-status-input-monitoring = Cho phép Serein trong Cài đặt hệ thống > Quyền riêng tư và bảo mật > Giám sát đầu vào để dùng phím đơn trong ứng dụng khác.
+keybinds-status-wayland-unavailable = Phím tắt toàn cục bị từ chối hoặc cổng GlobalShortcuts không khả dụng; vẫn hoạt động khi KaraChat có tiêu điểm.
+keybinds-status-unavailable = Phím tắt giọng nói toàn cục không khả dụng trên hệ thống này; hoạt động khi KaraChat có tiêu điểm.
+keybinds-status-invalid = Không thể đăng ký toàn cục một số phím tắt; vẫn hoạt động khi KaraChat có tiêu điểm.
+keybinds-status-modifier-required = Thêm Ctrl, Alt, Shift hoặc Command để dùng phím tắt toàn cục; vẫn hoạt động khi KaraChat có tiêu điểm.
+keybinds-status-input-monitoring = Cho phép KaraChat trong Cài đặt hệ thống > Quyền riêng tư và bảo mật > Giám sát đầu vào để dùng phím đơn trong ứng dụng khác.
 extensions-ui-add-tool = Thêm công cụ mới vào cuộc trò chuyện.
 extensions-ui-description-anonymise-file-names = Đặt tên ngẫu nhiên cho tệp đính kèm để không gửi tên gốc. Có trên mọi nền tảng.
 extensions-ui-description-clear-urls = Tự động xóa thành phần theo dõi khỏi URL bạn gửi. Có trên mọi nền tảng.
@@ -6624,13 +6624,13 @@ sign-in-status-crashed = Cửa sổ đăng nhập đã đóng đột ngột. Hã
 sign-in-status-webkit = Cần có WebKitGTK 6.0 để mở cửa sổ này. Hãy cài đặt rồi thử lại.
 sign-in-status-incomplete = Chưa hoàn tất đăng nhập. Hãy thử lại.
 sign-in-status-expired = Phiên của bạn đã hết hạn. Hãy đăng nhập lại.
-sign-in-status-challenged = Discord yêu cầu một bước kiểm tra bảo mật mà Serein không hỗ trợ. Hãy hoàn tất trong ứng dụng chính thức.
+sign-in-status-challenged = Discord yêu cầu một bước kiểm tra bảo mật mà KaraChat không hỗ trợ. Hãy hoàn tất trong ứng dụng chính thức.
 sign-in-status-forbidden = Quyền truy cập bị từ chối
 sign-in-status-restricted = Tài khoản Discord của bạn cần được xử lý. Hãy kiểm tra trong ứng dụng chính thức.
 sign-in-status-blocked = Discord đã chặn yêu cầu này. Hãy kiểm tra trong ứng dụng chính thức.
 sign-in-status-network = Kết nối thất bại
 sign-in-status-ambiguous = Không thể xác nhận thao tác đã thành công hay chưa. Hãy kiểm tra trong ứng dụng chính thức trước khi thử lại.
-sign-in-status-protocol = Discord đã gửi phản hồi mà Serein không đọc được.
+sign-in-status-protocol = Discord đã gửi phản hồi mà KaraChat không đọc được.
 sign-in-status-capacity = Có quá nhiều dữ liệu để xử lý an toàn. Đã ngắt kết nối.
 sign-in-status-invalid = Phiên người dùng này không hợp lệ.
 sign-in-status-removing = Đang xóa thông tin đăng nhập đã lưu…
@@ -6641,7 +6641,7 @@ sign-in-status-account-removed = Đã xóa tài khoản đã lưu khỏi thiết
 sign-in-status-missing = Không có thông tin đăng nhập đã lưu cho tài khoản đó. Hãy đăng nhập lại để cập nhật.
 sign-in-status-switch-failed = Không thể lưu tài khoản này để chuyển đổi giữa các tài khoản. Hãy đăng nhập lại để thử lần nữa.
 sign-in-status-stored = Đã lưu thông tin đăng nhập trong kho thông tin xác thực của hệ điều hành
-sign-in-status-file = Không tìm thấy kho khóa hệ thống. Thông tin đăng nhập được lưu trong một tệp riêng tư trong thư mục dữ liệu của Serein.
+sign-in-status-file = Không tìm thấy kho khóa hệ thống. Thông tin đăng nhập được lưu trong một tệp riêng tư trong thư mục dữ liệu của KaraChat.
 sign-in-status-save-failed = Không thể lưu thông tin đăng nhập. Lần sau bạn sẽ cần đăng nhập lại.
 sign-in-status-removed = Đã xóa thông tin đăng nhập đã lưu
 sign-in-status-remove-failed = Không thể xóa thông tin đăng nhập đã lưu khỏi kho thông tin xác thực của hệ điều hành.

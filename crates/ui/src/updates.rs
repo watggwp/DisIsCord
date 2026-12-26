@@ -380,7 +380,7 @@ impl MessagingUi {
 		};
 
 		format!(
-			"- **Serein Version:** {} ({channel})\n- **Operating System:** {os} ({arch}){session_type}{package_type}{graphics}\n- **Display Scale:** {scale:.2}\n- **Theme:** {theme_mode} ({theme_variant})\n- **Update Channel:** {update_channel}\n- **Auto Update:** {}",
+			"- **KaraChat Version:** {} ({channel})\n- **Operating System:** {os} ({arch}){session_type}{package_type}{graphics}\n- **Display Scale:** {scale:.2}\n- **Theme:** {theme_mode} ({theme_variant})\n- **Update Channel:** {update_channel}\n- **Auto Update:** {}",
 			self.build.version,
 			if self.updates.auto_update {
 				"Enabled"
@@ -401,6 +401,14 @@ impl MessagingUi {
 	/// Version, update controls and support tools: the Updates settings page, also offered on the
 	/// sign-in screen.
 	pub(super) fn update_settings(&mut self, ui: &mut egui::Ui, demo: bool) {
+		if !demo {
+			design::card(ui, |ui| {
+				ui.heading(format!("KaraChat · {}", self.build.version));
+				ui.label(crate::i18n::translate("description-updates"));
+				ui.hyperlink_to("Serein", "https://github.com/ViceVerse-cz/Serein");
+			});
+			return;
+		}
 		let colors = design::palette(ui);
 		design::card(ui, |ui| {
 			ui.horizontal(|ui| {
@@ -472,7 +480,7 @@ impl MessagingUi {
 					ui.vertical(|ui| {
 						ui.spacing_mut().item_spacing.y = 2.0;
 						ui.label(
-							design::semibold(ui, format!("Serein {}", self.build.version), 17.0)
+							design::semibold(ui, format!("KaraChat {}", self.build.version), 17.0)
 								.color(colors.text_strong),
 						);
 						ui.add(

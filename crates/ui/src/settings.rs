@@ -2468,7 +2468,7 @@ fn preset_swatch(
 ) -> egui::Response {
 	let label = crate::i18n::translate_if_key(label);
 	let colors = design::palette(ui);
-	let (rect, response) = ui.allocate_exact_size(egui::vec2(76.0, 70.0), egui::Sense::click());
+	let (rect, response) = ui.allocate_exact_size(egui::vec2(118.0, 90.0), egui::Sense::click());
 	response.widget_info(|| {
 		egui::WidgetInfo::selected(egui::Role::RadioButton, true, selected, &label)
 	});
@@ -2476,28 +2476,38 @@ fn preset_swatch(
 	if response.hovered() || response.has_focus() {
 		painter.rect_filled(rect, 6, colors.hover);
 	}
-	let center = egui::pos2(rect.center().x, rect.top() + 24.0);
-	let [top, bottom] = swatch.backdrop.unwrap_or_else(|| {
-		// Opaque presets run from their lightest surface to their darkest one.
-		let mut surfaces = [swatch.chat, swatch.selected, swatch.base];
-		surfaces.sort_by(|a, b| design::luminance(*b).total_cmp(&design::luminance(*a)));
-		[surfaces[0], surfaces[2]]
-	});
-	gradient_circle(painter, center, 20.0, top, bottom);
-	painter.circle_stroke(
-		center,
-		20.0,
-		egui::Stroke::new(
-			if selected { 2.5 } else { 1.0 },
-			if selected {
-				colors.accent
-			} else {
-				colors.border
-			},
-		),
-	);
+	// A miniature chat lets the user compare surface contrast before switching.
+	let frame = egui::Rect::from_min_size(rect.min + egui::vec2(5.0, 5.0), egui::vec2(108.0, 60.0));
+	let at = |x: f32, y: f32| frame.min + egui::vec2(x, y);
+	let block = |x, y, w, h, color| {
+		let r = egui::Rect::from_min_size(at(x, y), egui::vec2(w, h));
+		painter.rect_filled(r, 2, color);
+	};
+	let [top, bottom] = swatch.backdrop.unwrap_or([swatch.base, swatch.chat]);
+	painter.rect_filled(frame, 9, top);
+	painter.rect_filled(frame.shrink(2.0), 8, bottom);
+	block(3.0, 3.0, 14.0, 54.0, swatch.base);
+	block(17.0, 3.0, 23.0, 54.0, swatch.sidebar);
+	block(40.0, 3.0, 65.0, 54.0, swatch.chat);
+	for y in [12.0, 24.0, 36.0] {
+		painter.circle_filled(at(10.0, y), 4.0, swatch.accent);
+		block(21.0, y - 1.0, 14.0, 2.0, swatch.muted);
+	}
+	for (y, tint) in [(15.0, swatch.link), (31.0, swatch.positive)] {
+		painter.circle_filled(at(50.0, y), 4.0, tint);
+		block(58.0, y - 3.0, 19.0, 2.0, swatch.text_strong);
+		block(58.0, y + 2.0, 33.0, 2.0, swatch.muted);
+	}
+	block(46.0, 44.0, 53.0, 9.0, swatch.raised);
+	let stroke = if selected {
+		egui::Stroke::new(2.0, colors.accent)
+	} else {
+		egui::Stroke::new(1.0, colors.border)
+	};
+	painter.rect_stroke(frame, 9, stroke, egui::StrokeKind::Inside);
 	if selected {
-		painter.circle_filled(center, 10.0, colors.accent);
+		let center = at(97.0, 11.0);
+		painter.circle_filled(center, 9.0, colors.accent);
 		icons::paint(
 			painter,
 			icons::Icon::Check,
@@ -2506,10 +2516,10 @@ fn preset_swatch(
 		);
 	}
 	painter.text(
-		egui::pos2(rect.center().x, rect.bottom() - 10.0),
+		egui::pos2(rect.center().x, rect.bottom() - 13.0),
 		egui::Align2::CENTER_CENTER,
 		&label,
-		egui::FontId::proportional(11.0),
+		egui::FontId::proportional(12.0),
 		if selected {
 			colors.text_strong
 		} else {
@@ -2517,30 +2527,6 @@ fn preset_swatch(
 		},
 	);
 	response
-}
-
-/// Diagonal gradient from `top` (top-left) to `bottom` (bottom-right), like the window backdrop.
-fn gradient_circle(
-	painter: &egui::Painter,
-	center: egui::Pos2,
-	radius: f32,
-	top: egui::Color32,
-	bottom: egui::Color32,
-) {
-	const SEGMENTS: u32 = 48;
-	let color_at = |offset: egui::Vec2| {
-		let t = (offset.x + offset.y) / (2.0 * std::f32::consts::SQRT_2 * radius) + 0.5;
-		top.lerp_to_gamma(bottom, t)
-	};
-	let mut mesh = egui::Mesh::default();
-	mesh.colored_vertex(center, color_at(egui::Vec2::ZERO));
-	for i in 0..SEGMENTS {
-		let offset =
-			egui::Vec2::angled(i as f32 * std::f32::consts::TAU / SEGMENTS as f32) * radius;
-		mesh.colored_vertex(center + offset, color_at(offset));
-		mesh.add_triangle(0, 1 + i, 1 + (i + 1) % SEGMENTS);
-	}
-	painter.add(egui::Shape::mesh(mesh));
 }
 
 /// One switch per cosmetic under a master that shows everything or nothing; Settings and

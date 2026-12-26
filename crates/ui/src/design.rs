@@ -410,7 +410,7 @@ const CAMELLIA: KaraPalette = KaraPalette {
 
 fn kara_palette(dark: bool, scheme: KaraPalette) -> Palette {
 	let [base, side, chat, raised, hover, selected, border] =
-		if dark { scheme.dark } else { scheme.light }.map(rgb);
+		(if dark { scheme.dark } else { scheme.light }).map(rgb);
 	let mut p = if dark {
 		dark_common(base, side, chat, raised, hover, selected, border)
 	} else {

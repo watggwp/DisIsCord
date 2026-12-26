@@ -1,0 +1,61 @@
+{
+  "manifest": {
+    "api_version": 1,
+    "id": "karachat-camellia",
+    "name": "KaraChat Camellia",
+    "version": "1.0.0",
+    "author": "KaraMaiL",
+    "license": "MIT",
+    "source": "",
+    "kind": "theme",
+    "capabilities": [],
+    "actions": []
+  },
+  "theme": {
+    "dark": {
+      "colors": {
+        "base": "#1c111a",
+        "sidebar": "#281a23",
+        "chat": "#30202c",
+        "raised": "#412d3b",
+        "hover": "#4a3242",
+        "selected": "#59354b",
+        "border": "#513848",
+        "text": "#e2e0ed",
+        "text_strong": "#faf8ff",
+        "muted": "#b3b0c4",
+        "link": "#ffaac4",
+        "accent": "#ac335e",
+        "accent_text": "#ffffff",
+        "mention_bg": "#ac335e48",
+        "mention_text": "#ffaac4"
+      }
+    },
+    "light": {
+      "colors": {
+        "base": "#f5e0e6",
+        "sidebar": "#fcf0f1",
+        "chat": "#fffaf9",
+        "raised": "#ffeaef",
+        "hover": "#fce2e9",
+        "selected": "#f9d1dc",
+        "border": "#efd8de",
+        "text": "#322d41",
+        "text_strong": "#17142b",
+        "muted": "#5d586c",
+        "link": "#ac335e",
+        "accent": "#ac335e",
+        "accent_text": "#ffffff",
+        "mention_bg": "#ac335e1c",
+        "mention_text": "#ac335e"
+      }
+    },
+    "style": {
+      "body_size": 16,
+      "widget_radius": 10,
+      "window_radius": 14,
+      "menu_radius": 12,
+      "control_height": 34
+    }
+  }
+}

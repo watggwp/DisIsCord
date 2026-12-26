@@ -3,7 +3,7 @@
 language-system = System
 language-group = Language
 language-label = Display language
-language-description = Choose Serein's language. Discord content is never translated.
+language-description = Choose KaraChat's language. Discord content is never translated.
 section-app = App settings
 section-customization = Customization
 page-account = My Account
@@ -24,16 +24,16 @@ page-themes = Themes
 description-account = The Discord account signed in on this device.
 description-profile = Choose how you appear across Discord.
 description-general = Startup, window and graphics behavior on this device.
-description-network = Proxy and DPI bypass for Serein's own connections on this device.
+description-network = Proxy and DPI bypass for KaraChat's own connections on this device.
 description-appearance = Theme, colours, window effects and layout.
 description-chat = How messages, media, links and scrolling behave.
 description-messaging-permissions = Control who can contact you and how messages are filtered.
 description-notifications = Choose which notifications you receive and how they appear.
-description-registered-games = Share what you play, and fix or add the games Serein detects.
+description-registered-games = Share what you play, and fix or add the games KaraChat detects.
 description-voice = Microphone, speakers, camera and voice processing.
-description-keybinds = Keyboard shortcuts for Serein.
-description-storage = What Serein keeps on this device.
-description-updates = Keep Serein up to date on this device.
+description-keybinds = Keyboard shortcuts for KaraChat.
+description-storage = What KaraChat keeps on this device.
+description-updates = Personal build of KaraChat. Rebuild from source to update.
 description-extensions = Manage community plugins.
 description-themes = Choose a community theme.
 theme-maker = Theme maker
@@ -45,44 +45,44 @@ log-out = Log out
 unofficial = Unofficial · not endorsed by Discord
 offline-preview = Offline preview · changes stay in this session and are never sent.
 general-startup = Startup
-general-open-at-startup = Open Serein when your computer starts
-general-open-at-startup-description = Serein signs in and connects in the background.
+general-open-at-startup = Open KaraChat when your computer starts
+general-open-at-startup-description = KaraChat signs in and connects in the background.
 general-start-minimized = Start minimized
 general-start-minimized-description = Start in the background, out of your way.
 general-startup-unavailable = Automatic startup is available on Windows and macOS.
 general-window = Window
 general-hide-decorations = No title bar
-general-hide-decorations-description = For tiling window managers: remove every title bar and border, including Serein's own. Move, resize and close Serein with your window manager.
+general-hide-decorations-description = For tiling window managers: remove every title bar and border, including KaraChat's own. Move, resize and close KaraChat with your window manager.
 general-custom-title-bar = Custom title bar
-general-custom-title-bar-description = Replace the system title bar with Serein's own GTK 4 style header bar.
-general-hide-title-bar = Hide Serein title bar
+general-custom-title-bar-description = Replace the system title bar with KaraChat's own GTK 4 style header bar.
+general-hide-title-bar = Hide KaraChat title bar
 general-hide-title-bar-description = Use the system title bar and window buttons instead.
 general-hide-title-bar-driver-required = Required on Windows with Intel OpenGL so the window contents align with its frame.
-general-keep-menu-bar = Keep Serein in the menu bar
-general-keep-system-tray = Keep Serein in the system tray
-general-menu-bar-description = Closing the window keeps Serein in the menu bar. Quit from its menu to exit.
-general-linux-tray-description = Closing keeps Serein running. Use the tray to show, minimize or quit.
-general-windows-tray-description = Closing the window keeps Serein in the notification area. Quit from its menu to exit.
+general-keep-menu-bar = Keep KaraChat in the menu bar
+general-keep-system-tray = Keep KaraChat in the system tray
+general-menu-bar-description = Closing the window keeps KaraChat in the menu bar. Quit from its menu to exit.
+general-linux-tray-description = Closing keeps KaraChat running. Use the tray to show, minimize or quit.
+general-windows-tray-description = Closing the window keeps KaraChat in the notification area. Quit from its menu to exit.
 general-tray-unavailable = The tray is unavailable on this platform.
 general-tray-host-lost = Tray host lost. The icon returns when a StatusNotifier host starts.
 general-graphics = Graphics
 general-render-with = Render with
 general-graphics-api = Graphics API
-general-graphics-api-description = Takes effect after restarting Serein. Uses Automatic if the selected API cannot draw this window.
+general-graphics-api-description = Takes effect after restarting KaraChat. Uses Automatic if the selected API cannot draw this window.
 general-graphics-api-env-override = WGPU_BACKEND controls the API for this launch. Remove that environment override to use this setting.
-general-gpu-restart = Takes effect the next time Serein starts.
+general-gpu-restart = Takes effect the next time KaraChat starts.
 general-gpu-current-prefix = Currently drawing with
 general-steady-refresh-rate = Steady refresh rate
-general-steady-refresh-rate-description = While Serein is the active window, draw at the display's refresh rate so variable refresh rate (VRR, G-SYNC, FreeSync) displays can hold one rate instead of flickering. Uses more power.
+general-steady-refresh-rate-description = While KaraChat is the active window, draw at the display's refresh rate so variable refresh rate (VRR, G-SYNC, FreeSync) displays can hold one rate instead of flickering. Uses more power.
 steady-refresh-prompt-title = G-SYNC display detected
-steady-refresh-prompt-body = Serein only redraws when something changes, which can make a G-SYNC display flicker while Serein is the active window. Steady refresh rate avoids that by drawing at the display's refresh rate, and uses more power. Turn it on?
+steady-refresh-prompt-body = KaraChat only redraws when something changes, which can make a G-SYNC display flicker while KaraChat is the active window. Steady refresh rate avoids that by drawing at the display's refresh rate, and uses more power. Turn it on?
 steady-refresh-prompt-turn-on = Turn on
 steady-refresh-prompt-keep-off = No thanks
 steady-refresh-prompt-settings = Change it later in Settings > { $page } > { $group }.
 gpu-automatic = Automatic
 gpu-high-performance = High performance
 gpu-power-saving = Power saving
-gpu-automatic-description = Let Serein choose the GPU that can draw this window.
+gpu-automatic-description = Let KaraChat choose the GPU that can draw this window.
 gpu-high-performance-description = Use the discrete graphics card when one is available.
 gpu-power-saving-description = Use integrated graphics to save battery.
 direct-messages = Direct Messages
@@ -236,7 +236,7 @@ account-menu-custom-status-editor-clear-after = Clear after
 # Context: custom_status_editor
 account-menu-custom-status-editor-no-custom-status = No custom status
 # Context: custom_status_editor
-account-menu-custom-status-editor-serein-clears-it = Serein clears it
+account-menu-custom-status-editor-serein-clears-it = KaraChat clears it
 # Context: custom_status_editor
 account-menu-custom-status-editor-status-text = Status text
 # Context: custom_status_editor
@@ -1220,7 +1220,7 @@ fonts-show-loading = Loading installed fonts…
 fonts-show-no-match = No installed font matches your search.
 fonts-show-none-installed = No installed fonts were found on this system.
 # Context: show
-fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = Fonts installed on this device, up to 32 MiB. A copy is saved for Serein. Code keeps its monospace font.
+fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = Fonts installed on this device, up to 32 MiB. A copy is saved for KaraChat. Code keeps its monospace font.
 # Context: show
 fonts-show-typography = Typography
 
@@ -1740,7 +1740,7 @@ keybinds-row-reset = Reset
 # Context: show_voice
 keybinds-show-voice-enable-global-keybinds = Enable global keybinds
 # Context: show_voice
-keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Use voice shortcuts while another app is focused. When off, shortcuts only work while Serein is focused.
+keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Use voice shortcuts while another app is focused. When off, shortcuts only work while KaraChat is focused.
 
 ## crates/ui/src/lib.rs
 # Context: account_card
@@ -1818,7 +1818,7 @@ main-restoring-checking-your-saved-login = Checking your saved login
 # Context: restoring
 main-restoring-connecting-to-discord = Connecting to Discord
 # Context: restoring_screen
-main-restoring-screen-serein = Serein
+main-restoring-screen-serein = KaraChat
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = Use a different account
 # Context: restoring_screen
@@ -1826,7 +1826,7 @@ main-restoring-screen-welcome-back = Welcome back
 # Context: sign_in_accounts
 main-sign-in-accounts-saved-accounts = Saved accounts
 # Context: sign_in_disclosures
-main-sign-in-disclosures-about-serein = About Serein
+main-sign-in-disclosures-about-serein = About KaraChat
 # Context: sign_in_disclosures
 main-sign-in-disclosures-connect-with-this-token = Connect with this token
 # Context: sign_in_disclosures
@@ -1840,7 +1840,7 @@ main-sign-in-header-sign-in-with-your-discord-account-to-get-started = Sign in w
 # Context: sign_in_header
 main-sign-in-header-welcome-back = Welcome back
 # Context: sign_in_header
-main-sign-in-header-welcome-to-serein = Welcome to Serein
+main-sign-in-header-welcome-to-serein = Welcome to KaraChat
 # Context: sign_in_preview
 main-sign-in-status-copy-failure-details = Copy failure details
 main-sign-in-preview-explore-the-offline-preview = Explore the offline preview
@@ -1849,7 +1849,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = Sample convers
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = Independent and open source · Not affiliated with Discord
 # Context: sign_in_screen
-main-sign-in-screen-serein = Serein
+main-sign-in-screen-serein = KaraChat
 # Context: ui
 main-ui-cancel = Cancel
 # Context: ui
@@ -2519,13 +2519,13 @@ screen-body-refresh = Refresh
 # Context: body
 screen-body-screen-or-window = Screen or window
 # Context: body
-screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Send what your Mac plays along with the screen. Serein's own call audio is left out.
+screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Send what your Mac plays along with the screen. KaraChat's own call audio is left out.
 # Context: body
-screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Share sound from other apps, even when sharing one window. Serein's own audio is left out.
+screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Share sound from other apps, even when sharing one window. KaraChat's own audio is left out.
 # Context: body
 screen-body-share-system-audio = Share system audio
 # Context: body
-screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Share the shared app's sound, or every other app's sound when sharing a screen. Serein's own audio is left out.
+screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Share the shared app's sound, or every other app's sound when sharing a screen. KaraChat's own audio is left out.
 # Context: body
 screen-body-show-cursor = Show cursor
 # Context: body
@@ -3702,7 +3702,7 @@ settings-activity-added-games = Added Games
 # Context: activity_settings
 settings-activity-no-games-added = No games added
 # Context: activity_settings
-settings-activity-hidden = Hidden. Serein will not detect this game.
+settings-activity-hidden = Hidden. KaraChat will not detect this game.
 # Context: activity_settings
 settings-activity-detected = Detected automatically
 # Context: activity_settings
@@ -3724,7 +3724,7 @@ settings-activity-click-to-rename = Click to rename
 # Context: activity_settings
 settings-activity-add-a-game = Add a game
 # Context: activity_settings
-settings-activity-choose-program = Choose a running program. Serein shows it as your game whenever it runs.
+settings-activity-choose-program = Choose a running program. KaraChat shows it as your game whenever it runs.
 # Context: activity_settings
 settings-activity-search-programs = Search running programs
 # Context: activity_settings
@@ -3746,7 +3746,7 @@ settings-appearance-settings-primary-color = Primary color
 # Context: appearance_settings
 settings-appearance-settings-reset = Reset
 # Context: appearance_settings
-settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Restart Serein after changing this. Themes can customize effects while enabled.
+settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Restart KaraChat after changing this. Themes can customize effects while enabled.
 # Context: appearance_settings
 settings-appearance-settings-the-active-theme-brings-its-own-accent-it-takes-over = The active theme brings its own accent; it takes over while the theme is in use.
 # Context: appearance_settings
@@ -3781,11 +3781,11 @@ settings-storage-page-clear-cache = Clear cache
 # Context: storage_page
 settings-storage-page-local-storage = Local storage
 # Context: storage_page
-settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Messages and drafts are cached on this device inside bounded, account-isolated files. Cache data is not encrypted by Serein; saved login tokens use the OS credential store.
+settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Messages and drafts are cached on this device inside bounded, account-isolated files. Cache data is not encrypted by KaraChat; saved login tokens use the OS credential store.
 # Context: storage_page
 settings-storage-page-removes-cached-messages-and-media-drafts-and-your-login-stay = Removes cached messages and media. Drafts and your login stay.
 # Context: storage_page
-settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = Serein does not collect telemetry or upload diagnostics. Discord retains service-side data according to its own policies.
+settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = KaraChat does not collect telemetry or upload diagnostics. Discord retains service-side data according to its own policies.
 # Context: storage_page
 settings-storage-page-your-privacy = Your privacy
 # Context: cosmetic_settings
@@ -4402,7 +4402,7 @@ verification-show-verification-required = Verification required
 # Context: show
 verification-show-verify = Verify
 # Context: show
-verification-show-safer-in-the-official-discord-app = Completing this check in the official Discord app is safer. Discord may ask newer accounts to verify a phone number after a check solved in Serein.
+verification-show-safer-in-the-official-discord-app = Completing this check in the official Discord app is safer. Discord may ask newer accounts to verify a phone number after a check solved in KaraChat.
 # Context: show
 verification-show-open-discord = Open Discord
 
@@ -4825,7 +4825,7 @@ onboarding-rules-heading = Server rules
 # Context: rules
 onboarding-rules-review = A moderator reviews these answers before you can chat.
 # Context: field
-onboarding-field-unsupported = This server asks a question Serein can't show yet. Finish joining in the Discord app.
+onboarding-field-unsupported = This server asks a question KaraChat can't show yet. Finish joining in the Discord app.
 
 ## crates/ui/src/lib.rs
 # Context: composer
@@ -4876,7 +4876,7 @@ public-upload-host-litterbox = Up to 1 GB · temporary, deleted after 72 hours
 public-upload-over-limit = { $size } · over your { $limit } Discord upload limit
 public-upload-over-limit-server = { $size } · over this server’s { $limit } upload limit
 public-upload-uploading = Uploading to { $host } · { $sent } of { $total }
-public-upload-privacy = Anyone with the link can open this file. It is uploaded unchanged, metadata included, outside Discord, and Serein cannot delete it later.
+public-upload-privacy = Anyone with the link can open this file. It is uploaded unchanged, metadata included, outside Discord, and KaraChat cannot delete it later.
 public-upload-review = Nothing is sent yet. Add the link to your draft or copy it, then send it yourself.
 public-upload-return = Return to the original conversation to add its link.
 public-upload-preparing = Preparing public upload…
@@ -5068,7 +5068,7 @@ reading-double-click-reaction = Double-click reaction
 
 ## crates/platform/src/app_menu.rs
 # Context: macos_menu_bar
-app-menu-about = About Serein
+app-menu-about = About KaraChat
 # Context: macos_menu_bar
 app-menu-updates = Check for Updates…
 # Context: macos_menu_bar
@@ -5076,13 +5076,13 @@ app-menu-settings = Settings…
 # Context: macos_menu_bar
 app-menu-services = Services
 # Context: macos_menu_bar
-app-menu-hide = Hide Serein
+app-menu-hide = Hide KaraChat
 # Context: macos_menu_bar
 app-menu-hide-others = Hide Others
 # Context: macos_menu_bar
 app-menu-show-all = Show All
 # Context: macos_menu_bar
-app-menu-quit = Quit Serein
+app-menu-quit = Quit KaraChat
 # Context: macos_menu_bar
 app-menu-file = File
 # Context: macos_menu_bar
@@ -5388,17 +5388,17 @@ new-message-cancel = Cancel
 setup-appearance-title = Make it yours
 setup-appearance-body = Mode and colours apply as you pick them
 setup-window-title = See through the window
-setup-window-body = Let your desktop show behind Serein's panels
+setup-window-body = Let your desktop show behind KaraChat's panels
 setup-window-transparency-description = Themes can tune the effect while it is on.
-setup-window-restart = Serein needs a restart before transparency turns on or off. Your choice is saved now.
+setup-window-restart = KaraChat needs a restart before transparency turns on or off. Your choice is saved now.
 setup-desktop-title = On your desktop
-setup-desktop-body = Whether Serein opens with your computer, its title bar and the tray
+setup-desktop-body = Whether KaraChat opens with your computer, its title bar and the tray
 setup-profiles-title = Profile cosmetics
 setup-profiles-body = What this device draws around people and their names
 setup-chat-title = How chat reads
 setup-chat-body = Text size, message spacing and the clock on every message
 setup-notifications-title = What reaches you
-setup-notifications-body = What Serein does when a message arrives while you are elsewhere
+setup-notifications-body = What KaraChat does when a message arrives while you are elsewhere
 setup-notifications-desktop-description = Banners for direct messages and mentions. Fine-tune servers and channels from their menus.
 setup-notifications-sounds = Notification sounds
 setup-notifications-sounds-description = Message, call and voice sounds. Pick individual ones in Settings.
@@ -5511,8 +5511,8 @@ native-login-qr-not-me = Not me, start over
 native-login-settings = Settings
 native-login-more-token = Session token
 native-login-more-web = Web login
-native-login-token-detail = Paste a session token you already have, for example from another Serein install.
-native-login-about-risk = Unofficial clients like Serein can put your Discord account at risk.
+native-login-token-detail = Paste a session token you already have, for example from another KaraChat install.
+native-login-about-risk = Unofficial clients like KaraChat can put your Discord account at risk.
 native-login-about-storage = Messages and drafts are cached on this device. Your login is kept in the OS credential store.
 native-login-web-detail = Opens Discord's login page in a temporary window. Needed for security keys and passkeys.
 native-login-web-open = Open Discord's login page
@@ -5741,9 +5741,9 @@ network-mode-system-description = Use the HTTP_PROXY, HTTPS_PROXY and ALL_PROXY 
 network-mode-auto = Automatic
 network-mode-auto-description = At startup, try a direct connection, then the DPI bypass, then a Cloudflare WARP proxy that is already running.
 network-mode-dpi = DPI bypass
-network-mode-dpi-description = Split the TLS ClientHello and resolve names over HTTPS, inside Serein only. No drivers or admin rights needed.
+network-mode-dpi-description = Split the TLS ClientHello and resolve names over HTTPS, inside KaraChat only. No drivers or admin rights needed.
 network-mode-warp = Cloudflare WARP
-network-mode-warp-description = Use WARP's local proxy mode. Set WARP to proxy mode yourself; Serein never changes it.
+network-mode-warp-description = Use WARP's local proxy mode. Set WARP to proxy mode yourself; KaraChat never changes it.
 network-mode-custom = Custom proxy
 network-mode-custom-description = Use a SOCKS5 or HTTP(S) proxy.
 network-auto-group = Automatic check
@@ -5754,7 +5754,7 @@ network-probe-checking = Checking how to reach Discord…
 network-probe-direct = Connected directly.
 network-probe-dpi = Connected with the DPI bypass ({ $size } B fragments).
 network-probe-warp = Connected through Cloudflare WARP.
-network-probe-failed = The check could not reach Discord on any route. Serein keeps the route it was using, or Direct if there was none.
+network-probe-failed = The check could not reach Discord on any route. KaraChat keeps the route it was using, or Direct if there was none.
 network-dpi-group = DPI bypass
 network-dpi-split = Split TLS ClientHello
 network-dpi-split-description = Send the first TLS handshake in two records and TCP segments. This can get past some SNI filters but does not hide the server name.
@@ -5783,7 +5783,7 @@ network-auth-busy = Wait for the current credential change to finish.
 network-auth-invalid = Use a username of 1 to 256 bytes without a colon and a password up to 1024 bytes, without control characters. SOCKS5 allows at most 255 bytes each and needs a password.
 network-apply = Apply
 network-revert = Revert
-network-isolation-note = Only Serein's own connections use this route. Other apps and your system network settings are not changed. Voice and video media still use direct UDP.
+network-isolation-note = Only KaraChat's own connections use this route. Other apps and your system network settings are not changed. Voice and video media still use direct UDP.
 network-error-too-long = The address is too long.
 network-error-chunk = The fragment size must be between 1 and 64 bytes.
 network-error-proxy-missing = Enter a proxy address.
@@ -5792,7 +5792,7 @@ network-error-proxy-scheme = Use socks5://, socks5h://, http:// or https://.
 network-error-proxy-port = The port must be between 1 and 65535.
 network-error-doh = The DNS over HTTPS server must start with https://.
 network-error-saved = The saved network settings are invalid. Discord requests are paused until you apply new settings.
-network-error-relay = Serein could not start its local proxy relay and keeps retrying. Discord requests fail until it starts; choose Direct to connect without it.
+network-error-relay = KaraChat could not start its local proxy relay and keeps retrying. Discord requests fail until it starts; choose Direct to connect without it.
 network-captcha-unavailable = The network route is not usable yet, so the verification page was not opened. Check the Network settings and try again.
 # Context: folded_messages
 timeline-folded-blocked-messages =
@@ -6003,7 +6003,7 @@ extensions-capability-server-control = Propose server settings, invites, emoji a
 extensions-capability-role-control = Propose server role changes for approval
 extensions-capability-moderation-control = Propose member role, nickname, kick and prune actions for approval
 extensions-capability-media-control = Propose camera, screen-share and local media-device changes for approval
-extensions-capability-action-feedback = Receive whether a confirmed app action was accepted by Serein
+extensions-capability-action-feedback = Receive whether a confirmed app action was accepted by KaraChat
 extensions-capability-data-queries = Request and read bounded search, pin, thread, member, profile and GIF results
 extensions-capability-messaging-settings = Read and propose account messaging privacy changes for approval
 extensions-capability-guild-folders = Read and propose server-folder changes for approval
@@ -6479,11 +6479,11 @@ guild-tag-error-rate-limited = Rate limited. Wait a moment and try again.
 guild-tag-error-network = Connection failed.
 
 # Native system tray menu
-tray-show = Show Serein
-tray-minimize = Minimize Serein
+tray-show = Show KaraChat
+tray-minimize = Minimize KaraChat
 tray-mute = Mute
 tray-deafen = Deafen
-tray-restart = Restart Serein
+tray-restart = Restart KaraChat
 tray-unread = Unread mentions and DMs: { $count }
 tray-in-voice = In voice: { $channel }
 
@@ -6532,7 +6532,7 @@ keybinds-action-push-to-mute = Push to Mute
 keybinds-action-toggle-mute = Toggle Mute
 keybinds-action-toggle-deafen = Toggle Deafen
 keybinds-action-copy-issue-diagnostics = Copy Issue Diagnostics
-keybinds-section-navigation-description = Move around Serein without reaching for the mouse.
+keybinds-section-navigation-description = Move around KaraChat without reaching for the mouse.
 keybinds-section-chat = Chat
 keybinds-section-chat-description = Act on the open conversation.
 keybinds-section-messages-description = Composer shortcuts are only active while you are writing.
@@ -6542,7 +6542,7 @@ keybinds-section-voice-description = Control your microphone and incoming audio 
 keybinds-release-delay = Push to Talk Release Delay
 keybinds-release-delay-description = Keep transmitting briefly after you let go, so the end of a word is not cut off.
 keybinds-conflict = Already bound to { $name }.
-keybinds-status-no-global-voice = No voice keybinds are set to work globally. They work while Serein is focused.
+keybinds-status-no-global-voice = No voice keybinds are set to work globally. They work while KaraChat is focused.
 
 # Runtime settings localization
 messaging-permissions-spam-all = Filter all spam
@@ -6590,13 +6590,13 @@ voice-camera-loaded = Cameras loaded
 voice-camera-discovery-stopped = Camera device discovery stopped
 voice-camera-discovery-failed = Camera device discovery failed
 keybinds-status-ready = Global voice keybinds are enabled.
-keybinds-status-disabled = Global keybinds are off. Shortcuts work while Serein is focused.
+keybinds-status-disabled = Global keybinds are off. Shortcuts work while KaraChat is focused.
 keybinds-status-wayland-pending = Approve the global voice keybinds in your desktop's dialog.
-keybinds-status-wayland-unavailable = Global voice keybinds were denied or the desktop GlobalShortcuts portal is unavailable; they still work while Serein is focused.
-keybinds-status-unavailable = Global voice keybinds are unavailable on this system; they work while Serein is focused.
-keybinds-status-invalid = One or more voice bindings cannot be registered globally; they still work while Serein is focused.
-keybinds-status-modifier-required = Add Ctrl, Alt, Shift, or Command to use a voice binding globally; it still works while Serein is focused.
-keybinds-status-input-monitoring = Allow Serein in System Settings > Privacy & Security > Input Monitoring to use single-key voice bindings in other apps.
+keybinds-status-wayland-unavailable = Global voice keybinds were denied or the desktop GlobalShortcuts portal is unavailable; they still work while KaraChat is focused.
+keybinds-status-unavailable = Global voice keybinds are unavailable on this system; they work while KaraChat is focused.
+keybinds-status-invalid = One or more voice bindings cannot be registered globally; they still work while KaraChat is focused.
+keybinds-status-modifier-required = Add Ctrl, Alt, Shift, or Command to use a voice binding globally; it still works while KaraChat is focused.
+keybinds-status-input-monitoring = Allow KaraChat in System Settings > Privacy & Security > Input Monitoring to use single-key voice bindings in other apps.
 extensions-ui-add-tool = Add a new tool to your conversations.
 extensions-ui-description-anonymise-file-names = Gives files you attach a random name so the original file name is never sent. Available on all platforms.
 extensions-ui-description-clear-urls = Automatically removes tracking elements from URLs you send. Available on all platforms.
@@ -6712,13 +6712,13 @@ sign-in-status-crashed = The login window closed unexpectedly. Try again.
 sign-in-status-webkit = WebKitGTK 6.0 is needed to open this window. Install it and try again.
 sign-in-status-incomplete = Login did not finish. Try again.
 sign-in-status-expired = Your session expired. Sign in again.
-sign-in-status-challenged = Discord asked for a security check Serein cannot complete. Finish it in the official client.
+sign-in-status-challenged = Discord asked for a security check KaraChat cannot complete. Finish it in the official client.
 sign-in-status-forbidden = Permission denied
 sign-in-status-restricted = Discord needs attention on your account. Check the official client.
 sign-in-status-blocked = Discord blocked this request. Check the official client.
 sign-in-status-network = Connection failed
 sign-in-status-ambiguous = Could not confirm that it went through. Check the official client before retrying.
-sign-in-status-protocol = Discord sent a response Serein cannot read.
+sign-in-status-protocol = Discord sent a response KaraChat cannot read.
 sign-in-status-capacity = Too much data to handle safely. Connection stopped.
 sign-in-status-invalid = That is not a valid user session.
 sign-in-status-removing = Removing saved login…
@@ -6729,7 +6729,7 @@ sign-in-status-account-removed = Saved account removed from this device
 sign-in-status-missing = No saved login for that account. Sign in again to refresh it.
 sign-in-status-switch-failed = Could not save this account for switching. Sign in again to retry.
 sign-in-status-stored = Login saved in the OS credential store
-sign-in-status-file = No OS keyring found. The login is saved in a private file in Serein's data folder.
+sign-in-status-file = No OS keyring found. The login is saved in a private file in KaraChat's data folder.
 sign-in-status-save-failed = Could not save the login. You will need to sign in again next time.
 sign-in-status-removed = Saved login removed
 sign-in-status-remove-failed = Could not remove the saved login from the OS credential store.
