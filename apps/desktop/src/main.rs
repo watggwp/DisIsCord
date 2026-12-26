@@ -572,7 +572,7 @@ fn main() -> eframe::Result {
 	let transparency_available =
 		transparency_available || demo && std::env::args().any(|arg| arg == "--demo-transparency");
 	#[cfg(target_os = "windows")]
-	let icon = include_bytes!("../../../packaging/windows/serein.png").as_slice();
+	let icon = include_bytes!("../../../packaging/windows/karachat.png").as_slice();
 	#[cfg(target_os = "linux")]
 	let icon =
 		include_bytes!("../../../packaging/linux/hicolor/256x256/apps/serein.png").as_slice();
@@ -593,7 +593,7 @@ fn main() -> eframe::Result {
 				)
 				.with_min_inner_size(app_settings::MIN_WINDOW_SIZE.map(|size| size as f32))
 				.with_active(!start_minimized)
-				.with_app_id("cz.viceverse.serein");
+				.with_app_id("local.karamail.karachat");
 			#[cfg(any(target_os = "windows", target_os = "linux"))]
 			let builder = builder
 				.with_icon(eframe::icon_data::from_png_bytes(icon).expect("bundled app icon"));
@@ -635,7 +635,7 @@ fn main() -> eframe::Result {
 		..Default::default()
 	};
 	let result = eframe::run_native(
-		"Serein",
+		"KaraChat",
 		options,
 		Box::new(move |cc| {
 			let mut desktop = Desktop::new(
@@ -7251,10 +7251,8 @@ impl eframe::App for Desktop {
 			ctx,
 			&self.runtime,
 			&mut self.messaging.updates,
-			!cfg!(debug_assertions)
-				&& !self.fixture_only
-				&& !self.state.demo
-				&& (self.app_settings.loaded || self.app_settings.state.touched),
+			// Never stage upstream Serein releases in this personal build.
+			false,
 		) {
 			// Installing needs a real exit, so this close must not stop at the tray.
 			self.tray_window.quit(ctx);

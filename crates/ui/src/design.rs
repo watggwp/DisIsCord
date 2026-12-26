@@ -74,9 +74,11 @@ pub enum Variant {
 	Ember = 4,
 	Verdant = 5,
 	Afterglow = 6,
+	Lagoon = 7,
+	Camellia = 8,
 }
 impl Variant {
-	pub const ALL: [Variant; 7] = [
+	pub const ALL: [Variant; 9] = [
 		Variant::Standard,
 		Variant::Eclipse,
 		Variant::Slate,
@@ -84,16 +86,20 @@ impl Variant {
 		Variant::Ember,
 		Variant::Verdant,
 		Variant::Afterglow,
+		Variant::Lagoon,
+		Variant::Camellia,
 	];
 	pub fn label(self) -> &'static str {
 		match self {
-			Variant::Standard => "Serein",
+			Variant::Standard => "KaraChat",
 			Variant::Eclipse => "Eclipse",
 			Variant::Slate => "Slate",
 			Variant::Nightfall => "Nightfall",
 			Variant::Ember => "Ember",
 			Variant::Verdant => "Verdant",
 			Variant::Afterglow => "Afterglow",
+			Variant::Lagoon => "Lagoon",
+			Variant::Camellia => "Camellia",
 		}
 	}
 	/// Stable identifier for persistence.
@@ -106,6 +112,8 @@ impl Variant {
 			Variant::Ember => "ember",
 			Variant::Verdant => "verdant",
 			Variant::Afterglow => "afterglow",
+			Variant::Lagoon => "lagoon",
+			Variant::Camellia => "camellia",
 		}
 	}
 	/// Keys written by builds that shipped the previous theme names.
@@ -118,6 +126,7 @@ impl Variant {
 			Variant::Ember => "crimson-moon",
 			Variant::Verdant => "forest",
 			Variant::Afterglow => "sunset",
+			Variant::Lagoon | Variant::Camellia => self.key(),
 		}
 	}
 	pub fn from_key(key: &str) -> Option<Variant> {
@@ -253,8 +262,8 @@ const fn rgba(value: u32, alpha: u8) -> Color32 {
 		alpha,
 	)
 }
-/// Serein azure: the house accent, packed for call sites that speak in integer colours.
-pub const DEFAULT_PRIMARY_RGB: u32 = 0x1a72e8;
+/// KaraChat iris: the house accent, packed for call sites that speak in integer colours.
+pub const DEFAULT_PRIMARY_RGB: u32 = 0x7050d9;
 pub const DEFAULT_PRIMARY_COLOR: [u8; 3] = [
 	(DEFAULT_PRIMARY_RGB >> 16) as u8,
 	(DEFAULT_PRIMARY_RGB >> 8) as u8,
@@ -370,27 +379,58 @@ fn light_gradient(stops: [u32; 2], border: u32) -> Palette {
 	p.backdrop = Some([rgb(stops[0]), rgb(stops[1])]);
 	p
 }
+// Surface order matches dark_common and light_common. Keep paired presets together
+// so a system appearance change retains the user's chosen colour family.
+#[derive(Clone, Copy)]
+struct KaraPalette {
+	dark: [u32; 7],
+	light: [u32; 7],
+	ink: u32,
+	tint: u32,
+}
+
+const IRIS: KaraPalette = KaraPalette {
+	dark: [0x100f1c, 0x191727, 0x201e31, 0x2c2941, 0x34304b, 0x443966, 0x3a3552],
+	light: [0xe5e1f5, 0xf1eefc, 0xfcfbff, 0xeeeaff, 0xeae4fb, 0xded5ff, 0xddd7ef],
+	ink: DEFAULT_PRIMARY_RGB,
+	tint: 0xbcaaff,
+};
+const LAGOON: KaraPalette = KaraPalette {
+	dark: [0x08171e, 0x0e2229, 0x132c33, 0x1d3941, 0x24464b, 0x225454, 0x29474e],
+	light: [0xd8ece9, 0xebf6f4, 0xf9fdfc, 0xe2f2ef, 0xdaf0ec, 0xc5eae3, 0xd0e4df],
+	ink: 0x006e66,
+	tint: 0x6de5c7,
+};
+const CAMELLIA: KaraPalette = KaraPalette {
+	dark: [0x1c111a, 0x281a23, 0x30202c, 0x412d3b, 0x4a3242, 0x59354b, 0x513848],
+	light: [0xf5e0e6, 0xfcf0f1, 0xfffaf9, 0xffeaef, 0xfce2e9, 0xf9d1dc, 0xefd8de],
+	ink: 0xac335e,
+	tint: 0xffaac4,
+};
+
+fn kara_palette(dark: bool, scheme: KaraPalette) -> Palette {
+	let [base, side, chat, raised, hover, selected, border] =
+		if dark { scheme.dark } else { scheme.light }.map(rgb);
+	let mut p = if dark {
+		dark_common(base, side, chat, raised, hover, selected, border)
+	} else {
+		light_common(base, side, chat, raised, hover, selected, border)
+	};
+	p.accent = rgb(scheme.ink);
+	p.link = if dark { rgb(scheme.tint) } else { p.accent };
+	p.mention_text = p.link;
+	p.mention_bg = rgba(scheme.ink, if dark { 72 } else { 28 });
+	p.muted = rgb(if dark { 0xb3b0c4 } else { 0x5d586c });
+	p.text = rgb(if dark { 0xe2e0ed } else { 0x322d41 });
+	p
+}
+
 /// Resolve a built-in preset with the current accent, before extension overrides or surface blending.
 pub fn builtin_colors(dark: bool, variant: Variant) -> Palette {
 	let palette = match variant {
-		Variant::Standard if dark => dark_common(
-			rgb(0x0e0e10),
-			rgb(0x141416),
-			rgb(0x18181b),
-			rgb(0x202023),
-			rgb(0x242427),
-			rgb(0x2e2e32),
-			rgb(0x27272a),
-		),
-		Variant::Standard => light_common(
-			rgb(0xe4e4e7),
-			rgb(0xf2f2f4),
-			rgb(0xfcfcfc),
-			rgb(0xebebee),
-			rgb(0xe8e8eb),
-			rgb(0xdadade),
-			rgb(0xe0e0e4),
-		),
+		Variant::Standard => kara_palette(dark, IRIS),
+		Variant::Lagoon => kara_palette(dark, LAGOON),
+		Variant::Camellia => kara_palette(dark, CAMELLIA),
 		Variant::Eclipse if dark => dark_common(
 			Color32::BLACK,
 			rgb(0x070708),

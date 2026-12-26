@@ -532,7 +532,7 @@ mod tests {
 	#[test]
 	fn localized_tray_menu_formats_polish_dynamic_labels() {
 		let language = Language::Polish;
-		assert_eq!(language.text("tray-show"), "Pokaż Serein");
+		assert_eq!(language.text("tray-show"), "Pokaż KaraChat");
 		for count in [1, 2, 5, 22] {
 			let text = language.text_with_count("tray-unread", Some(count), &[]);
 			assert!(text.starts_with("Nieprzeczytane wzmianki i wiadomości prywatne:"));

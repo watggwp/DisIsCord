@@ -11,12 +11,12 @@ use std::sync::{
 	any(target_os = "windows", target_os = "linux"),
 	not(feature = "development-data")
 ))]
-const NAME: &str = "cz.viceverse.serein";
+const NAME: &str = "local.karamail.karachat";
 #[cfg(all(
 	any(target_os = "windows", target_os = "linux"),
 	feature = "development-data"
 ))]
-const NAME: &str = "cz.viceverse.serein.development";
+const NAME: &str = "local.karamail.karachat.development";
 
 pub enum Launch {
 	Primary(Instance),

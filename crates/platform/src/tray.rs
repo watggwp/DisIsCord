@@ -442,7 +442,7 @@ mod native {
 			// SAFETY: the retained winit window owns hwnd. Hooks must run on its UI thread.
 			let previous = unsafe {
 				if GetWindowThreadProcessId(hwnd, None) != GetCurrentThreadId()
-					|| !GetPropW(hwnd, w!("Serein.TrayState")).is_invalid()
+					|| !GetPropW(hwnd, w!("KaraChat.TrayState")).is_invalid()
 				{
 					return Err(UNAVAILABLE);
 				}
@@ -455,7 +455,7 @@ mod native {
 			// SAFETY: these fixed names register messages, without taking ownership of pointers.
 			let (notification, restart) = unsafe {
 				(
-					RegisterWindowMessageW(w!("Serein.TrayCallback")),
+					RegisterWindowMessageW(w!("KaraChat.TrayCallback")),
 					RegisterWindowMessageW(w!("TaskbarCreated")),
 				)
 			};
@@ -493,7 +493,7 @@ mod native {
 				},
 				..Default::default()
 			};
-			for (slot, unit) in data.szTip.iter_mut().zip("Serein".encode_utf16()) {
+			for (slot, unit) in data.szTip.iter_mut().zip("KaraChat".encode_utf16()) {
 				*slot = unit;
 			}
 			let tray = Self {
@@ -524,7 +524,7 @@ mod native {
 				let reference = Rc::into_raw(tray.state.clone());
 				if SetPropW(
 					hwnd,
-					w!("Serein.TrayState"),
+					w!("KaraChat.TrayState"),
 					Some(HANDLE(reference.cast_mut().cast())),
 				)
 				.is_err()
@@ -533,7 +533,7 @@ mod native {
 					return Err(UNAVAILABLE);
 				}
 				if SetWindowLongPtrW(hwnd, GWLP_WNDPROC, callback as *const () as isize) == 0 {
-					let _ = RemovePropW(hwnd, w!("Serein.TrayState"));
+					let _ = RemovePropW(hwnd, w!("KaraChat.TrayState"));
 					drop(Rc::from_raw(reference));
 					return Err(UNAVAILABLE);
 				}
@@ -572,10 +572,10 @@ mod native {
 
 	fn voice_state_tip(state: super::VoiceState) -> &'static str {
 		match state {
-			super::VoiceState::Unmuted => "Serein",
-			super::VoiceState::Speaking => "Serein (Speaking)",
-			super::VoiceState::Muted => "Serein (Muted)",
-			super::VoiceState::Deafened => "Serein (Deafened)",
+			super::VoiceState::Unmuted => "KaraChat",
+			super::VoiceState::Speaking => "KaraChat (Speaking)",
+			super::VoiceState::Muted => "KaraChat (Muted)",
+			super::VoiceState::Deafened => "KaraChat (Deafened)",
 		}
 	}
 
@@ -795,7 +795,7 @@ mod native {
 						) != 0
 					{
 						self.state.hooked.set(false);
-						let _ = RemovePropW(hwnd, w!("Serein.TrayState"));
+						let _ = RemovePropW(hwnd, w!("KaraChat.TrayState"));
 						drop(Rc::from_raw(Rc::as_ptr(&self.state)));
 					}
 				}
@@ -1020,7 +1020,7 @@ mod native {
 		lparam: LPARAM,
 	) -> LRESULT {
 		// SAFETY: the UI-thread registration installed this property before replacing WNDPROC.
-		let pointer = unsafe { GetPropW(hwnd, w!("Serein.TrayState")).0.cast::<State>() };
+		let pointer = unsafe { GetPropW(hwnd, w!("KaraChat.TrayState")).0.cast::<State>() };
 		if pointer.is_null() {
 			// SAFETY: no owned state is accessible; use the OS default rather than a stale pointer.
 			return unsafe { DefWindowProcW(hwnd, message, wparam, lparam) };
@@ -1060,7 +1060,7 @@ mod native {
 			let hooked = state.hooked.replace(false);
 			state.remove_icon();
 			// SAFETY: remove only our property as the window is destroyed.
-			let _ = unsafe { RemovePropW(hwnd, w!("Serein.TrayState")) };
+			let _ = unsafe { RemovePropW(hwnd, w!("KaraChat.TrayState")) };
 			if hooked {
 				// SAFETY: the destroyed window cannot dispatch again; release its registration Rc.
 				unsafe {
@@ -1223,7 +1223,7 @@ mod native {
 				assert!(IsWindowVisible(hwnd).as_bool());
 				drop(tray);
 				assert!(IsWindowVisible(hwnd).as_bool());
-				assert!(GetPropW(hwnd, w!("Serein.TrayState")).is_invalid());
+				assert!(GetPropW(hwnd, w!("KaraChat.TrayState")).is_invalid());
 				assert_ne!(
 					GetWindowLongPtrW(hwnd, GWLP_WNDPROC),
 					callback as *const () as isize
