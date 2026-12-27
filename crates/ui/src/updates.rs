@@ -122,7 +122,7 @@ impl Default for Updates {
 	fn default() -> Self {
 		Self {
 			build_page: None,
-			auto_update: false,
+			auto_update: cfg!(windows),
 			nightly: true,
 			status: UpdateStatus::default(),
 			busy: false,
@@ -242,7 +242,7 @@ impl MessagingUi {
 		let colors = design::palette(ui);
 		let label = if connecting {
 			format!(
-				"{}…",
+				"{}โ€ฆ",
 				crate::i18n::translate("main-restoring-connecting-to-discord")
 			)
 		} else {
@@ -403,9 +403,9 @@ impl MessagingUi {
 	/// Version, update controls and support tools: the Updates settings page, also offered on the
 	/// sign-in screen.
 	pub(super) fn update_settings(&mut self, ui: &mut egui::Ui, demo: bool) {
-		if !demo {
+		if !demo && !cfg!(windows) {
 			design::card(ui, |ui| {
-				ui.heading(format!("DisIsCord · {}", self.build.version));
+				ui.heading(format!("DisIsCord ยท {}", self.build.version));
 				ui.label(self.updates.status.localized());
 				if ui.add_enabled(!self.updates.busy, egui::Button::new(crate::i18n::translate("updates-update-settings-check-for-updates"))).clicked() {
 					self.updates.check_requested = true;
@@ -538,38 +538,40 @@ impl MessagingUi {
 					);
 				});
 				design::card_divider(ui);
-				design::row(
-					ui,
-					"updates-update-settings-release-channel",
-					Some(if self.updates.nightly {
-						"updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be"
-					} else {
-						"updates-update-settings-published-stable-releases-switching-channels-never-installs-an-older-ver"
-					}),
-					|ui| {
-						crate::design::Select::from_id_salt("update-release-channel")
-							.selected_text(crate::i18n::translate_if_key(
-								&(if self.updates.nightly {
-									crate::i18n::translate("updates-update-settings-nightly")
-								} else {
-									crate::i18n::translate("updates-update-settings-production")
-								}),
-							))
-							.width(ui.available_width().min(160.0))
-							.show_ui(ui, |ui| {
-								ui.selectable_value(
-									&mut self.updates.nightly,
-									false,
-									crate::i18n::translate("updates-update-settings-production"),
-								);
-								ui.selectable_value(
-									&mut self.updates.nightly,
-									true,
-									crate::i18n::translate("updates-update-settings-nightly"),
-								);
-							});
-					},
-				);
+				if demo || !cfg!(windows) {
+					design::row(
+						ui,
+						"updates-update-settings-release-channel",
+						Some(if self.updates.nightly {
+							"updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be"
+						} else {
+							"updates-update-settings-published-stable-releases-switching-channels-never-installs-an-older-ver"
+						}),
+						|ui| {
+							crate::design::Select::from_id_salt("update-release-channel")
+								.selected_text(crate::i18n::translate_if_key(
+									&(if self.updates.nightly {
+										crate::i18n::translate("updates-update-settings-nightly")
+									} else {
+										crate::i18n::translate("updates-update-settings-production")
+									}),
+								))
+								.width(ui.available_width().min(160.0))
+								.show_ui(ui, |ui| {
+									ui.selectable_value(
+										&mut self.updates.nightly,
+										false,
+										crate::i18n::translate("updates-update-settings-production"),
+									);
+									ui.selectable_value(
+										&mut self.updates.nightly,
+										true,
+										crate::i18n::translate("updates-update-settings-nightly"),
+									);
+								});
+						},
+					);
+				}
 				if !demo {
 					if self.updates.flatpak {
 						design::hint(

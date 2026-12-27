@@ -6,11 +6,11 @@ DisIsCord คือแอปเดสก์ท็อปสำหรับใช�
 
 ## ดาวน์โหลดสำหรับ Windows
 
-1. เข้าสู่ระบบ GitHub แล้วเปิด [รายการ Build ของ DisIsCord](https://github.com/watggwp/DisIsCord/actions/workflows/windows-x64.yml)
-2. เลือกรอบที่มีเครื่องหมาย ✓ และสถานะ **Success** เลื่อนลงไปที่ **Artifacts** แล้วคลิก **DisIsCord-Windows-x64** เพื่อดาวน์โหลด ZIP
-3. แตกไฟล์ ZIP เปิด **DisIsCord.exe** แล้วเข้าสู่ระบบด้วยบัญชี Discord ของคุณ
+1. เปิด [GitHub Releases ของ DisIsCord](https://github.com/watggwp/DisIsCord/releases/latest) แล้วดาวน์โหลด ZIP สำหรับ Windows X64
+2. แตกไฟล์ทั้งหมดไว้ในโฟลเดอร์ที่เขียนได้ แล้วเปิด `DisIsCord.exe`
+3. ในการตั้งค่าอัปเดต ให้เปิดการดาวน์โหลดอัตโนมัติ เมื่อมีรุ่นใหม่ แอปจะตรวจ SHA-256 ของแพ็กเกจและแสดงปุ่ม **รีสตาร์ตเพื่ออัปเดต** เมื่อพร้อมติดตั้ง
 
-หากต้องการเมนูภาษาไทย ให้เลือก Build ตั้งแต่ [รุ่นที่เพิ่มภาษาไทย](https://github.com/watggwp/DisIsCord/actions/runs/52044693769) เป็นต้นไป ไฟล์จากแต่ละรอบเก็บไว้ใน Actions เป็นเวลา 14 วัน
+หากใช้รุ่นเดิมที่แสดงลิงก์ไป GitHub Actions ให้ดาวน์โหลดรุ่นที่รองรับระบบนี้ด้วยตัวเองหนึ่งครั้ง
 
 ## เปลี่ยนภาษาและหน้าตา
 

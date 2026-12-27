@@ -20,7 +20,11 @@ mod delta;
 #[path = "updater_install.rs"]
 mod install;
 
-const RELEASES: &str = "https://api.github.com/repos/ViceVerse-cz/Serein/releases";
+pub const BUILD_VERSION: &str = match option_env!("DISISCORD_VERSION") {
+	Some(version) => version,
+	None => env!("CARGO_PKG_VERSION"),
+};
+const RELEASES: &str = "https://api.github.com/repos/watggwp/DisIsCord/releases";
 const MAX_METADATA: usize = 2 * 1024 * 1024;
 const MAX_DOWNLOAD: u64 = 512 * 1024 * 1024;
 const CHECK_INTERVAL: Duration = Duration::from_secs(60 * 60);
@@ -198,6 +202,9 @@ impl Updater {
 		view: &mut ui::updates::Updates,
 		enabled: bool,
 	) -> bool {
+		if cfg!(windows) && !self.demo {
+			view.nightly = false;
+		}
 		let check = std::mem::take(&mut view.check_requested);
 		let download = std::mem::take(&mut view.download_requested);
 		let restart = std::mem::take(&mut view.restart_requested);
@@ -473,7 +480,7 @@ impl Updater {
 		if self.channel != Some(cache.nightly) {
 			return;
 		}
-		let current = semver::Version::parse(env!("CARGO_PKG_VERSION")).ok();
+		let current = semver::Version::parse(BUILD_VERSION).ok();
 		let newer = |version: &str| {
 			current.as_ref().is_some_and(|current| {
 				semver::Version::parse(version).is_ok_and(|parsed| &parsed > current)
@@ -486,7 +493,7 @@ impl Updater {
 		// The cached log was derived relative to the build that fetched it;
 		// a different running build must refresh immediately (keeping the
 		// attempt time below) instead of honoring the stored hour.
-		let build_changed = cache.build_version != env!("CARGO_PKG_VERSION");
+		let build_changed = cache.build_version != BUILD_VERSION;
 		self.package = cache.package.filter(|package| newer(&package.version));
 		// Only download automatically from a same-build cache whose
 		// successful check is still within its hour; an expired or
@@ -598,7 +605,7 @@ fn instant_at(unix_secs: u64) -> Instant {
 	Instant::now() + Duration::from_secs(unix_secs.saturating_sub(unix_now()))
 }
 fn expected_asset_url(tag: &str, name: &str) -> String {
-	format!("https://github.com/ViceVerse-cz/Serein/releases/download/{tag}/{name}")
+	format!("https://github.com/watggwp/DisIsCord/releases/download/{tag}/{name}")
 }
 fn cached_asset_is_valid(asset: &Asset, tag: &str) -> bool {
 	asset.size > 0
@@ -681,7 +688,7 @@ fn cache_with_attempt(
 		_ => UpdateCache {
 			checked_at: 0,
 			attempted_at,
-			build_version: env!("CARGO_PKG_VERSION").into(),
+			build_version: BUILD_VERSION.into(),
 			nightly,
 			package: None,
 			log: Vec::new(),
@@ -750,7 +757,7 @@ fn client() -> Result<wreq::Client, String> {
 	wreq::Client::builder()
 		.https_only(true)
 		.no_proxy()
-		.user_agent(concat!("Serein/", env!("CARGO_PKG_VERSION")))
+		.user_agent("DisIsCord-Updater")
 		.connect_timeout(Duration::from_secs(10))
 		.read_timeout(Duration::from_secs(30))
 		.timeout(Duration::from_secs(600))
@@ -857,7 +864,7 @@ fn asset_name(tag: &str) -> Option<String> {
 	} else {
 		return None;
 	};
-	Some(format!("serein-{tag}-{os}-{arch}.zip"))
+	Some(format!("DisIsCord-{tag}-{os}-{arch}.zip"))
 }
 fn on_channel(release: &Release, version: &semver::Version, nightly: bool) -> bool {
 	let is_nightly = version.pre.as_str().starts_with("nightly.");
@@ -1014,7 +1021,7 @@ fn select_release(
 			return Err("The release asset metadata is invalid.".into());
 		}
 		let expected = format!(
-			"https://github.com/ViceVerse-cz/Serein/releases/download/{}/{name}",
+			"https://github.com/watggwp/DisIsCord/releases/download/{}/{name}",
 			release.tag_name
 		);
 		if asset.browser_download_url != expected {
@@ -1087,7 +1094,7 @@ async fn check_release(
 	cache_path: Option<PathBuf>,
 ) -> Result<(Option<Package>, Vec<ui::updates::LogEntry>), String> {
 	let client = client()?;
-	let current = semver::Version::parse(env!("CARGO_PKG_VERSION"))
+	let current = semver::Version::parse(BUILD_VERSION)
 		.map_err(|_| "This build has an invalid version.".to_owned())?;
 	let attempted_at = unix_now();
 	if let Some(path) = &cache_path {
@@ -1142,7 +1149,7 @@ async fn check_release(
 		let cache = UpdateCache {
 			checked_at: now,
 			attempted_at,
-			build_version: env!("CARGO_PKG_VERSION").into(),
+			build_version: BUILD_VERSION.into(),
 			nightly,
 			package: package.clone(),
 			log: log
@@ -1569,7 +1576,7 @@ mod tests {
 		let cache = UpdateCache {
 			checked_at: unix_now(),
 			attempted_at: unix_now(),
-			build_version: env!("CARGO_PKG_VERSION").into(),
+			build_version: BUILD_VERSION.into(),
 			nightly: true,
 			package: None,
 			log: vec![CachedLogEntry {
@@ -1587,7 +1594,7 @@ mod tests {
 		let long = UpdateCache {
 			checked_at: unix_now(),
 			attempted_at: unix_now(),
-			build_version: env!("CARGO_PKG_VERSION").into(),
+			build_version: BUILD_VERSION.into(),
 			nightly: true,
 			package: None,
 			log: vec![CachedLogEntry {
@@ -1604,7 +1611,7 @@ mod tests {
 		let mut tampered = UpdateCache {
 			checked_at: unix_now(),
 			attempted_at: unix_now(),
-			build_version: env!("CARGO_PKG_VERSION").into(),
+			build_version: BUILD_VERSION.into(),
 			nightly: true,
 			package: Some(Package {
 				version: "1.0.0-nightly.9.1".into(),
@@ -1716,7 +1723,7 @@ mod tests {
 		updater.apply_cache(UpdateCache {
 			checked_at: unix_now() - 7200,
 			attempted_at: unix_now() - 7200,
-			build_version: env!("CARGO_PKG_VERSION").into(),
+			build_version: BUILD_VERSION.into(),
 			nightly: true,
 			package: Some(Package {
 				version: "0.0.1".into(),
@@ -1733,7 +1740,7 @@ mod tests {
 		updater.apply_cache(UpdateCache {
 			checked_at: unix_now(),
 			attempted_at: unix_now(),
-			build_version: env!("CARGO_PKG_VERSION").into(),
+			build_version: BUILD_VERSION.into(),
 			nightly: true,
 			package: Some(Package {
 				version: "999.0.0".into(),
@@ -1752,7 +1759,7 @@ mod tests {
 		updater.apply_cache(UpdateCache {
 			checked_at: unix_now() - 7200,
 			attempted_at: unix_now() - 7200,
-			build_version: env!("CARGO_PKG_VERSION").into(),
+			build_version: BUILD_VERSION.into(),
 			nightly: true,
 			package: Some(Package {
 				version: "999.0.0".into(),

@@ -219,7 +219,7 @@ impl Default for AppPreferences {
 			save_folder: None,
 			language: None,
 			notifications_enabled: true,
-			auto_update: false,
+			auto_update: cfg!(windows),
 			update_nightly: true,
 			notification_options: Default::default(),
 			show_hidden_channels: false,

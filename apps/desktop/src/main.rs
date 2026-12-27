@@ -2444,7 +2444,7 @@ impl Desktop {
 			} else {
 				ui::design::Channel::Stable
 			},
-			version: env!("CARGO_PKG_VERSION"),
+			version: updater::BUILD_VERSION,
 		};
 		messaging.notification_test_available =
 			demo && std::env::args().any(|arg| arg == "--demo-system-notifications");
@@ -3057,7 +3057,7 @@ impl Desktop {
 				} else {
 					local_store::data_dir()
 						.ok()
-						.map(|root| root.join("update-cache.json"))
+						.map(|root| root.join("disiscord-update-cache.json"))
 				},
 			),
 			game_activity,
@@ -7247,14 +7247,13 @@ impl eframe::App for Desktop {
 				.messaging
 				.voice_toggle_pressed(ctx, |action, chord| self.hotkeys.is_global(action, chord));
 		self.toggle_voice(voice_toggles);
-		if !self.state.demo && !self.fixture_only {
+		if !cfg!(windows) && !self.state.demo && !self.fixture_only {
 			self.updater.check_windows_build(ctx, &self.runtime, &mut self.messaging.updates);
 		} else if self.updater.sync(
 			ctx,
 			&self.runtime,
 			&mut self.messaging.updates,
-			// Never stage upstream Serein releases in this personal build.
-			false,
+			cfg!(windows) && !cfg!(debug_assertions) && !self.fixture_only,
 		) {
 			// Installing needs a real exit, so this close must not stop at the tray.
 			self.tray_window.quit(ctx);

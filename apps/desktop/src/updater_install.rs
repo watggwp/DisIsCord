@@ -21,8 +21,8 @@ const HELPER_READY_TIMEOUT: std::time::Duration = std::time::Duration::from_secs
 #[cfg(not(windows))]
 const HELPER_READY_TIMEOUT: std::time::Duration = std::time::Duration::from_secs(2);
 const WINDOWS_FILES: &[&str] = &[
-	"serein.exe",
-	"README.md",
+	"DisIsCord.exe",
+	"NotoSansThai-OFL.txt",
 	"LICENSE-MIT",
 	"LICENSE-APACHE",
 	"THIRD_PARTY_NOTICES.md",
@@ -240,9 +240,9 @@ fn installation() -> Result<PathBuf, String> {
 		let root = exe
 			.parent()
 			.ok_or("Cannot locate the installed application folder.")?;
-		if exe.file_name().is_none_or(|name| name != "serein.exe")
+		if exe.file_name().is_none_or(|name| name != "DisIsCord.exe")
 			|| !root.join("THIRD_PARTY_NOTICES.md").is_file()
-			|| !root.join("licenses").is_dir()
+			|| !root.join("LICENSE-MIT").is_file()
 		{
 			return Err("Run Serein from an extracted release package to install updates; source builds cannot replace themselves.".into());
 		}
@@ -770,8 +770,8 @@ pub(super) fn unpack(
 			return Err("The update does not contain Serein.app.".into());
 		}
 		verify_mac(&destination.join("Serein.app"), installed)?;
-	} else if !destination.join("serein.exe").is_file()
-		|| !destination.join("licenses").is_dir()
+	} else if !destination.join("DisIsCord.exe").is_file()
+		|| !destination.join("LICENSE-MIT").is_file()
 		|| !destination.join("THIRD_PARTY_NOTICES.md").is_file()
 	{
 		return Err("The update is missing its executable or bundled notices.".into());
@@ -1200,11 +1200,11 @@ try {
     Move-Item -LiteralPath $source -Destination $target
     $replaced.Add($name)
   }
-  $uninstallKey = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\Serein'
+  $uninstallKey = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\DisIsCord'
   if ($plan.version -and (Test-Path -LiteralPath $uninstallKey)) {
     Set-ItemProperty -LiteralPath $uninstallKey -Name 'DisplayVersion' -Value ([string]$plan.version) -ErrorAction SilentlyContinue
   }
-  Start-Process -FilePath (Join-Path $installation 'serein.exe') -WorkingDirectory $installation
+  Start-Process -FilePath (Join-Path $installation 'DisIsCord.exe') -WorkingDirectory $installation
 } catch {
   foreach ($name in $replaced) {
     $target = Join-Path $installation $name
@@ -1213,7 +1213,7 @@ try {
   foreach ($name in $moved) {
     Move-Item -LiteralPath (Join-Path $backup $name) -Destination (Join-Path $installation $name) -ErrorAction SilentlyContinue
   }
-  Start-Process -FilePath (Join-Path $installation 'serein.exe') -WorkingDirectory $installation -ErrorAction SilentlyContinue
+  Start-Process -FilePath (Join-Path $installation 'DisIsCord.exe') -WorkingDirectory $installation -ErrorAction SilentlyContinue
   exit 1
 }
 try {
