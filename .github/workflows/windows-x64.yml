@@ -52,6 +52,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           New-Item -ItemType Directory -Path portable | Out-Null
           Copy-Item target/release/serein.exe portable/DisIsCord.exe
+          Copy-Item assets/fonts/NotoSansThai-OFL.txt portable/
           Copy-Item LICENSE-APACHE,LICENSE-MIT,THIRD_PARTY_NOTICES.md portable/
           Copy-Item KaraChat/themes portable/themes -Recurse
           (Get-FileHash portable/DisIsCord.exe -Algorithm SHA256).Hash + '  DisIsCord.exe' |

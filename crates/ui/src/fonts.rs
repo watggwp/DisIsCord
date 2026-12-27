@@ -1149,6 +1149,7 @@ fn definitions(with_cjk: bool) -> FontDefinitions {
 		.into_iter()
 		.chain([
 			("Noto Sans Arabic", FontData::from_static(ARABIC)),
+			("Noto Sans Thai", FontData::from_static(include_bytes!("../../../assets/fonts/NotoSansThai.ttf"))),
 			("Noto Sans Math", FontData::from_static(MATH)),
 			("Noto Sans Symbols 2", FontData::from_static(SYMBOLS)),
 		]) {

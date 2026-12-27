@@ -19,11 +19,11 @@ function icon(n){
   for(let v=0;v<4;v++)for(let u=0;u<4;u++){
    const x=(i+(u+.5)/4)/n,y=(j+(v+.5)/4)/n;
    if((Math.abs(x-.5)/.49)**4+(Math.abs(y-.5)/.49)**4>1)continue;
-   const k=distance(x,y,.305,.28,.305,.72)<.052 || distance(x,y,.46,.50,.70,.28)<.052 || distance(x,y,.46,.50,.70,.72)<.052;
+   const k=(x>.28 && x<.39 && y>.24 && y<.76) || (y>.24 && y<.34 && x>.33 && x<.49) || (y>.66 && y<.76 && x>.33 && x<.49) || (x>=.48 && Math.abs(Math.hypot(x-.48,y-.50)-.21)<.05);
    const t=.34*x+.66*y;
-   let rgb=[159-88*t,120-84*t,255-68*t];
+   let rgb=[24+65*t,130-86*t,155+33*t];
    if(k)rgb=[255,251,255];
-   if(Math.hypot(x-.73,y-.50)<.049)rgb=[128,255,222];
+   if(Math.hypot(x-.49,y-.50)<.049)rgb=[128,255,222];
    r+=rgb[0];g+=rgb[1];b+=rgb[2];a++;
   }
   const o=j*(n*4+1)+1+4*i;
@@ -67,7 +67,7 @@ for(const name of ['Iris','Lagoon','Camellia']){
  }
  theme.style={body_size:16,widget_radius:10,window_radius:14,menu_radius:12,control_height:34};
  const id='karachat-'+name.toLowerCase();
- const pkg={manifest:{api_version:1,id,name:'KaraChat '+name,version:'1.0.0',author:'KaraMaiL',license:'MIT',source:'',kind:'theme',capabilities:[],actions:[]},theme};
+ const pkg={manifest:{api_version:1,id,name:'DisIsCord '+name,version:'1.0.0',author:'KaraMaiL',license:'MIT',source:'',kind:'theme',capabilities:[],actions:[]},theme};
  fs.mkdirSync('KaraChat/themes',{recursive:true});
  fs.writeFileSync('KaraChat/themes/'+id+'.serein-extension',JSON.stringify(pkg,null,2)+'\n');
  presets.push(pkg);

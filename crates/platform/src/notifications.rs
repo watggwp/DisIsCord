@@ -193,7 +193,7 @@ impl Notifications {
 	/// Queue a privacy-preserving generic alert. False means disabled, unavailable or overloaded.
 	pub fn notify(&self) -> bool {
 		self.enqueue(Alert {
-			title: "KaraChat".into(),
+			title: "DisIsCord".into(),
 			body: GENERIC_BODY.into(),
 			image_path: None,
 		})
@@ -466,7 +466,7 @@ fn windows_setting_status(
 fn windows_shortcut_exists() -> bool {
 	std::env::var_os("APPDATA").is_some_and(|root| {
 		std::path::PathBuf::from(root)
-			.join("Microsoft/Windows/Start Menu/Programs/KaraChat.lnk")
+			.join("Microsoft/Windows/Start Menu/Programs/DisIsCord.lnk")
 			.is_file()
 	})
 }
@@ -543,7 +543,7 @@ fn show(alert: &Alert, activation: Activation) -> Result<NotificationHandle, ()>
 fn notification(alert: &Alert) -> notify_rust::Notification {
 	let mut notification = notify_rust::Notification::new();
 	notification
-		.appname("KaraChat")
+		.appname("DisIsCord")
 		.summary(&alert.title)
 		.body(&alert.body)
 		.timeout(5_000);
@@ -668,11 +668,11 @@ mod tests {
 	#[test]
 	fn disabled_is_lazy_and_fixed_queue_is_bounded_and_invalidated() {
 		let alert = notification(&Alert {
-			title: "KaraChat".into(),
+			title: "DisIsCord".into(),
 			body: GENERIC_BODY.into(),
 			image_path: None,
 		});
-		assert_eq!(alert.summary, "KaraChat");
+		assert_eq!(alert.summary, "DisIsCord");
 		assert_eq!(alert.body, "You have a new message.");
 		let mut notifications = Notifications::new(|| {}, || {});
 		assert_eq!(notifications.status(), Status::Disabled);

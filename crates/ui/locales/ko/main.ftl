@@ -3,7 +3,7 @@
 language-system = 시스템 설정
 language-group = 언어
 language-label = 표시 언어
-language-description = KaraChat의 언어를 선택하세요. Discord 콘텐츠는 번역하지 않습니다.
+language-description = DisIsCord의 언어를 선택하세요. Discord 콘텐츠는 번역하지 않습니다.
 section-app = 앱 설정
 section-customization = 사용자 지정
 page-account = 내 계정
@@ -24,16 +24,16 @@ page-themes = 테마
 description-account = 이 기기에 로그인한 Discord 계정입니다.
 description-profile = Discord에서 표시할 내 모습을 설정하세요.
 description-general = 이 기기의 시작, 창, 그래픽 동작을 설정합니다.
-description-network = 이 기기에서 KaraChat 자체 연결에 사용할 프록시와 DPI 우회를 설정합니다.
+description-network = 이 기기에서 DisIsCord 자체 연결에 사용할 프록시와 DPI 우회를 설정합니다.
 description-appearance = 테마, 색상, 창 효과, 레이아웃을 설정합니다.
 description-chat = 메시지, 미디어, 링크, 스크롤 동작을 설정합니다.
 description-messaging-permissions = 연락할 수 있는 사람과 메시지 필터링 방식을 설정합니다.
 description-notifications = 받을 알림과 표시 방식을 선택하세요.
-description-registered-games = 플레이 중인 게임을 공유하고 KaraChat이 감지하는 게임을 수정하거나 추가하세요.
+description-registered-games = 플레이 중인 게임을 공유하고 DisIsCord이 감지하는 게임을 수정하거나 추가하세요.
 description-voice = 마이크, 스피커, 카메라, 음성 처리를 설정합니다.
-description-keybinds = KaraChat의 키보드 단축키입니다.
-description-storage = KaraChat이 이 기기에 보관하는 데이터를 관리합니다.
-description-updates = KaraChat 개인용 빌드입니다. 업데이트하려면 소스에서 다시 빌드하세요.
+description-keybinds = DisIsCord의 키보드 단축키입니다.
+description-storage = DisIsCord이 이 기기에 보관하는 데이터를 관리합니다.
+description-updates = DisIsCord 개인용 빌드입니다. 업데이트하려면 소스에서 다시 빌드하세요.
 description-extensions = 커뮤니티 플러그인을 관리합니다.
 description-themes = 커뮤니티 테마를 선택하세요.
 theme-maker = 테마 만들기
@@ -45,44 +45,44 @@ log-out = 로그아웃
 unofficial = 비공식 앱 · Discord의 승인을 받지 않았습니다
 offline-preview = 오프라인 미리보기 · 변경 사항은 이 세션에만 적용되며 전송되지 않습니다.
 general-startup = 시작
-general-open-at-startup = 컴퓨터를 시작할 때 KaraChat 실행
-general-open-at-startup-description = KaraChat이 백그라운드에서 로그인하고 연결합니다.
+general-open-at-startup = 컴퓨터를 시작할 때 DisIsCord 실행
+general-open-at-startup-description = DisIsCord이 백그라운드에서 로그인하고 연결합니다.
 general-start-minimized = 최소화 상태로 시작
 general-start-minimized-description = 작업을 방해하지 않도록 백그라운드에서 시작합니다.
 general-startup-unavailable = 자동 시작은 Windows와 macOS에서 지원됩니다.
 general-window = 창
 general-hide-decorations = 제목 표시줄 사용 안 함
-general-hide-decorations-description = 타일링 창 관리자용: KaraChat 자체 제목 표시줄을 포함한 모든 제목 표시줄과 테두리를 제거합니다. 창 관리자로 KaraChat을 이동하고, 크기를 조절하고, 닫으세요.
+general-hide-decorations-description = 타일링 창 관리자용: DisIsCord 자체 제목 표시줄을 포함한 모든 제목 표시줄과 테두리를 제거합니다. 창 관리자로 DisIsCord을 이동하고, 크기를 조절하고, 닫으세요.
 general-custom-title-bar = 사용자 지정 제목 표시줄
-general-custom-title-bar-description = 시스템 제목 표시줄을 KaraChat의 GTK 4 스타일 헤더로 바꿉니다.
-general-hide-title-bar = KaraChat 제목 표시줄 숨기기
+general-custom-title-bar-description = 시스템 제목 표시줄을 DisIsCord의 GTK 4 스타일 헤더로 바꿉니다.
+general-hide-title-bar = DisIsCord 제목 표시줄 숨기기
 general-hide-title-bar-description = 대신 시스템 제목 표시줄과 창 버튼을 사용합니다.
 general-hide-title-bar-driver-required = 창 내용이 프레임과 올바르게 정렬되도록 Windows의 Intel OpenGL에서 필요합니다.
-general-keep-menu-bar = 메뉴 막대에 KaraChat 유지
-general-keep-system-tray = 시스템 트레이에 KaraChat 유지
-general-menu-bar-description = 창을 닫아도 KaraChat이 메뉴 막대에 남습니다. 완전히 종료하려면 메뉴에서 종료를 선택하세요.
-general-linux-tray-description = 창을 닫아도 KaraChat은 계속 실행됩니다. 트레이에서 표시, 최소화, 종료할 수 있습니다.
-general-windows-tray-description = 창을 닫아도 KaraChat이 알림 영역에 남습니다. 완전히 종료하려면 메뉴에서 종료를 선택하세요.
+general-keep-menu-bar = 메뉴 막대에 DisIsCord 유지
+general-keep-system-tray = 시스템 트레이에 DisIsCord 유지
+general-menu-bar-description = 창을 닫아도 DisIsCord이 메뉴 막대에 남습니다. 완전히 종료하려면 메뉴에서 종료를 선택하세요.
+general-linux-tray-description = 창을 닫아도 DisIsCord은 계속 실행됩니다. 트레이에서 표시, 최소화, 종료할 수 있습니다.
+general-windows-tray-description = 창을 닫아도 DisIsCord이 알림 영역에 남습니다. 완전히 종료하려면 메뉴에서 종료를 선택하세요.
 general-tray-unavailable = 이 플랫폼에서는 트레이를 사용할 수 없습니다.
 general-tray-host-lost = 트레이 호스트가 사라졌습니다. StatusNotifier 호스트가 시작되면 아이콘이 다시 표시됩니다.
 general-graphics = 그래픽
 general-render-with = 렌더링 장치
 general-graphics-api = 그래픽 API
-general-graphics-api-description = KaraChat을 다시 시작하면 적용됩니다. 선택한 API로 이 창을 표시할 수 없으면 자동 설정을 사용합니다.
+general-graphics-api-description = DisIsCord을 다시 시작하면 적용됩니다. 선택한 API로 이 창을 표시할 수 없으면 자동 설정을 사용합니다.
 general-graphics-api-env-override = 이번 실행에서는 WGPU_BACKEND가 API를 지정합니다. 이 설정을 사용하려면 해당 환경 변수 재정의를 제거하세요.
-general-gpu-restart = 다음에 KaraChat을 시작할 때 적용됩니다.
+general-gpu-restart = 다음에 DisIsCord을 시작할 때 적용됩니다.
 general-gpu-current-prefix = 현재 렌더링 장치
 general-steady-refresh-rate = 일정한 새로 고침 빈도
-general-steady-refresh-rate-description = KaraChat 창이 활성화되어 있을 때 디스플레이의 새로 고침 빈도로 그립니다. 가변 새로 고침 빈도(VRR, G-SYNC, FreeSync) 디스플레이에서 빈도를 일정하게 유지하여 깜박임을 줄입니다. 전력 사용량이 늘어납니다.
+general-steady-refresh-rate-description = DisIsCord 창이 활성화되어 있을 때 디스플레이의 새로 고침 빈도로 그립니다. 가변 새로 고침 빈도(VRR, G-SYNC, FreeSync) 디스플레이에서 빈도를 일정하게 유지하여 깜박임을 줄입니다. 전력 사용량이 늘어납니다.
 steady-refresh-prompt-title = G-SYNC 디스플레이 감지됨
-steady-refresh-prompt-body = KaraChat은 변경 사항이 있을 때만 다시 그리기 때문에 KaraChat 창이 활성화되어 있는 동안 G-SYNC 디스플레이가 깜박일 수 있습니다. 일정한 새로 고침 빈도를 켜면 디스플레이의 새로 고침 빈도로 그려 깜박임을 막지만 전력 사용량이 늘어납니다. 켜시겠습니까?
+steady-refresh-prompt-body = DisIsCord은 변경 사항이 있을 때만 다시 그리기 때문에 DisIsCord 창이 활성화되어 있는 동안 G-SYNC 디스플레이가 깜박일 수 있습니다. 일정한 새로 고침 빈도를 켜면 디스플레이의 새로 고침 빈도로 그려 깜박임을 막지만 전력 사용량이 늘어납니다. 켜시겠습니까?
 steady-refresh-prompt-turn-on = 켜기
 steady-refresh-prompt-keep-off = 괜찮습니다
 steady-refresh-prompt-settings = 나중에 설정 > { $page } > { $group }에서 변경할 수 있습니다.
 gpu-automatic = 자동
 gpu-high-performance = 고성능
 gpu-power-saving = 절전
-gpu-automatic-description = KaraChat이 이 창을 표시할 GPU를 선택합니다.
+gpu-automatic-description = DisIsCord이 이 창을 표시할 GPU를 선택합니다.
 gpu-high-performance-description = 사용 가능한 경우 외장 그래픽 카드를 사용합니다.
 gpu-power-saving-description = 내장 그래픽을 사용해 배터리를 절약합니다.
 direct-messages = 다이렉트 메시지
@@ -236,7 +236,7 @@ account-menu-custom-status-editor-clear-after = 상태 지우기
 # Context: custom_status_editor
 account-menu-custom-status-editor-no-custom-status = 사용자 지정 상태 없음
 # Context: custom_status_editor
-account-menu-custom-status-editor-serein-clears-it = KaraChat이 상태를 지웁니다
+account-menu-custom-status-editor-serein-clears-it = DisIsCord이 상태를 지웁니다
 # Context: custom_status_editor
 account-menu-custom-status-editor-status-text = 상태 메시지
 # Context: custom_status_editor
@@ -1138,7 +1138,7 @@ fonts-show-loading = 설치된 글꼴 불러오는 중…
 fonts-show-no-match = 검색과 일치하는 설치된 글꼴이 없습니다.
 fonts-show-none-installed = 이 시스템에서 설치된 글꼴을 찾을 수 없습니다.
 # Context: show
-fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = 이 기기에 설치된 글꼴(최대 32 MiB)입니다. KaraChat용 사본을 저장합니다. 코드에는 고정폭 글꼴을 유지합니다.
+fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = 이 기기에 설치된 글꼴(최대 32 MiB)입니다. DisIsCord용 사본을 저장합니다. 코드에는 고정폭 글꼴을 유지합니다.
 # Context: show
 fonts-show-typography = 글꼴
 
@@ -1658,7 +1658,7 @@ keybinds-row-reset = 초기화
 # Context: show_voice
 keybinds-show-voice-enable-global-keybinds = 전역 단축키 활성화
 # Context: show_voice
-keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = 다른 앱을 사용하는 중에도 음성 단축키를 사용합니다. 끄면 KaraChat이 활성화된 동안에만 단축키가 작동합니다.
+keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = 다른 앱을 사용하는 중에도 음성 단축키를 사용합니다. 끄면 DisIsCord이 활성화된 동안에만 단축키가 작동합니다.
 
 ## crates/ui/src/lib.rs
 # Context: account_card
@@ -1736,7 +1736,7 @@ main-restoring-checking-your-saved-login = 저장된 로그인 확인 중
 # Context: restoring
 main-restoring-connecting-to-discord = Discord에 연결 중
 # Context: restoring_screen
-main-restoring-screen-serein = KaraChat
+main-restoring-screen-serein = DisIsCord
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = 다른 계정 사용
 # Context: restoring_screen
@@ -1744,7 +1744,7 @@ main-restoring-screen-welcome-back = 다시 만나서 반가워요
 # Context: sign_in_accounts
 main-sign-in-accounts-saved-accounts = 저장된 계정
 # Context: sign_in_disclosures
-main-sign-in-disclosures-about-serein = KaraChat 정보
+main-sign-in-disclosures-about-serein = DisIsCord 정보
 # Context: sign_in_disclosures
 main-sign-in-disclosures-connect-with-this-token = 이 토큰으로 연결
 # Context: sign_in_disclosures
@@ -1758,7 +1758,7 @@ main-sign-in-header-sign-in-with-your-discord-account-to-get-started = Discord �
 # Context: sign_in_header
 main-sign-in-header-welcome-back = 다시 만나서 반가워요
 # Context: sign_in_header
-main-sign-in-header-welcome-to-serein = KaraChat에 오신 것을 환영합니다
+main-sign-in-header-welcome-to-serein = DisIsCord에 오신 것을 환영합니다
 # Context: sign_in_preview
 main-sign-in-status-copy-failure-details = 실패 세부 정보 복사
 main-sign-in-preview-explore-the-offline-preview = 오프라인 미리보기 둘러보기
@@ -1767,7 +1767,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = 예시 대화,
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = 독립 오픈 소스 프로젝트 · Discord와 무관합니다
 # Context: sign_in_screen
-main-sign-in-screen-serein = KaraChat
+main-sign-in-screen-serein = DisIsCord
 # Context: ui
 main-ui-cancel = 취소
 # Context: ui
@@ -2427,13 +2427,13 @@ screen-body-refresh = 새로고침
 # Context: body
 screen-body-screen-or-window = 화면 또는 창
 # Context: body
-screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Mac에서 재생되는 소리를 화면과 함께 전송합니다. KaraChat의 통화 소리는 제외합니다.
+screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Mac에서 재생되는 소리를 화면과 함께 전송합니다. DisIsCord의 통화 소리는 제외합니다.
 # Context: body
-screen-body-share-sound-from-other-apps-even-when-sharing-one-window = 창 하나만 공유할 때도 다른 앱의 소리를 공유합니다. KaraChat의 소리는 제외합니다.
+screen-body-share-sound-from-other-apps-even-when-sharing-one-window = 창 하나만 공유할 때도 다른 앱의 소리를 공유합니다. DisIsCord의 소리는 제외합니다.
 # Context: body
 screen-body-share-system-audio = 시스템 오디오 공유
 # Context: body
-screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = 창 공유 시 해당 앱의 소리를, 화면 공유 시 다른 모든 앱의 소리를 공유합니다. KaraChat의 소리는 제외합니다.
+screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = 창 공유 시 해당 앱의 소리를, 화면 공유 시 다른 모든 앱의 소리를 공유합니다. DisIsCord의 소리는 제외합니다.
 # Context: body
 screen-body-show-cursor = 커서 표시
 # Context: body
@@ -3593,7 +3593,7 @@ settings-activity-added-games = 추가한 게임
 # Context: activity_settings
 settings-activity-no-games-added = 추가한 게임 없음
 # Context: activity_settings
-settings-activity-hidden = 숨김 상태입니다. KaraChat이 이 게임을 감지하지 않습니다.
+settings-activity-hidden = 숨김 상태입니다. DisIsCord이 이 게임을 감지하지 않습니다.
 # Context: activity_settings
 settings-activity-detected = 자동 감지됨
 # Context: activity_settings
@@ -3615,7 +3615,7 @@ settings-activity-click-to-rename = 클릭해 이름 변경
 # Context: activity_settings
 settings-activity-add-a-game = 게임 추가
 # Context: activity_settings
-settings-activity-choose-program = 실행 중인 프로그램을 선택하세요. 실행될 때마다 KaraChat이 게임으로 표시합니다.
+settings-activity-choose-program = 실행 중인 프로그램을 선택하세요. 실행될 때마다 DisIsCord이 게임으로 표시합니다.
 # Context: activity_settings
 settings-activity-search-programs = 실행 중인 프로그램 검색
 # Context: activity_settings
@@ -3637,7 +3637,7 @@ settings-appearance-settings-primary-color = 기본 색상
 # Context: appearance_settings
 settings-appearance-settings-reset = 초기화
 # Context: appearance_settings
-settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = 변경 후 KaraChat을 다시 시작하세요. 테마가 활성화되어 있으면 효과를 사용자 지정할 수 있습니다.
+settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = 변경 후 DisIsCord을 다시 시작하세요. 테마가 활성화되어 있으면 효과를 사용자 지정할 수 있습니다.
 # Context: appearance_settings
 settings-appearance-settings-the-active-theme-brings-its-own-accent-it-takes-over = 활성 테마의 강조색이 테마를 사용하는 동안 적용됩니다.
 # Context: appearance_settings
@@ -3672,11 +3672,11 @@ settings-storage-page-clear-cache = 캐시 지우기
 # Context: storage_page
 settings-storage-page-local-storage = 로컬 저장소
 # Context: storage_page
-settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = 메시지와 임시 메시지는 이 기기의 계정별로 분리된 용량 제한 파일에 캐시됩니다. KaraChat은 캐시 데이터를 암호화하지 않습니다. 저장된 로그인 토큰에는 운영체제 자격 증명 저장소를 사용합니다.
+settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = 메시지와 임시 메시지는 이 기기의 계정별로 분리된 용량 제한 파일에 캐시됩니다. DisIsCord은 캐시 데이터를 암호화하지 않습니다. 저장된 로그인 토큰에는 운영체제 자격 증명 저장소를 사용합니다.
 # Context: storage_page
 settings-storage-page-removes-cached-messages-and-media-drafts-and-your-login-stay = 캐시된 메시지와 미디어를 제거합니다. 임시 메시지와 로그인은 유지됩니다.
 # Context: storage_page
-settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = KaraChat은 원격 측정 데이터를 수집하거나 진단 정보를 업로드하지 않습니다. Discord는 자체 정책에 따라 서비스 측 데이터를 보관합니다.
+settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = DisIsCord은 원격 측정 데이터를 수집하거나 진단 정보를 업로드하지 않습니다. Discord는 자체 정책에 따라 서비스 측 데이터를 보관합니다.
 # Context: storage_page
 settings-storage-page-your-privacy = 개인정보 보호
 # Context: cosmetic_settings
@@ -4285,7 +4285,7 @@ verification-show-verification-required = 인증 필요
 # Context: show
 verification-show-verify = 인증
 # Context: show
-verification-show-safer-in-the-official-discord-app = 공식 Discord 앱에서 이 확인을 완료하는 것이 더 안전합니다. KaraChat에서 확인을 완료하면 Discord가 새 계정에 전화번호 인증을 요구할 수 있습니다.
+verification-show-safer-in-the-official-discord-app = 공식 Discord 앱에서 이 확인을 완료하는 것이 더 안전합니다. DisIsCord에서 확인을 완료하면 Discord가 새 계정에 전화번호 인증을 요구할 수 있습니다.
 # Context: show
 verification-show-open-discord = Discord 열기
 
@@ -4690,7 +4690,7 @@ onboarding-rules-heading = 서버 규칙
 # Context: rules
 onboarding-rules-review = 채팅하기 전에 관리자가 답변을 검토합니다.
 # Context: field
-onboarding-field-unsupported = KaraChat이 아직 표시할 수 없는 질문이 있습니다. Discord 앱에서 참가를 완료하세요.
+onboarding-field-unsupported = DisIsCord이 아직 표시할 수 없는 질문이 있습니다. Discord 앱에서 참가를 완료하세요.
 
 ## crates/ui/src/lib.rs
 # Context: composer
@@ -4741,7 +4741,7 @@ public-upload-host-litterbox = 최대 1 GB · 임시 보관, 72시간 후 삭제
 public-upload-over-limit = { $size } · Discord 업로드 한도 { $limit } 초과
 public-upload-over-limit-server = { $size } · 이 서버의 업로드 한도 { $limit } 초과
 public-upload-uploading = { $host }에 업로드 중 · { $total } 중 { $sent }
-public-upload-privacy = 링크가 있는 누구나 파일을 열 수 있습니다. 메타데이터를 포함한 원본 그대로 Discord 외부에 업로드되며, KaraChat에서 나중에 삭제할 수 없습니다.
+public-upload-privacy = 링크가 있는 누구나 파일을 열 수 있습니다. 메타데이터를 포함한 원본 그대로 Discord 외부에 업로드되며, DisIsCord에서 나중에 삭제할 수 없습니다.
 public-upload-review = 아직 아무것도 전송하지 않았습니다. 링크를 작성 중인 메시지에 추가하거나 복사한 후 직접 보내세요.
 public-upload-return = 링크를 추가하려면 원래 대화로 돌아가세요.
 public-upload-preparing = 공개 업로드 준비 중…
@@ -4929,7 +4929,7 @@ reading-double-click-reaction = 두 번 클릭 반응
 
 ## crates/platform/src/app_menu.rs
 # Context: macos_menu_bar
-app-menu-about = KaraChat 정보
+app-menu-about = DisIsCord 정보
 # Context: macos_menu_bar
 app-menu-updates = 업데이트 확인…
 # Context: macos_menu_bar
@@ -4937,13 +4937,13 @@ app-menu-settings = 설정…
 # Context: macos_menu_bar
 app-menu-services = 서비스
 # Context: macos_menu_bar
-app-menu-hide = KaraChat 숨기기
+app-menu-hide = DisIsCord 숨기기
 # Context: macos_menu_bar
 app-menu-hide-others = 다른 앱 숨기기
 # Context: macos_menu_bar
 app-menu-show-all = 모두 표시
 # Context: macos_menu_bar
-app-menu-quit = KaraChat 종료
+app-menu-quit = DisIsCord 종료
 # Context: macos_menu_bar
 app-menu-file = 파일
 # Context: macos_menu_bar
@@ -5242,9 +5242,9 @@ new-message-cancel = 취소
 setup-appearance-title = 나만의 스타일로
 setup-appearance-body = 모드와 색상은 선택하는 즉시 적용됩니다
 setup-window-title = 투명한 창
-setup-window-body = KaraChat 패널 뒤로 바탕 화면이 보이도록 합니다
+setup-window-body = DisIsCord 패널 뒤로 바탕 화면이 보이도록 합니다
 setup-window-transparency-description = 효과가 켜져 있는 동안 테마에서 조절할 수 있습니다.
-setup-window-restart = 투명도를 켜거나 끄려면 KaraChat을 다시 시작해야 합니다. 선택 사항은 지금 저장됩니다.
+setup-window-restart = 투명도를 켜거나 끄려면 DisIsCord을 다시 시작해야 합니다. 선택 사항은 지금 저장됩니다.
 setup-desktop-title = 데스크톱에서
 setup-desktop-body = 컴퓨터 시작 시 실행, 제목 표시줄, 트레이 설정입니다
 setup-profiles-title = 프로필 꾸미기
@@ -5252,7 +5252,7 @@ setup-profiles-body = 이 기기에서 사람과 이름 주변에 표시할 요�
 setup-chat-title = 편안한 채팅
 setup-chat-body = 글자 크기, 메시지 간격, 메시지마다 표시되는 시간입니다
 setup-notifications-title = 알림 받기
-setup-notifications-body = 다른 작업을 할 때 메시지가 도착하면 KaraChat이 수행할 동작입니다
+setup-notifications-body = 다른 작업을 할 때 메시지가 도착하면 DisIsCord이 수행할 동작입니다
 setup-notifications-desktop-description = 다이렉트 메시지와 멘션 배너입니다. 서버와 채널은 각 메뉴에서 세부 조정하세요.
 setup-notifications-sounds = 알림음
 setup-notifications-sounds-description = 메시지, 통화, 음성 소리입니다. 개별 소리는 설정에서 선택하세요.
@@ -5455,8 +5455,8 @@ native-login-qr-not-me = 내가 아니에요, 다시 시작
 native-login-settings = 설정
 native-login-more-token = 세션 토큰
 native-login-more-web = 웹 로그인
-native-login-token-detail = 이미 가지고 있는 세션 토큰을 붙여 넣으세요. 예: 다른 KaraChat 설치본에서 가져온 토큰.
-native-login-about-risk = KaraChat 같은 비공식 클라이언트는 Discord 계정을 위험하게 할 수 있습니다.
+native-login-token-detail = 이미 가지고 있는 세션 토큰을 붙여 넣으세요. 예: 다른 DisIsCord 설치본에서 가져온 토큰.
+native-login-about-risk = DisIsCord 같은 비공식 클라이언트는 Discord 계정을 위험하게 할 수 있습니다.
 native-login-about-storage = 메시지와 임시 저장본은 이 기기에 캐시됩니다. 로그인 정보는 OS 자격 증명 저장소에 보관됩니다.
 native-login-web-detail = Discord 로그인 페이지를 임시 창에서 엽니다. 보안 키와 패스키에 필요합니다.
 native-login-web-open = Discord 로그인 페이지 열기
@@ -5665,9 +5665,9 @@ network-mode-system-description = HTTP_PROXY, HTTPS_PROXY, ALL_PROXY 환경 변�
 network-mode-auto = 자동
 network-mode-auto-description = 시작할 때 직접 연결, DPI 우회, 이미 실행 중인 Cloudflare WARP 프록시 순서로 시도합니다.
 network-mode-dpi = DPI 우회
-network-mode-dpi-description = TLS ClientHello를 분할하고 HTTPS로 이름을 확인합니다. KaraChat 안에서만 동작하며 드라이버나 관리자 권한이 필요 없습니다.
+network-mode-dpi-description = TLS ClientHello를 분할하고 HTTPS로 이름을 확인합니다. DisIsCord 안에서만 동작하며 드라이버나 관리자 권한이 필요 없습니다.
 network-mode-warp = Cloudflare WARP
-network-mode-warp-description = WARP의 로컬 프록시 모드를 사용합니다. WARP를 직접 프록시 모드로 설정하세요. KaraChat은 이를 변경하지 않습니다.
+network-mode-warp-description = WARP의 로컬 프록시 모드를 사용합니다. WARP를 직접 프록시 모드로 설정하세요. DisIsCord은 이를 변경하지 않습니다.
 network-mode-custom = 사용자 지정 프록시
 network-mode-custom-description = SOCKS5 또는 HTTP(S) 프록시를 사용합니다.
 network-auto-group = 자동 확인
@@ -5678,7 +5678,7 @@ network-probe-checking = Discord 연결 방법을 확인하는 중…
 network-probe-direct = 직접 연결되었습니다.
 network-probe-dpi = DPI 우회로 연결되었습니다({ $size } B 조각).
 network-probe-warp = Cloudflare WARP를 통해 연결되었습니다.
-network-probe-failed = 확인 중 어떤 경로로도 Discord에 연결하지 못했습니다. KaraChat은 사용 중이던 경로를 유지하며, 없으면 직접 연결을 사용합니다.
+network-probe-failed = 확인 중 어떤 경로로도 Discord에 연결하지 못했습니다. DisIsCord은 사용 중이던 경로를 유지하며, 없으면 직접 연결을 사용합니다.
 network-dpi-group = DPI 우회
 network-dpi-split = TLS ClientHello 분할
 network-dpi-split-description = 첫 TLS 핸드셰이크를 두 개의 레코드와 TCP 세그먼트로 나눠 보냅니다. 일부 SNI 필터를 우회할 수 있지만 서버 이름을 숨기지는 않습니다.
@@ -5707,7 +5707,7 @@ network-auth-busy = 진행 중인 자격 증명 변경이 끝날 때까지 기�
 network-auth-invalid = 사용자명은 콜론 없이 1~256바이트, 비밀번호는 1024바이트 이하로 입력하고 제어 문자는 사용하지 마세요. SOCKS5는 각각 최대 255바이트까지 허용하며 비밀번호가 필요합니다.
 network-apply = 적용
 network-revert = 되돌리기
-network-isolation-note = 이 경로는 KaraChat 자체 연결에만 사용됩니다. 다른 앱과 시스템 네트워크 설정은 바뀌지 않습니다. 음성 및 비디오 미디어는 계속 직접 UDP를 사용합니다.
+network-isolation-note = 이 경로는 DisIsCord 자체 연결에만 사용됩니다. 다른 앱과 시스템 네트워크 설정은 바뀌지 않습니다. 음성 및 비디오 미디어는 계속 직접 UDP를 사용합니다.
 network-error-too-long = 주소가 너무 깁니다.
 network-error-chunk = 조각 크기는 1~64바이트여야 합니다.
 network-error-proxy-missing = 프록시 주소를 입력하세요.
@@ -5716,7 +5716,7 @@ network-error-proxy-scheme = socks5://, socks5h://, http:// 또는 https://를 �
 network-error-proxy-port = 포트는 1~65535 사이여야 합니다.
 network-error-doh = DNS over HTTPS 서버는 https://로 시작해야 합니다.
 network-error-saved = 저장된 네트워크 설정이 올바르지 않습니다. 새 설정을 적용할 때까지 Discord 요청이 일시 중지됩니다.
-network-error-relay = KaraChat이 로컬 프록시 릴레이를 시작하지 못해 계속 재시도하고 있습니다. 시작될 때까지 Discord 요청은 실패합니다. 릴레이 없이 연결하려면 직접 연결을 선택하세요.
+network-error-relay = DisIsCord이 로컬 프록시 릴레이를 시작하지 못해 계속 재시도하고 있습니다. 시작될 때까지 Discord 요청은 실패합니다. 릴레이 없이 연결하려면 직접 연결을 선택하세요.
 network-captcha-unavailable = 네트워크 경로를 아직 사용할 수 없어 인증 페이지를 열지 않았습니다. 네트워크 설정을 확인한 뒤 다시 시도하세요.
 
 server-privacy-title = 개인정보 보호 설정
@@ -5883,7 +5883,7 @@ extensions-capability-server-control = 승인용 서버 설정, 초대, 이모�
 extensions-capability-role-control = 승인용 서버 역할 변경 제안
 extensions-capability-moderation-control = 승인용 멤버 역할, 닉네임, 추방, 정리 작업 제안
 extensions-capability-media-control = 승인용 카메라, 화면 공유, 로컬 미디어 장치 변경 제안
-extensions-capability-action-feedback = 확인된 앱 작업을 KaraChat이 수락했는지 받기
+extensions-capability-action-feedback = 확인된 앱 작업을 DisIsCord이 수락했는지 받기
 extensions-capability-data-queries = 제한된 검색, 고정, 스레드, 멤버, 프로필, GIF 결과 요청 및 읽기
 extensions-capability-messaging-settings = 계정 메시지 개인정보 설정을 읽고 승인용 변경 제안
 extensions-capability-guild-folders = 서버 폴더를 읽고 승인용 변경 제안
@@ -6355,11 +6355,11 @@ guild-tag-error-rate-limited = 요청 제한에 도달했습니다. 잠시 후 �
 guild-tag-error-network = 연결에 실패했습니다.
 
 # Native system tray menu
-tray-show = KaraChat 표시
-tray-minimize = KaraChat 최소화
+tray-show = DisIsCord 표시
+tray-minimize = DisIsCord 최소화
 tray-mute = 마이크 음소거
 tray-deafen = 소리 끄기
-tray-restart = KaraChat 다시 시작
+tray-restart = DisIsCord 다시 시작
 tray-unread = 읽지 않은 멘션 및 다이렉트 메시지: { $count }
 tray-in-voice = 음성 채널: { $channel }
 
@@ -6408,7 +6408,7 @@ keybinds-action-push-to-mute = 누르고 음소거
 keybinds-action-toggle-mute = 마이크 음소거 전환
 keybinds-action-toggle-deafen = 소리 및 마이크 음소거 전환
 keybinds-action-copy-issue-diagnostics = 진단 정보 복사
-keybinds-section-navigation-description = 마우스를 사용하지 않고 KaraChat을 탐색합니다.
+keybinds-section-navigation-description = 마우스를 사용하지 않고 DisIsCord을 탐색합니다.
 keybinds-section-chat = 채팅
 keybinds-section-chat-description = 열려 있는 대화에서 작업합니다.
 keybinds-section-messages-description = 입력란 단축키는 메시지를 작성할 때만 활성화됩니다.
@@ -6418,7 +6418,7 @@ keybinds-section-voice-description = 통화 중 마이크와 수신 음성을 �
 keybinds-release-delay = 누르고 말하기 해제 지연
 keybinds-release-delay-description = 키를 놓은 뒤에도 잠시 송신을 계속하여 단어 끝부분이 잘리지 않도록 합니다.
 keybinds-conflict = 이미 { $name }에 지정되어 있습니다.
-keybinds-status-no-global-voice = 전역으로 설정된 음성 단축키가 없습니다. KaraChat 창이 활성화되어 있을 때 작동합니다.
+keybinds-status-no-global-voice = 전역으로 설정된 음성 단축키가 없습니다. DisIsCord 창이 활성화되어 있을 때 작동합니다.
 
 # Runtime settings localization
 messaging-permissions-spam-all = 모든 스팸 필터링
@@ -6466,13 +6466,13 @@ voice-camera-loaded = 카메라 목록을 불러왔습니다
 voice-camera-discovery-stopped = 카메라 검색이 중지되었습니다
 voice-camera-discovery-failed = 카메라 검색 실패
 keybinds-status-ready = 전역 음성 단축키가 활성화되었습니다.
-keybinds-status-disabled = 전역 단축키가 꺼져 있습니다. KaraChat 창이 활성화되면 작동합니다.
+keybinds-status-disabled = 전역 단축키가 꺼져 있습니다. DisIsCord 창이 활성화되면 작동합니다.
 keybinds-status-wayland-pending = 데스크톱 대화 상자에서 전역 음성 단축키를 승인하세요.
-keybinds-status-wayland-unavailable = 전역 단축키가 거부되었거나 GlobalShortcuts 포털을 사용할 수 없습니다. KaraChat 창이 활성화되면 작동합니다.
-keybinds-status-unavailable = 이 시스템에서 전역 음성 단축키를 사용할 수 없습니다. KaraChat 창이 활성화되면 작동합니다.
-keybinds-status-invalid = 일부 음성 단축키를 전역 등록할 수 없습니다. KaraChat 창이 활성화되면 작동합니다.
-keybinds-status-modifier-required = 전역 음성 단축키에 Ctrl, Alt, Shift 또는 Command를 추가하세요. KaraChat 창이 활성화되면 작동합니다.
-keybinds-status-input-monitoring = 다른 앱에서 단일 키를 사용하려면 시스템 설정 > 개인정보 보호 및 보안 > 입력 모니터링에서 KaraChat을 허용하세요.
+keybinds-status-wayland-unavailable = 전역 단축키가 거부되었거나 GlobalShortcuts 포털을 사용할 수 없습니다. DisIsCord 창이 활성화되면 작동합니다.
+keybinds-status-unavailable = 이 시스템에서 전역 음성 단축키를 사용할 수 없습니다. DisIsCord 창이 활성화되면 작동합니다.
+keybinds-status-invalid = 일부 음성 단축키를 전역 등록할 수 없습니다. DisIsCord 창이 활성화되면 작동합니다.
+keybinds-status-modifier-required = 전역 음성 단축키에 Ctrl, Alt, Shift 또는 Command를 추가하세요. DisIsCord 창이 활성화되면 작동합니다.
+keybinds-status-input-monitoring = 다른 앱에서 단일 키를 사용하려면 시스템 설정 > 개인정보 보호 및 보안 > 입력 모니터링에서 DisIsCord을 허용하세요.
 extensions-ui-add-tool = 대화에 새 도구를 추가하세요.
 extensions-ui-description-anonymise-file-names = 첨부 파일에 무작위 이름을 지정해 원래 파일 이름을 보내지 않습니다. 모든 플랫폼에서 사용할 수 있습니다.
 extensions-ui-description-clear-urls = 보내는 URL에서 추적 요소를 자동 제거합니다. 모든 플랫폼에서 사용할 수 있습니다.
@@ -6588,13 +6588,13 @@ sign-in-status-crashed = 로그인 창이 예기치 않게 닫혔습니다. 다�
 sign-in-status-webkit = 이 창을 열려면 WebKitGTK 6.0이 필요합니다. 설치한 후 다시 시도하세요.
 sign-in-status-incomplete = 로그인이 완료되지 않았습니다. 다시 시도하세요.
 sign-in-status-expired = 세션이 만료되었습니다. 다시 로그인하세요.
-sign-in-status-challenged = Discord에서 KaraChat이 처리할 수 없는 보안 확인을 요청했습니다. 공식 클라이언트에서 확인을 완료하세요.
+sign-in-status-challenged = Discord에서 DisIsCord이 처리할 수 없는 보안 확인을 요청했습니다. 공식 클라이언트에서 확인을 완료하세요.
 sign-in-status-forbidden = 권한이 없습니다
 sign-in-status-restricted = Discord 계정에 조치가 필요합니다. 공식 클라이언트에서 확인하세요.
 sign-in-status-blocked = Discord에서 이 요청을 차단했습니다. 공식 클라이언트에서 확인하세요.
 sign-in-status-network = 연결 실패
 sign-in-status-ambiguous = 작업이 성공했는지 확인할 수 없습니다. 다시 시도하기 전에 공식 클라이언트에서 확인하세요.
-sign-in-status-protocol = Discord에서 KaraChat이 읽을 수 없는 응답을 보냈습니다.
+sign-in-status-protocol = Discord에서 DisIsCord이 읽을 수 없는 응답을 보냈습니다.
 sign-in-status-capacity = 데이터가 너무 많아 안전하게 처리할 수 없습니다. 연결을 종료했습니다.
 sign-in-status-invalid = 유효한 사용자 세션이 아닙니다.
 sign-in-status-removing = 저장된 로그인 정보 삭제 중…
@@ -6605,7 +6605,7 @@ sign-in-status-account-removed = 이 기기에서 저장된 계정을 삭제했�
 sign-in-status-missing = 해당 계정에 저장된 로그인 정보가 없습니다. 다시 로그인하여 갱신하세요.
 sign-in-status-switch-failed = 전환할 계정을 저장할 수 없습니다. 다시 로그인하여 재시도하세요.
 sign-in-status-stored = 시스템 자격 증명 저장소에 로그인 정보를 저장했습니다
-sign-in-status-file = 시스템 키 모음을 찾을 수 없습니다. 로그인 정보는 KaraChat 데이터 폴더의 비공개 파일에 저장됩니다.
+sign-in-status-file = 시스템 키 모음을 찾을 수 없습니다. 로그인 정보는 DisIsCord 데이터 폴더의 비공개 파일에 저장됩니다.
 sign-in-status-save-failed = 로그인 정보를 저장할 수 없습니다. 다음에 다시 로그인해야 합니다.
 sign-in-status-removed = 저장된 로그인 정보를 삭제했습니다
 sign-in-status-remove-failed = 시스템 자격 증명 저장소에서 저장된 로그인 정보를 삭제할 수 없습니다.

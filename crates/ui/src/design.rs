@@ -262,7 +262,7 @@ const fn rgba(value: u32, alpha: u8) -> Color32 {
 		alpha,
 	)
 }
-/// KaraChat iris: the house accent, packed for call sites that speak in integer colours.
+/// DisIsCord iris: the house accent, packed for call sites that speak in integer colours.
 pub const DEFAULT_PRIMARY_RGB: u32 = 0x7050d9;
 pub const DEFAULT_PRIMARY_COLOR: [u8; 3] = [
 	(DEFAULT_PRIMARY_RGB >> 16) as u8,

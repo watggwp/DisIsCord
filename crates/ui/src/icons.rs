@@ -543,19 +543,18 @@ fn layer(ctx: &egui::Context, cell: u32) -> TextureHandle {
 pub fn paint(painter: &egui::Painter, icon: Icon, rect: Rect, color: Color32) {
 	let size = rect.width().min(rect.height());
 	if icon == Icon::Serein {
-		// Split K monogram. Render at the actual button size for crisp high-DPI edges.
+		// D-shaped speech mark with a signal dot.
 		let origin = rect.center() - Vec2::splat(size * 0.5);
 		let point = |x: f32, y: f32| origin + egui::vec2(x, y) * size;
-		let stroke = egui::Stroke::new(size * 0.14, color);
-		for (a, b) in [
-			(point(0.20, 0.15), point(0.20, 0.85)),
-			(point(0.42, 0.50), point(0.80, 0.15)),
-			(point(0.42, 0.50), point(0.80, 0.85)),
-		] {
-			painter.line_segment([a, b], stroke);
-			painter.circle_filled(a, size * 0.07, color);
-			painter.circle_filled(b, size * 0.07, color);
+		let stroke = egui::Stroke::new(size * 0.10, color);
+		let mut points = vec![point(0.30, 0.76), point(0.30, 0.24)];
+		for step in 0..=20 {
+			let angle = std::f32::consts::PI * (step as f32 / 20.0 - 0.5);
+			points.push(point(0.47 + 0.26 * angle.cos(), 0.50 + 0.26 * angle.sin()));
 		}
+		points.push(point(0.30, 0.76));
+		painter.add(egui::Shape::line(points, stroke));
+		painter.circle_filled(point(0.49, 0.50), size * 0.05, color);
 		return;
 	}
 	let ppp = painter.pixels_per_point();

@@ -3,7 +3,7 @@ const presets = [
     "manifest": {
       "api_version": 1,
       "id": "karachat-iris",
-      "name": "KaraChat Iris",
+      "name": "DisIsCord Iris",
       "version": "1.0.0",
       "author": "KaraMaiL",
       "license": "MIT",
@@ -64,7 +64,7 @@ const presets = [
     "manifest": {
       "api_version": 1,
       "id": "karachat-lagoon",
-      "name": "KaraChat Lagoon",
+      "name": "DisIsCord Lagoon",
       "version": "1.0.0",
       "author": "KaraMaiL",
       "license": "MIT",
@@ -125,7 +125,7 @@ const presets = [
     "manifest": {
       "api_version": 1,
       "id": "karachat-camellia",
-      "name": "KaraChat Camellia",
+      "name": "DisIsCord Camellia",
       "version": "1.0.0",
       "author": "KaraMaiL",
       "license": "MIT",

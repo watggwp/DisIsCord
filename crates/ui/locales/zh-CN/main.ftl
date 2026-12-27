@@ -3,7 +3,7 @@
 language-system = 系统
 language-group = 语言
 language-label = 显示语言
-language-description = 选择 KaraChat 的语言。Discord 内容不会翻译。
+language-description = 选择 DisIsCord 的语言。Discord 内容不会翻译。
 section-app = 应用程式设置
 section-customization = 个人化
 page-account = 我的账号
@@ -24,16 +24,16 @@ page-themes = 主题
 description-account = 这台设备上登入的 Discord 账号。
 description-profile = 设置你在 Discord 各界面的呈现方式。
 description-general = 这台设备的开机启动、窗口与图形行为。
-description-network = 这台设备上 KaraChat 自身连接所用的代理与 DPI 绕过。
+description-network = 这台设备上 DisIsCord 自身连接所用的代理与 DPI 绕过。
 description-appearance = 主题、色彩、窗口效果与布局。
 description-chat = 消息、媒体、链接与滚动的行为。
 description-messaging-permissions = 控制谁能联系你、消息如何过滤。
 description-notifications = 选择要接收哪些通知，以及如何显示。
-description-registered-games = 分享你在玩的游戏，修正或新增 KaraChat 侦测到的游戏。
+description-registered-games = 分享你在玩的游戏，修正或新增 DisIsCord 侦测到的游戏。
 description-voice = 麦克风、扬声器、摄影机与语音处理。
-description-keybinds = KaraChat 的键盘快捷键。
-description-storage = KaraChat 在这台设备上保留的数据。
-description-updates = KaraChat 个人版本。请从源代码重新构建以更新。
+description-keybinds = DisIsCord 的键盘快捷键。
+description-storage = DisIsCord 在这台设备上保留的数据。
+description-updates = DisIsCord 个人版本。请从源代码重新构建以更新。
 description-extensions = 管理社区扩展。
 description-themes = 选择社区主题。
 theme-maker = 主题制作
@@ -45,44 +45,44 @@ log-out = 登出
 unofficial = 非官方 · 未获 Discord 认可
 offline-preview = 离线预览 · 变更只留在这次会话，不会发送。
 general-startup = 开机启动
-general-open-at-startup = 电脑启动时打开 KaraChat
-general-open-at-startup-description = KaraChat 会在背景登入并连接。
+general-open-at-startup = 电脑启动时打开 DisIsCord
+general-open-at-startup-description = DisIsCord 会在背景登入并连接。
 general-start-minimized = 最小化启动
 general-start-minimized-description = 在背景启动，不占用你的屏幕。
 general-startup-unavailable = 自动启动仅支持 Windows 和 macOS。
 general-window = 窗口
 general-hide-decorations = 无标题栏
-general-hide-decorations-description = 适用于平铺式窗口管理器：移除所有标题栏与边框，包括 KaraChat 自己的标题栏。请用窗口管理器移动、调整大小或关闭 KaraChat。
+general-hide-decorations-description = 适用于平铺式窗口管理器：移除所有标题栏与边框，包括 DisIsCord 自己的标题栏。请用窗口管理器移动、调整大小或关闭 DisIsCord。
 general-custom-title-bar = 自定义标题列
-general-custom-title-bar-description = 以 KaraChat 自己的 GTK 4 风格标题列取代系统标题列。
-general-hide-title-bar = 隐藏 KaraChat 标题列
+general-custom-title-bar-description = 以 DisIsCord 自己的 GTK 4 风格标题列取代系统标题列。
+general-hide-title-bar = 隐藏 DisIsCord 标题列
 general-hide-title-bar-description = 改用系统标题列与窗口按钮。
 general-hide-title-bar-driver-required = 在使用 Intel OpenGL 的 Windows 上必须开启，窗口内容才能与边框对齐。
-general-keep-menu-bar = 让 KaraChat 留在菜单栏
-general-keep-system-tray = 让 KaraChat 留在系统托盘
-general-menu-bar-description = 关闭窗口后 KaraChat 留在菜单栏。要结束请从菜单中选离开。
-general-linux-tray-description = 关闭后 KaraChat 继续执行。可用系统托盘显示、最小化或结束。
-general-windows-tray-description = 关闭窗口后 KaraChat 留在通知区域。要结束请从菜单中选离开。
+general-keep-menu-bar = 让 DisIsCord 留在菜单栏
+general-keep-system-tray = 让 DisIsCord 留在系统托盘
+general-menu-bar-description = 关闭窗口后 DisIsCord 留在菜单栏。要结束请从菜单中选离开。
+general-linux-tray-description = 关闭后 DisIsCord 继续执行。可用系统托盘显示、最小化或结束。
+general-windows-tray-description = 关闭窗口后 DisIsCord 留在通知区域。要结束请从菜单中选离开。
 general-tray-unavailable = 此平台没有系统托盘可用。
 general-tray-host-lost = 系统托盘宿主已丢失。StatusNotifier 宿主启动后图标会恢复。
 general-graphics = 图形
 general-render-with = 渲染方式
 general-graphics-api = 图形 API
-general-graphics-api-description = 重启 KaraChat 后生效。如果所选 API 无法绘制此窗口，将改用“自动”。
+general-graphics-api-description = 重启 DisIsCord 后生效。如果所选 API 无法绘制此窗口，将改用“自动”。
 general-graphics-api-env-override = 本次启动的 API 由 WGPU_BACKEND 决定。移除该环境变量后才会使用此设置。
-general-gpu-restart = 下次启动 KaraChat 时生效。
+general-gpu-restart = 下次启动 DisIsCord 时生效。
 general-gpu-current-prefix = 目前绘制使用
 general-steady-refresh-rate = 固定刷新率
-general-steady-refresh-rate-description = 当 KaraChat 是活动窗口时，会以显示器的刷新率绘制，让可变刷新率（VRR、G-SYNC、FreeSync）显示器可以保持同一刷新率而不会闪烁。会更耗电。
+general-steady-refresh-rate-description = 当 DisIsCord 是活动窗口时，会以显示器的刷新率绘制，让可变刷新率（VRR、G-SYNC、FreeSync）显示器可以保持同一刷新率而不会闪烁。会更耗电。
 steady-refresh-prompt-title = 检测到 G-SYNC 显示器
-steady-refresh-prompt-body = KaraChat 只在内容变化时重新绘制，因此当 KaraChat 是活动窗口时，G-SYNC 显示器可能会闪烁。固定刷新率会以显示器的刷新率绘制来避免闪烁，但会更耗电。要开启吗？
+steady-refresh-prompt-body = DisIsCord 只在内容变化时重新绘制，因此当 DisIsCord 是活动窗口时，G-SYNC 显示器可能会闪烁。固定刷新率会以显示器的刷新率绘制来避免闪烁，但会更耗电。要开启吗？
 steady-refresh-prompt-turn-on = 开启
 steady-refresh-prompt-keep-off = 不用了
 steady-refresh-prompt-settings = 之后可以在设置的 { $page } > { $group } 中更改。
 gpu-automatic = 自动
 gpu-high-performance = 高性能
 gpu-power-saving = 省电
-gpu-automatic-description = 让 KaraChat 自行选择能绘制此窗口的 GPU。
+gpu-automatic-description = 让 DisIsCord 自行选择能绘制此窗口的 GPU。
 gpu-high-performance-description = 有独立显示卡时就使用它。
 gpu-power-saving-description = 使用集成显卡以节省电力。
 direct-messages = 私信
@@ -236,7 +236,7 @@ account-menu-custom-status-editor-clear-after = 多久后清除
 # Context: custom_status_editor
 account-menu-custom-status-editor-no-custom-status = 无自订状态
 # Context: custom_status_editor
-account-menu-custom-status-editor-serein-clears-it = KaraChat 会自动清除
+account-menu-custom-status-editor-serein-clears-it = DisIsCord 会自动清除
 # Context: custom_status_editor
 account-menu-custom-status-editor-status-text = 状态文字
 # Context: custom_status_editor
@@ -1174,7 +1174,7 @@ fonts-show-loading = 正在加载已安装的字体…
 fonts-show-no-match = 没有符合搜索的已安装字体。
 fonts-show-none-installed = 这台系统上找不到已安装的字体。
 # Context: show
-fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = 这台设备已安装的字体，单一上限 32 MiB。会另存一份给 KaraChat 使用。代码仍用等宽字体。
+fonts-show-ttf-or-otf-up-to-32-mib-saved-on-this = 这台设备已安装的字体，单一上限 32 MiB。会另存一份给 DisIsCord 使用。代码仍用等宽字体。
 # Context: show
 fonts-show-typography = 文字排版
 
@@ -1694,7 +1694,7 @@ keybinds-row-reset = 重置
 # Context: show_voice
 keybinds-show-voice-enable-global-keybinds = 启用全局快捷键
 # Context: show_voice
-keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = 焦点在其他应用程序时也能使用语音快捷键。关闭时，快捷键仅在 KaraChat 有焦点时生效。
+keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = 焦点在其他应用程序时也能使用语音快捷键。关闭时，快捷键仅在 DisIsCord 有焦点时生效。
 
 ## crates/ui/src/lib.rs
 # Context: account_card
@@ -1772,7 +1772,7 @@ main-restoring-checking-your-saved-login = 正在检查已保存的登录信息
 # Context: restoring
 main-restoring-connecting-to-discord = 正在连接 Discord
 # Context: restoring_screen
-main-restoring-screen-serein = KaraChat
+main-restoring-screen-serein = DisIsCord
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = 使用其他账户
 # Context: restoring_screen
@@ -1780,7 +1780,7 @@ main-restoring-screen-welcome-back = 欢迎回来
 # Context: sign_in_accounts
 main-sign-in-accounts-saved-accounts = 已保存的账户
 # Context: sign_in_disclosures
-main-sign-in-disclosures-about-serein = 关于 KaraChat
+main-sign-in-disclosures-about-serein = 关于 DisIsCord
 # Context: sign_in_disclosures
 main-sign-in-disclosures-connect-with-this-token = 使用该令牌连接
 # Context: sign_in_disclosures
@@ -1794,7 +1794,7 @@ main-sign-in-header-sign-in-with-your-discord-account-to-get-started = 登录你
 # Context: sign_in_header
 main-sign-in-header-welcome-back = 欢迎回来
 # Context: sign_in_header
-main-sign-in-header-welcome-to-serein = 欢迎使用 KaraChat
+main-sign-in-header-welcome-to-serein = 欢迎使用 DisIsCord
 # Context: sign_in_preview
 main-sign-in-status-copy-failure-details = 复制失败详细信息
 main-sign-in-preview-explore-the-offline-preview = 浏览离线预览
@@ -1803,7 +1803,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = 示例对话�
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = 独立且开源。与 Discord 无关联。
 # Context: sign_in_screen
-main-sign-in-screen-serein = KaraChat
+main-sign-in-screen-serein = DisIsCord
 # Context: ui
 main-ui-cancel = 取消
 # Context: ui
@@ -2473,13 +2473,13 @@ screen-body-refresh = 刷新
 # Context: body
 screen-body-screen-or-window = 屏幕或窗口
 # Context: body
-screen-body-send-what-your-mac-plays-along-with-the-screen-serein = 连同画面一起送出你的 Mac 播放的声音。不含 KaraChat 本身的通话音频。
+screen-body-send-what-your-mac-plays-along-with-the-screen-serein = 连同画面一起送出你的 Mac 播放的声音。不含 DisIsCord 本身的通话音频。
 # Context: body
-screen-body-share-sound-from-other-apps-even-when-sharing-one-window = 即使只分享一个窗口，也能送出其他应用程序的声音。不含 KaraChat 本身的音频。
+screen-body-share-sound-from-other-apps-even-when-sharing-one-window = 即使只分享一个窗口，也能送出其他应用程序的声音。不含 DisIsCord 本身的音频。
 # Context: body
 screen-body-share-system-audio = 分享系统音频
 # Context: body
-screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = 共享所共享应用的声音；共享屏幕时则共享其他所有应用的声音。KaraChat 自身的音频不会包含在内。
+screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = 共享所共享应用的声音；共享屏幕时则共享其他所有应用的声音。DisIsCord 自身的音频不会包含在内。
 # Context: body
 screen-body-show-cursor = 显示光标
 # Context: body
@@ -3656,7 +3656,7 @@ settings-activity-added-games = 已新增的游戏
 # Context: activity_settings
 settings-activity-no-games-added = 尚未新增游戏
 # Context: activity_settings
-settings-activity-hidden = 已隐藏。KaraChat 不会检测这个游戏。
+settings-activity-hidden = 已隐藏。DisIsCord 不会检测这个游戏。
 # Context: activity_settings
 settings-activity-detected = 自动检测到
 # Context: activity_settings
@@ -3678,7 +3678,7 @@ settings-activity-click-to-rename = 点击重命名
 # Context: activity_settings
 settings-activity-add-a-game = 新增游戏
 # Context: activity_settings
-settings-activity-choose-program = 选择一个运行中的程序。只要它在运行，KaraChat 就会把你的游戏显示为它。
+settings-activity-choose-program = 选择一个运行中的程序。只要它在运行，DisIsCord 就会把你的游戏显示为它。
 # Context: activity_settings
 settings-activity-search-programs = 搜索运行中的程序
 # Context: activity_settings
@@ -3700,7 +3700,7 @@ settings-appearance-settings-primary-color = 主色
 # Context: appearance_settings
 settings-appearance-settings-reset = 重置
 # Context: appearance_settings
-settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = 修改后需重新启动 KaraChat。启用主题时可自行设置效果。
+settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = 修改后需重新启动 DisIsCord。启用主题时可自行设置效果。
 # Context: appearance_settings
 settings-appearance-settings-the-active-theme-brings-its-own-accent-it-takes-over = 当前主题自带强调色；使用该主题期间由其接管。
 # Context: appearance_settings
@@ -3738,11 +3738,11 @@ settings-storage-page-clear-cache = 清除缓存
 # Context: storage_page
 settings-storage-page-local-storage = 本地存储
 # Context: storage_page
-settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = 消息与草稿会存放在这台设备上，文件有容量上限且按账号分离。KaraChat 不会加密缓存内容；已保存的登录令牌存放在操作系统的凭据库。
+settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = 消息与草稿会存放在这台设备上，文件有容量上限且按账号分离。DisIsCord 不会加密缓存内容；已保存的登录令牌存放在操作系统的凭据库。
 # Context: storage_page
 settings-storage-page-removes-cached-messages-and-media-drafts-and-your-login-stay = 会清除缓存的消息与媒体。草稿和你的登录会保留。
 # Context: storage_page
-settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = KaraChat 不收集遥测数据，也不上传诊断信息。Discord 的服务端数据按其自身政策保留。
+settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = DisIsCord 不收集遥测数据，也不上传诊断信息。Discord 的服务端数据按其自身政策保留。
 # Context: storage_page
 settings-storage-page-your-privacy = 你的隐私
 # Context: cosmetic_settings
@@ -4357,7 +4357,7 @@ verification-show-verification-required = 需要验证
 # Context: show
 verification-show-verify = 验证
 # Context: show
-verification-show-safer-in-the-official-discord-app = 在官方 Discord 应用中完成此验证更安全。在 KaraChat 中完成验证后，Discord 可能会要求较新的账户验证手机号码。
+verification-show-safer-in-the-official-discord-app = 在官方 Discord 应用中完成此验证更安全。在 DisIsCord 中完成验证后，Discord 可能会要求较新的账户验证手机号码。
 # Context: show
 verification-show-open-discord = 打开 Discord
 
@@ -4767,7 +4767,7 @@ onboarding-rules-heading = 服务器规则
 # Context: rules
 onboarding-rules-review = 聊天前，审核人员会先检查这些回答。
 # Context: field
-onboarding-field-unsupported = 这个服务器有个问题 KaraChat 还无法显示。请到 Discord 应用程序完成加入。
+onboarding-field-unsupported = 这个服务器有个问题 DisIsCord 还无法显示。请到 Discord 应用程序完成加入。
 
 ## crates/ui/src/lib.rs
 # Context: composer
@@ -4818,7 +4818,7 @@ public-upload-host-litterbox = 上限 1 GB · 暂存型，72 小时后删除
 public-upload-over-limit = { $size } · 超过你的 Discord 上传上限 { $limit }
 public-upload-over-limit-server = { $size } · 超过此服务器的上传上限 { $limit }
 public-upload-uploading = 上传至 { $host } · { $sent }／{ $total }
-public-upload-privacy = 拿到链接的人都能打开这个文件。内容原封不动（含元数据）上传到 Discord 之外，KaraChat 之后无法删除。
+public-upload-privacy = 拿到链接的人都能打开这个文件。内容原封不动（含元数据）上传到 Discord 之外，DisIsCord 之后无法删除。
 public-upload-review = 尚未发送任何东西。把链接加入草稿或复制后，自行发送。
 public-upload-return = 请回到原对话加入这个链接。
 public-upload-preparing = 正在准备公开上传…
@@ -5012,7 +5012,7 @@ message-preview-limit = 此消息超出原生文本排版的限制。
 
 ## crates/platform/src/app_menu.rs
 # Context: macos_menu_bar
-app-menu-about = 关于 KaraChat
+app-menu-about = 关于 DisIsCord
 # Context: macos_menu_bar
 app-menu-updates = 检查更新…
 # Context: macos_menu_bar
@@ -5020,13 +5020,13 @@ app-menu-settings = 设置…
 # Context: macos_menu_bar
 app-menu-services = 服务
 # Context: macos_menu_bar
-app-menu-hide = 隐藏 KaraChat
+app-menu-hide = 隐藏 DisIsCord
 # Context: macos_menu_bar
 app-menu-hide-others = 隐藏其他
 # Context: macos_menu_bar
 app-menu-show-all = 全部显示
 # Context: macos_menu_bar
-app-menu-quit = 退出 KaraChat
+app-menu-quit = 退出 DisIsCord
 # Context: macos_menu_bar
 app-menu-file = 文件
 # Context: macos_menu_bar
@@ -5325,17 +5325,17 @@ new-message-cancel = 取消
 setup-appearance-title = 打造你的风格
 setup-appearance-body = 模式和颜色在选择时立即生效
 setup-window-title = 透明窗口
-setup-window-body = 让桌面透过 KaraChat 的面板显示出来
+setup-window-body = 让桌面透过 DisIsCord 的面板显示出来
 setup-window-transparency-description = 开启期间，主题可以调整这个效果。
-setup-window-restart = 开启或关闭透明效果需要重启 KaraChat。你的选择已保存。
+setup-window-restart = 开启或关闭透明效果需要重启 DisIsCord。你的选择已保存。
 setup-desktop-title = 桌面集成
-setup-desktop-body = KaraChat 是否随电脑启动，以及标题栏和系统托盘
+setup-desktop-body = DisIsCord 是否随电脑启动，以及标题栏和系统托盘
 setup-profiles-title = 个人资料装饰
 setup-profiles-body = 此设备在用户及其名称周围显示哪些装饰
 setup-chat-title = 聊天显示
 setup-chat-body = 文字大小、消息间距和每条消息上的时间
 setup-notifications-title = 通知方式
-setup-notifications-body = 你不在 KaraChat 时收到消息，KaraChat 该如何提醒你
+setup-notifications-body = 你不在 DisIsCord 时收到消息，DisIsCord 该如何提醒你
 setup-notifications-desktop-description = 私信和提及会显示横幅通知。可在服务器和频道的菜单中进一步调整。
 setup-notifications-sounds = 通知音效
 setup-notifications-sounds-description = 消息、通话和语音音效。可在设置中逐一选择。
@@ -5444,8 +5444,8 @@ native-login-qr-not-me = 不是我，重新开始
 native-login-settings = 设置
 native-login-more-token = 会话令牌
 native-login-more-web = 网页登录
-native-login-token-detail = 粘贴你已有的会话令牌，例如来自另一个 KaraChat 安装的令牌。
-native-login-about-risk = 使用 KaraChat 等非官方客户端可能会让你的 Discord 账号面临风险。
+native-login-token-detail = 粘贴你已有的会话令牌，例如来自另一个 DisIsCord 安装的令牌。
+native-login-about-risk = 使用 DisIsCord 等非官方客户端可能会让你的 Discord 账号面临风险。
 native-login-about-storage = 消息和草稿会缓存在此设备上。你的登录信息保存在操作系统的凭据库中。
 native-login-web-detail = 在临时窗口中打开 Discord 的登录页面。使用安全密钥和通行密钥时需要此方式。
 native-login-web-open = 打开 Discord 登录页面
@@ -5469,9 +5469,9 @@ network-mode-system-description = 使用 HTTP_PROXY、HTTPS_PROXY 和 ALL_PROXY 
 network-mode-auto = 自动
 network-mode-auto-description = 启动时依次尝试直连、DPI 绕过，以及已在运行的 Cloudflare WARP 代理。
 network-mode-dpi = DPI 绕过
-network-mode-dpi-description = 拆分 TLS ClientHello 并通过 HTTPS 解析域名，仅在 KaraChat 内生效。无需驱动或管理员权限。
+network-mode-dpi-description = 拆分 TLS ClientHello 并通过 HTTPS 解析域名，仅在 DisIsCord 内生效。无需驱动或管理员权限。
 network-mode-warp = Cloudflare WARP
-network-mode-warp-description = 使用 WARP 的本地代理模式。请自行将 WARP 切换到代理模式；KaraChat 不会更改它。
+network-mode-warp-description = 使用 WARP 的本地代理模式。请自行将 WARP 切换到代理模式；DisIsCord 不会更改它。
 network-mode-custom = 自定义代理
 network-mode-custom-description = 使用 SOCKS5 或 HTTP(S) 代理。
 network-auto-group = 自动检测
@@ -5482,7 +5482,7 @@ network-probe-checking = 正在检测连接 Discord 的方式…
 network-probe-direct = 已直连。
 network-probe-dpi = 已通过 DPI 绕过连接（{ $size } B 分片）。
 network-probe-warp = 已通过 Cloudflare WARP 连接。
-network-probe-failed = 检查未能通过任何路由连接 Discord。KaraChat 会保留正在使用的路由；若没有，则使用“直连”。
+network-probe-failed = 检查未能通过任何路由连接 Discord。DisIsCord 会保留正在使用的路由；若没有，则使用“直连”。
 network-dpi-group = DPI 绕过
 network-dpi-split = 拆分 TLS ClientHello
 network-dpi-split-description = 将首次 TLS 握手拆成两个记录和 TCP 分段发送。这可能绕过部分 SNI 过滤，但不会隐藏服务器名称。
@@ -5511,7 +5511,7 @@ network-auth-busy = 请等待当前的凭据更改完成。
 network-auth-invalid = 用户名称需为 1 到 256 字节且不含冒号，密码不超过 1024 字节，且均不能包含控制字符。SOCKS5 要求两者各不超过 255 字节，且必须设置密码。
 network-apply = 应用
 network-revert = 还原
-network-isolation-note = 只有 KaraChat 自身的连接会使用此路由，不会更改其他应用或系统网络设置。语音和视频媒体仍直接使用 UDP。
+network-isolation-note = 只有 DisIsCord 自身的连接会使用此路由，不会更改其他应用或系统网络设置。语音和视频媒体仍直接使用 UDP。
 network-error-too-long = 地址过长。
 network-error-chunk = 分片大小必须介于 1 到 64 字节之间。
 network-error-proxy-missing = 请输入代理地址。
@@ -5520,7 +5520,7 @@ network-error-proxy-scheme = 请使用 socks5://、socks5h://、http:// 或 http
 network-error-proxy-port = 端口必须介于 1 到 65535 之间。
 network-error-doh = DNS over HTTPS 服务器必须以 https:// 开头。
 network-error-saved = 已保存的网络设置无效。在你应用新设置之前，Discord 请求将暂停。
-network-error-relay = KaraChat 无法启动本地代理中继，正在重试。在其启动前，Discord 请求会失败；选择“直连”可不经中继连接。
+network-error-relay = DisIsCord 无法启动本地代理中继，正在重试。在其启动前，Discord 请求会失败；选择“直连”可不经中继连接。
 network-captcha-unavailable = 网络路由暂不可用，因此未打开验证页面。请检查“网络”设置后重试。
 
 server-privacy-title = 隐私设置
@@ -5872,7 +5872,7 @@ extensions-capability-server-control = 提议更改服务器设置、邀请、�
 extensions-capability-role-control = 提议更改服务器身份组以供批准
 extensions-capability-moderation-control = 提议成员身份组、昵称、踢出和清理操作以供批准
 extensions-capability-media-control = 提议更改摄像头、屏幕共享和本地媒体设备以供批准
-extensions-capability-action-feedback = 获知已确认的应用操作是否被 KaraChat 接受
+extensions-capability-action-feedback = 获知已确认的应用操作是否被 DisIsCord 接受
 extensions-capability-data-queries = 请求并读取有限的搜索、置顶、帖子、成员、个人资料和 GIF 结果
 extensions-capability-messaging-settings = 读取并提议更改账号消息隐私设置以供批准
 extensions-capability-guild-folders = 读取并提议更改服务器文件夹以供批准
@@ -6343,11 +6343,11 @@ guild-tag-error-rate-limited = 请求过于频繁，请稍后再试。
 guild-tag-error-network = 连接失败。
 
 # Native system tray menu
-tray-show = 显示 KaraChat
-tray-minimize = 最小化 KaraChat
+tray-show = 显示 DisIsCord
+tray-minimize = 最小化 DisIsCord
 tray-mute = 将麦克风静音
 tray-deafen = 将音频静音
-tray-restart = 重启 KaraChat
+tray-restart = 重启 DisIsCord
 tray-unread = 未读提及和私信：{ $count }
 tray-in-voice = 语音频道：{ $channel }
 
@@ -6396,7 +6396,7 @@ keybinds-action-push-to-mute = 按键静音
 keybinds-action-toggle-mute = 切换麦克风静音
 keybinds-action-toggle-deafen = 切换声音和麦克风静音
 keybinds-action-copy-issue-diagnostics = 复制诊断信息
-keybinds-section-navigation-description = 无需鼠标即可在 KaraChat 中导航。
+keybinds-section-navigation-description = 无需鼠标即可在 DisIsCord 中导航。
 keybinds-section-chat = 聊天
 keybinds-section-chat-description = 在当前打开的会话中执行操作。
 keybinds-section-messages-description = 输入框快捷键仅在输入时生效。
@@ -6406,7 +6406,7 @@ keybinds-section-voice-description = 在通话期间控制麦克风和传入音�
 keybinds-release-delay = 按键说话释放延迟
 keybinds-release-delay-description = 松开按键后继续短暂传输，避免截断词语的末尾。
 keybinds-conflict = 已绑定到 { $name }。
-keybinds-status-no-global-voice = 未设置全局语音快捷键。KaraChat 窗口获得焦点时这些快捷键可用。
+keybinds-status-no-global-voice = 未设置全局语音快捷键。DisIsCord 窗口获得焦点时这些快捷键可用。
 
 # Runtime settings localization
 messaging-permissions-spam-all = 过滤所有垃圾消息
@@ -6454,13 +6454,13 @@ voice-camera-loaded = 摄像头列表已加载
 voice-camera-discovery-stopped = 摄像头查找已停止
 voice-camera-discovery-failed = 摄像头查找失败
 keybinds-status-ready = 全局语音快捷键已启用。
-keybinds-status-disabled = 全局快捷键已关闭。KaraChat 窗口获得焦点时可用。
+keybinds-status-disabled = 全局快捷键已关闭。DisIsCord 窗口获得焦点时可用。
 keybinds-status-wayland-pending = 请在桌面对话框中批准全局语音快捷键。
-keybinds-status-wayland-unavailable = 全局语音快捷键被拒绝或 GlobalShortcuts 门户不可用；KaraChat 窗口获得焦点时仍可用。
-keybinds-status-unavailable = 此系统不支持全局语音快捷键；KaraChat 窗口获得焦点时仍可用。
-keybinds-status-invalid = 一个或多个语音快捷键无法全局注册；KaraChat 窗口获得焦点时仍可用。
-keybinds-status-modifier-required = 添加 Ctrl、Alt、Shift 或 Command 以使用全局语音快捷键；KaraChat 窗口获得焦点时仍可用。
-keybinds-status-input-monitoring = 在系统设置 > 隐私与安全性 > 输入监控中允许 KaraChat，以便在其他应用中使用单键语音快捷键。
+keybinds-status-wayland-unavailable = 全局语音快捷键被拒绝或 GlobalShortcuts 门户不可用；DisIsCord 窗口获得焦点时仍可用。
+keybinds-status-unavailable = 此系统不支持全局语音快捷键；DisIsCord 窗口获得焦点时仍可用。
+keybinds-status-invalid = 一个或多个语音快捷键无法全局注册；DisIsCord 窗口获得焦点时仍可用。
+keybinds-status-modifier-required = 添加 Ctrl、Alt、Shift 或 Command 以使用全局语音快捷键；DisIsCord 窗口获得焦点时仍可用。
+keybinds-status-input-monitoring = 在系统设置 > 隐私与安全性 > 输入监控中允许 DisIsCord，以便在其他应用中使用单键语音快捷键。
 extensions-ui-add-tool = 为会话添加新工具。
 extensions-ui-description-anonymise-file-names = 为附件分配随机文件名，不发送原始文件名。适用于所有平台。
 extensions-ui-description-clear-urls = 自动移除发送的 URL 中的跟踪元素。适用于所有平台。
@@ -6576,13 +6576,13 @@ sign-in-status-crashed = 登录窗口意外关闭。请重试。
 sign-in-status-webkit = 打开此窗口需要 WebKitGTK 6.0。请安装后重试。
 sign-in-status-incomplete = 登录未完成。请重试。
 sign-in-status-expired = 你的会话已过期。请重新登录。
-sign-in-status-challenged = Discord 要求进行 KaraChat 无法完成的安全验证。请在官方客户端中完成验证。
+sign-in-status-challenged = Discord 要求进行 DisIsCord 无法完成的安全验证。请在官方客户端中完成验证。
 sign-in-status-forbidden = 权限不足
 sign-in-status-restricted = 你的 Discord 账号需要处理。请在官方客户端中查看。
 sign-in-status-blocked = Discord 已阻止此请求。请在官方客户端中查看。
 sign-in-status-network = 连接失败
 sign-in-status-ambiguous = 无法确认操作是否成功。请先在官方客户端中查看，再重试。
-sign-in-status-protocol = Discord 返回了 KaraChat 无法读取的响应。
+sign-in-status-protocol = Discord 返回了 DisIsCord 无法读取的响应。
 sign-in-status-capacity = 数据量过大，无法安全处理。连接已中止。
 sign-in-status-invalid = 此用户会话无效。
 sign-in-status-removing = 正在移除已保存的登录信息…
@@ -6593,7 +6593,7 @@ sign-in-status-account-removed = 已从此设备移除保存的账号
 sign-in-status-missing = 该账号没有已保存的登录信息。请重新登录以更新信息。
 sign-in-status-switch-failed = 无法保存此账号以供切换。请重新登录后重试。
 sign-in-status-stored = 登录信息已保存到系统凭据存储中
-sign-in-status-file = 未找到系统密钥环。登录信息已保存到 KaraChat 数据文件夹中的私有文件里。
+sign-in-status-file = 未找到系统密钥环。登录信息已保存到 DisIsCord 数据文件夹中的私有文件里。
 sign-in-status-save-failed = 无法保存登录信息。下次需要重新登录。
 sign-in-status-removed = 已移除保存的登录信息
 sign-in-status-remove-failed = 无法从系统凭据存储中移除已保存的登录信息。

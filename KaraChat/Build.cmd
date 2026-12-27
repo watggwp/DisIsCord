@@ -39,10 +39,10 @@ set "RUSTUP_TOOLCHAIN=1.100.1-x86_64-pc-windows-msvc"
 rustup toolchain install %RUSTUP_TOOLCHAIN% --profile minimal --component rustfmt,clippy || goto fail
 cargo build --locked --release -p serein --bin serein || goto fail
 if not exist "%~dp0..\..\app" mkdir "%~dp0..\..\app"
-copy /Y "%CARGO_TARGET_DIR%\release\serein.exe" "%~dp0..\..\app\KaraChat.exe" || goto fail
+copy /Y "%CARGO_TARGET_DIR%\release\serein.exe" "%~dp0..\..\app\DisIsCord.exe" || goto fail
 for %%F in (LICENSE-APACHE LICENSE-MIT THIRD_PARTY_NOTICES.md packaging\windows\install-notifications.ps1) do copy /Y "%%F" "%~dp0..\..\app\" >nul
-echo Built %~dp0..\..\app\KaraChat.exe
-echo Sign in separately in KaraChat. Your original app stays installed.
+echo Built %~dp0..\..\app\DisIsCord.exe
+echo Sign in separately in DisIsCord. Your original app stays installed.
 pause
 exit /b 0
 :detect

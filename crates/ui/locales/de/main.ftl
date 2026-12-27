@@ -3,7 +3,7 @@
 language-system = System
 language-group = Sprache
 language-label = Anzeigesprache
-language-description = Anzeigesprache für KaraChat wählen. Discord-Inhalte werden nie übersetzt.
+language-description = Anzeigesprache für DisIsCord wählen. Discord-Inhalte werden nie übersetzt.
 section-app = App-Einstellungen
 section-customization = Anpassung
 page-account = Mein Konto
@@ -24,16 +24,16 @@ page-themes = Designs
 description-account = Das auf diesem Gerät angemeldete Discord-Konto.
 description-profile = Leg fest, wie du auf Discord erscheinst.
 description-general = Start-, Fenster- und Grafikverhalten auf diesem Gerät.
-description-network = Proxy und DPI-Umgehung für KaraChats eigene Verbindungen auf diesem Gerät.
+description-network = Proxy und DPI-Umgehung für DisIsCords eigene Verbindungen auf diesem Gerät.
 description-appearance = Design, Farben, Fenstereffekte und Layout.
 description-chat = Wie sich Nachrichten, Medien, Links und Scrollen verhalten.
 description-messaging-permissions = Leg fest, wer dich kontaktieren kann und wie Nachrichten gefiltert werden.
 description-notifications = Wähle, welche Benachrichtigungen du erhältst und wie sie angezeigt werden.
-description-registered-games = Teile, was du spielst, und korrigiere oder ergänze die Spiele, die KaraChat erkennt.
+description-registered-games = Teile, was du spielst, und korrigiere oder ergänze die Spiele, die DisIsCord erkennt.
 description-voice = Mikrofon, Lautsprecher, Kamera und Sprachverarbeitung.
-description-keybinds = Tastaturkürzel für KaraChat.
-description-storage = Was KaraChat auf diesem Gerät speichert.
-description-updates = Persönliche KaraChat-Version. Für Updates aus dem Quellcode neu kompilieren.
+description-keybinds = Tastaturkürzel für DisIsCord.
+description-storage = Was DisIsCord auf diesem Gerät speichert.
+description-updates = Persönliche DisIsCord-Version. Für Updates aus dem Quellcode neu kompilieren.
 description-extensions = Community-Plugins verwalten.
 description-themes = Ein Community-Design auswählen.
 theme-maker = Design-Editor
@@ -45,44 +45,44 @@ log-out = Abmelden
 unofficial = Inoffiziell · nicht von Discord unterstützt
 offline-preview = Offline-Vorschau · Änderungen bleiben in dieser Sitzung und werden nie gesendet.
 general-startup = Start-up
-general-open-at-startup = KaraChat beim Systemstart öffnen
-general-open-at-startup-description = KaraChat meldet sich an und verbindet sich im Hintergrund.
+general-open-at-startup = DisIsCord beim Systemstart öffnen
+general-open-at-startup-description = DisIsCord meldet sich an und verbindet sich im Hintergrund.
 general-start-minimized = Minimiert starten
-general-start-minimized-description = KaraChat startet im Hintergrund.
+general-start-minimized-description = DisIsCord startet im Hintergrund.
 general-startup-unavailable = Der automatische Start ist unter Windows und macOS verfügbar.
 general-window = Fenster
 general-hide-decorations = Keine Titelleiste
-general-hide-decorations-description = Für Kachel-Fenstermanager: Entfernt alle Titelleisten und Ränder, auch KaraChats eigene. Nutze deinen Fenstermanager, um KaraChat zu verschieben, die Größe zu ändern oder das Fenster zu schließen.
+general-hide-decorations-description = Für Kachel-Fenstermanager: Entfernt alle Titelleisten und Ränder, auch DisIsCords eigene. Nutze deinen Fenstermanager, um DisIsCord zu verschieben, die Größe zu ändern oder das Fenster zu schließen.
 general-custom-title-bar = Eigene Titelleiste
-general-custom-title-bar-description = Ersetzt die Systemtitelleiste durch KaraChats eigene Kopfleiste im GTK-4-Stil.
-general-hide-title-bar = KaraChat-Titelleiste ausblenden
+general-custom-title-bar-description = Ersetzt die Systemtitelleiste durch DisIsCords eigene Kopfleiste im GTK-4-Stil.
+general-hide-title-bar = DisIsCord-Titelleiste ausblenden
 general-hide-title-bar-description = Stattdessen die Systemtitelleiste und die Fensterschaltflächen verwenden.
 general-hide-title-bar-driver-required = Unter Windows mit Intel-OpenGL erforderlich, damit der Fensterinhalt am Rahmen ausgerichtet ist.
-general-keep-menu-bar = KaraChat in der Menüleiste behalten
-general-keep-system-tray = KaraChat im Infobereich behalten
-general-menu-bar-description = Beim Schließen des Fensters bleibt KaraChat in der Menüleiste. Über das Menü lässt sich KaraChat beenden.
-general-linux-tray-description = Beim Schließen des Fensters läuft KaraChat weiter. Über den Infobereich lässt sich KaraChat anzeigen, minimieren oder beenden.
-general-windows-tray-description = Beim Schließen des Fensters bleibt KaraChat im Infobereich. Über das Menü lässt sich KaraChat beenden.
+general-keep-menu-bar = DisIsCord in der Menüleiste behalten
+general-keep-system-tray = DisIsCord im Infobereich behalten
+general-menu-bar-description = Beim Schließen des Fensters bleibt DisIsCord in der Menüleiste. Über das Menü lässt sich DisIsCord beenden.
+general-linux-tray-description = Beim Schließen des Fensters läuft DisIsCord weiter. Über den Infobereich lässt sich DisIsCord anzeigen, minimieren oder beenden.
+general-windows-tray-description = Beim Schließen des Fensters bleibt DisIsCord im Infobereich. Über das Menü lässt sich DisIsCord beenden.
 general-tray-unavailable = Der Infobereich ist auf dieser Plattform nicht verfügbar.
 general-tray-host-lost = Der Host des Infobereichs ist nicht mehr verfügbar. Das Symbol erscheint wieder, sobald ein StatusNotifier-Host startet.
 general-graphics = Grafik
 general-render-with = Rendern mit
 general-graphics-api = Grafik-API
-general-graphics-api-description = Wird nach einem Neustart von KaraChat wirksam. Verwendet „Automatisch“, wenn die gewählte API dieses Fenster nicht zeichnen kann.
+general-graphics-api-description = Wird nach einem Neustart von DisIsCord wirksam. Verwendet „Automatisch“, wenn die gewählte API dieses Fenster nicht zeichnen kann.
 general-graphics-api-env-override = WGPU_BACKEND legt die API für diesen Start fest. Entferne die Umgebungsvariable, um diese Einstellung zu verwenden.
-general-gpu-restart = Wird beim nächsten Start von KaraChat wirksam.
+general-gpu-restart = Wird beim nächsten Start von DisIsCord wirksam.
 general-gpu-current-prefix = Zeichne derzeit mit
 general-steady-refresh-rate = Konstante Bildwiederholrate
-general-steady-refresh-rate-description = Solange KaraChat das aktive Fenster ist, wird mit der Bildwiederholrate des Displays gezeichnet, sodass Displays mit variabler Bildwiederholrate (VRR, G-SYNC, FreeSync) eine Rate halten können, statt zu flackern. Verbraucht mehr Energie.
+general-steady-refresh-rate-description = Solange DisIsCord das aktive Fenster ist, wird mit der Bildwiederholrate des Displays gezeichnet, sodass Displays mit variabler Bildwiederholrate (VRR, G-SYNC, FreeSync) eine Rate halten können, statt zu flackern. Verbraucht mehr Energie.
 steady-refresh-prompt-title = G-SYNC-Display erkannt
-steady-refresh-prompt-body = KaraChat zeichnet nur neu, wenn sich etwas ändert. Dadurch kann ein G-SYNC-Display flackern, solange KaraChat das aktive Fenster ist. Die konstante Bildwiederholrate verhindert das, indem mit der Bildwiederholrate des Displays gezeichnet wird, verbraucht aber mehr Energie. Einschalten?
+steady-refresh-prompt-body = DisIsCord zeichnet nur neu, wenn sich etwas ändert. Dadurch kann ein G-SYNC-Display flackern, solange DisIsCord das aktive Fenster ist. Die konstante Bildwiederholrate verhindert das, indem mit der Bildwiederholrate des Displays gezeichnet wird, verbraucht aber mehr Energie. Einschalten?
 steady-refresh-prompt-turn-on = Einschalten
 steady-refresh-prompt-keep-off = Nein danke
 steady-refresh-prompt-settings = Das lässt sich später in den Einstellungen unter { $page } > { $group } ändern.
 gpu-automatic = Automatisch
 gpu-high-performance = Hohe Leistung
 gpu-power-saving = Energiesparend
-gpu-automatic-description = KaraChat eine geeignete GPU für dieses Fenster auswählen lassen.
+gpu-automatic-description = DisIsCord eine geeignete GPU für dieses Fenster auswählen lassen.
 gpu-high-performance-description = Separate Grafikkarte verwenden, falls verfügbar.
 gpu-power-saving-description = Integrierte Grafik verwenden, um Strom zu sparen.
 direct-messages = Direktnachrichten
@@ -236,7 +236,7 @@ account-menu-custom-status-editor-clear-after = Status zurücksetzen nach
 # Context: custom_status_editor
 account-menu-custom-status-editor-no-custom-status = Kein eigener Status
 # Context: custom_status_editor
-account-menu-custom-status-editor-serein-clears-it = KaraChat setzt den Status automatisch zurück
+account-menu-custom-status-editor-serein-clears-it = DisIsCord setzt den Status automatisch zurück
 # Context: custom_status_editor
 account-menu-custom-status-editor-status-text = Statustext
 # Context: custom_status_editor
@@ -1002,7 +1002,7 @@ emoji-picker-unicode-button-with-search-emoji = Emoji suchen
 # Context: card_body
 extensions-ui-card-body-active = Aktiv
 # Context: card_body
-extensions-ui-card-body-apply-this-installed-theme-to-the-app = Das installierte Design in KaraChat anwenden.
+extensions-ui-card-body-apply-this-installed-theme-to-the-app = Das installierte Design in DisIsCord anwenden.
 # Context: card_body
 extensions-ui-card-body-by = von
 # Context: card_body
@@ -1691,7 +1691,7 @@ keybinds-row-reset = Zurücksetzen
 # Context: show_voice
 keybinds-show-voice-enable-global-keybinds = Globale Tastenkombinationen aktivieren
 # Context: show_voice
-keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Sprachkürzel auch verwenden, wenn eine andere App im Vordergrund ist. Ist die Option aus, funktionieren sie nur in KaraChat.
+keybinds-show-voice-use-voice-shortcuts-while-another-app-is-focused-when-off = Sprachkürzel auch verwenden, wenn eine andere App im Vordergrund ist. Ist die Option aus, funktionieren sie nur in DisIsCord.
 
 ## crates/ui/src/lib.rs
 # Context: account_card
@@ -1769,7 +1769,7 @@ main-restoring-checking-your-saved-login = Gespeicherte Anmeldung wird geprüft�
 # Context: restoring
 main-restoring-connecting-to-discord = Verbindung zu Discord herstellen
 # Context: restoring_screen
-main-restoring-screen-serein = KaraChat
+main-restoring-screen-serein = DisIsCord
 # Context: restoring_screen
 main-restoring-screen-use-a-different-account = Anderes Konto verwenden
 # Context: restoring_screen
@@ -1777,7 +1777,7 @@ main-restoring-screen-welcome-back = Willkommen zurück
 # Context: sign_in_accounts
 main-sign-in-accounts-saved-accounts = Gespeicherte Konten
 # Context: sign_in_disclosures
-main-sign-in-disclosures-about-serein = Über KaraChat
+main-sign-in-disclosures-about-serein = Über DisIsCord
 # Context: sign_in_disclosures
 main-sign-in-disclosures-connect-with-this-token = Mit diesem Token verbinden
 # Context: sign_in_disclosures
@@ -1791,7 +1791,7 @@ main-sign-in-header-sign-in-with-your-discord-account-to-get-started = Melde dic
 # Context: sign_in_header
 main-sign-in-header-welcome-back = Willkommen zurück
 # Context: sign_in_header
-main-sign-in-header-welcome-to-serein = Willkommen bei KaraChat
+main-sign-in-header-welcome-to-serein = Willkommen bei DisIsCord
 # Context: sign_in_preview
 main-sign-in-status-copy-failure-details = Fehlerdetails kopieren
 main-sign-in-preview-explore-the-offline-preview = Offline-Vorschau entdecken
@@ -1800,7 +1800,7 @@ main-sign-in-preview-sample-conversations-no-discord-connection = Beispielchats 
 # Context: sign_in_screen
 main-sign-in-screen-independent-and-open-source-not-affiliated-with-discord = Unabhängig und Open Source. Nicht mit Discord verbunden.
 # Context: sign_in_screen
-main-sign-in-screen-serein = KaraChat
+main-sign-in-screen-serein = DisIsCord
 # Context: ui
 main-ui-cancel = Abbrechen
 # Context: ui
@@ -2458,13 +2458,13 @@ screen-body-refresh = Aktualisieren
 # Context: body
 screen-body-screen-or-window = Bildschirm oder Fenster
 # Context: body
-screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Systemton vom Mac zusammen mit dem Bildschirm teilen. KaraChats Anrufton wird dabei ausgefiltert.
+screen-body-send-what-your-mac-plays-along-with-the-screen-serein = Systemton vom Mac zusammen mit dem Bildschirm teilen. DisIsCords Anrufton wird dabei ausgefiltert.
 # Context: body
-screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Ton anderer Apps auch beim Teilen eines Fensters übertragen. KaraChats eigener Ton wird dabei ausgefiltert.
+screen-body-share-sound-from-other-apps-even-when-sharing-one-window = Ton anderer Apps auch beim Teilen eines Fensters übertragen. DisIsCords eigener Ton wird dabei ausgefiltert.
 # Context: body
 screen-body-share-system-audio = Systemton übertragen
 # Context: body
-screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Ton der geteilten App übertragen. Beim Teilen eines Bildschirms wird der Ton aller anderen Apps übertragen. KaraChats eigener Ton wird ausgefiltert.
+screen-body-share-the-shared-apps-sound-or-other-apps-for-a-screen = Ton der geteilten App übertragen. Beim Teilen eines Bildschirms wird der Ton aller anderen Apps übertragen. DisIsCords eigener Ton wird ausgefiltert.
 # Context: body
 screen-body-show-cursor = Cursor anzeigen
 # Context: body
@@ -3639,7 +3639,7 @@ settings-activity-added-games = Hinzugefügte Spiele
 # Context: activity_settings
 settings-activity-no-games-added = Keine Spiele hinzugefügt
 # Context: activity_settings
-settings-activity-hidden = Ausgeblendet. KaraChat erkennt dieses Spiel nicht mehr.
+settings-activity-hidden = Ausgeblendet. DisIsCord erkennt dieses Spiel nicht mehr.
 # Context: activity_settings
 settings-activity-detected = Automatisch erkannt
 # Context: activity_settings
@@ -3661,7 +3661,7 @@ settings-activity-click-to-rename = Zum Umbenennen klicken
 # Context: activity_settings
 settings-activity-add-a-game = Spiel hinzufügen
 # Context: activity_settings
-settings-activity-choose-program = Wähle ein laufendes Programm. KaraChat zeigt es als dein Spiel an, sobald es läuft.
+settings-activity-choose-program = Wähle ein laufendes Programm. DisIsCord zeigt es als dein Spiel an, sobald es läuft.
 # Context: activity_settings
 settings-activity-search-programs = Laufende Programme durchsuchen
 # Context: activity_settings
@@ -3683,7 +3683,7 @@ settings-appearance-settings-primary-color = Primärfarbe
 # Context: appearance_settings
 settings-appearance-settings-reset = Zurücksetzen
 # Context: appearance_settings
-settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Änderungen werden nach einem Neustart von KaraChat wirksam. Aktive Designs können die Effekte anpassen.
+settings-appearance-settings-restart-serein-after-changing-this-themes-can-customize-effects-while = Änderungen werden nach einem Neustart von DisIsCord wirksam. Aktive Designs können die Effekte anpassen.
 # Context: appearance_settings
 settings-appearance-settings-the-active-theme-brings-its-own-accent-it-takes-over = Das aktive Design bringt eine eigene Akzentfarbe mit. Solange es verwendet wird, hat diese Vorrang.
 # Context: appearance_settings
@@ -3718,11 +3718,11 @@ settings-storage-page-clear-cache = Cache leeren
 # Context: storage_page
 settings-storage-page-local-storage = Lokaler Speicher
 # Context: storage_page
-settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Nachrichten und Entwürfe werden auf diesem Gerät in begrenzten, kontoisolierten Dateien zwischengespeichert. Cache-Daten werden von KaraChat nicht verschlüsselt; Gespeicherte Anmeldetokens verwenden den Anmeldeinformationsspeicher des Betriebssystems.
+settings-storage-page-messages-and-drafts-are-cached-on-this-device-inside-bounded = Nachrichten und Entwürfe werden auf diesem Gerät in begrenzten, kontoisolierten Dateien zwischengespeichert. Cache-Daten werden von DisIsCord nicht verschlüsselt; Gespeicherte Anmeldetokens verwenden den Anmeldeinformationsspeicher des Betriebssystems.
 # Context: storage_page
 settings-storage-page-removes-cached-messages-and-media-drafts-and-your-login-stay = Entfernt zwischengespeicherte Nachrichten und Medien. Entwürfe und deine Anmeldung bleiben erhalten.
 # Context: storage_page
-settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = KaraChat erfasst keine Telemetriedaten und lädt keine Diagnosedaten hoch. Discord speichert dienstseitige Daten gemäß seinen eigenen Richtlinien.
+settings-storage-page-serein-does-not-collect-telemetry-or-upload-diagnostics-discord-retains = DisIsCord erfasst keine Telemetriedaten und lädt keine Diagnosedaten hoch. Discord speichert dienstseitige Daten gemäß seinen eigenen Richtlinien.
 # Context: storage_page
 settings-storage-page-your-privacy = Deine Privatsphäre
 # Context: cosmetic_settings
@@ -4339,7 +4339,7 @@ verification-show-verification-required = Verifizierung erforderlich
 # Context: show
 verification-show-verify = Verifizieren
 # Context: show
-verification-show-safer-in-the-official-discord-app = Es ist sicherer, diese Prüfung in der offiziellen Discord-App abzuschließen. Nach einer in KaraChat gelösten Prüfung kann Discord neuere Konten zur Bestätigung einer Telefonnummer auffordern.
+verification-show-safer-in-the-official-discord-app = Es ist sicherer, diese Prüfung in der offiziellen Discord-App abzuschließen. Nach einer in DisIsCord gelösten Prüfung kann Discord neuere Konten zur Bestätigung einer Telefonnummer auffordern.
 # Context: show
 verification-show-open-discord = Discord öffnen
 
@@ -4509,7 +4509,7 @@ voice-voice-participant-muted-by-server = Vom Server stummgeschaltet
 # Context: voice_participant
 voice-voice-participant-muted-for-you-on-this-device = Nur für dich auf diesem Gerät stummgeschaltet
 # Context: voice_popup_content
-voice-voice-popup-content-install-a-voice-enabled-build-to-use-these-controls = Für diese Bedienelemente brauchst du eine KaraChat-Version mit Sprachfunktion.
+voice-voice-popup-content-install-a-voice-enabled-build-to-use-these-controls = Für diese Bedienelemente brauchst du eine DisIsCord-Version mit Sprachfunktion.
 # Context: voice_popup_content
 voice-voice-popup-content-microphone = Mikrofon
 # Context: voice_popup_content
@@ -4576,7 +4576,7 @@ voice-voice-settings-content-compare-with-the-other-participants-this-code-chang
 # Context: voice_settings_content
 voice-voice-settings-content-devices-levels = Geräte & Pegel
 # Context: voice_settings_content
-voice-voice-settings-content-install-a-voice-enabled-build-to-use-these-controls = Für diese Bedienelemente brauchst du eine KaraChat-Version mit Sprachfunktion.
+voice-voice-settings-content-install-a-voice-enabled-build-to-use-these-controls = Für diese Bedienelemente brauchst du eine DisIsCord-Version mit Sprachfunktion.
 # Context: voice_settings_content
 voice-voice-settings-content-voice-privacy-code = Sprach-Datenschutzcode
 # Context: voice_settings_content
@@ -4761,7 +4761,7 @@ onboarding-rules-heading = Serverregeln
 # Context: rules
 onboarding-rules-review = Ein Moderator prüft diese Antworten, bevor du schreiben kannst.
 # Context: field
-onboarding-field-unsupported = Dieser Server stellt eine Frage, die KaraChat noch nicht anzeigen kann. Schließe den Beitritt in der Discord-App ab.
+onboarding-field-unsupported = Dieser Server stellt eine Frage, die DisIsCord noch nicht anzeigen kann. Schließe den Beitritt in der Discord-App ab.
 
 ## crates/ui/src/lib.rs
 # Context: composer
@@ -4810,7 +4810,7 @@ public-upload-host-litterbox = Bis zu 1 GB · temporär, nach 72 Stunden gelösc
 public-upload-over-limit = { $size } · über deinem Discord-Upload-Limit von { $limit }
 public-upload-over-limit-server = { $size } · über dem Upload-Limit dieses Servers von { $limit }
 public-upload-uploading = Wird zu { $host } hochgeladen · { $sent } von { $total }
-public-upload-privacy = Alle mit dem Link können die Datei öffnen. KaraChat lädt sie unverändert und samt Metadaten außerhalb von Discord hoch. Ein späteres Löschen über KaraChat ist nicht möglich.
+public-upload-privacy = Alle mit dem Link können die Datei öffnen. DisIsCord lädt sie unverändert und samt Metadaten außerhalb von Discord hoch. Ein späteres Löschen über DisIsCord ist nicht möglich.
 public-upload-review = Es wurde noch nichts gesendet. Füge den Link zum Entwurf hinzu oder kopiere und sende ihn selbst.
 public-upload-return = Kehre zum ursprünglichen Gespräch zurück, um den Link hinzuzufügen.
 public-upload-preparing = Öffentlicher Upload wird vorbereitet…
@@ -5001,7 +5001,7 @@ reading-double-click-reaction = Reaktion per Doppelklick
 
 ## crates/platform/src/app_menu.rs
 # Context: macos_menu_bar
-app-menu-about = Über KaraChat
+app-menu-about = Über DisIsCord
 # Context: macos_menu_bar
 app-menu-updates = Nach Updates suchen…
 # Context: macos_menu_bar
@@ -5009,13 +5009,13 @@ app-menu-settings = Einstellungen…
 # Context: macos_menu_bar
 app-menu-services = Dienste
 # Context: macos_menu_bar
-app-menu-hide = KaraChat ausblenden
+app-menu-hide = DisIsCord ausblenden
 # Context: macos_menu_bar
 app-menu-hide-others = Andere ausblenden
 # Context: macos_menu_bar
 app-menu-show-all = Alle einblenden
 # Context: macos_menu_bar
-app-menu-quit = KaraChat beenden
+app-menu-quit = DisIsCord beenden
 # Context: macos_menu_bar
 app-menu-file = Ablage
 # Context: macos_menu_bar
@@ -5317,17 +5317,17 @@ new-message-cancel = Abbrechen
 setup-appearance-title = Ganz nach deinem Geschmack
 setup-appearance-body = Modus und Farben werden direkt bei der Auswahl übernommen
 setup-window-title = Durch das Fenster sehen
-setup-window-body = Desktop hinter KaraChats Oberfläche durchscheinen lassen
+setup-window-body = Desktop hinter DisIsCords Oberfläche durchscheinen lassen
 setup-window-transparency-description = Designs können den Effekt anpassen, solange er aktiv ist.
-setup-window-restart = KaraChat muss neu gestartet werden, um die Transparenz umzuschalten. Deine Auswahl wird jetzt gespeichert.
+setup-window-restart = DisIsCord muss neu gestartet werden, um die Transparenz umzuschalten. Deine Auswahl wird jetzt gespeichert.
 setup-desktop-title = Auf deinem Desktop
-setup-desktop-body = Ob KaraChat beim Systemstart geöffnet wird, sowie Einstellungen für Titelleiste und Infobereich
+setup-desktop-body = Ob DisIsCord beim Systemstart geöffnet wird, sowie Einstellungen für Titelleiste und Infobereich
 setup-profiles-title = Profil-Kosmetik
 setup-profiles-body = Was dieses Gerät rund um Personen und ihre Namen anzeigt
 setup-chat-title = So liest sich der Chat
 setup-chat-body = Textgröße, Nachrichtenabstand und die Uhrzeit an jeder Nachricht
 setup-notifications-title = Wie du benachrichtigt wirst
-setup-notifications-body = Was KaraChat macht, wenn eine Nachricht eintrifft, während du woanders bist
+setup-notifications-body = Was DisIsCord macht, wenn eine Nachricht eintrifft, während du woanders bist
 setup-notifications-desktop-description = Banner für Direktnachrichten und Erwähnungen. Einzelne Server und Kanäle kannst du über ihre Menüs genauer einstellen.
 setup-notifications-sounds = Benachrichtigungstöne
 setup-notifications-sounds-description = Töne für Nachrichten, Anrufe und Sprachchat. Einzelne Töne kannst du in den Einstellungen auswählen.
@@ -5436,8 +5436,8 @@ native-login-qr-not-me = Nicht ich, neu beginnen
 native-login-settings = Einstellungen
 native-login-more-token = Sitzungstoken
 native-login-more-web = Web-Anmeldung
-native-login-token-detail = Füge ein vorhandenes Sitzungstoken ein, etwa aus einer anderen KaraChat-Installation.
-native-login-about-risk = Inoffizielle Clients wie KaraChat können dein Discord-Konto gefährden.
+native-login-token-detail = Füge ein vorhandenes Sitzungstoken ein, etwa aus einer anderen DisIsCord-Installation.
+native-login-about-risk = Inoffizielle Clients wie DisIsCord können dein Discord-Konto gefährden.
 native-login-about-storage = Nachrichten und Entwürfe werden auf diesem Gerät zwischengespeichert. Deine Anmeldung bleibt im Anmeldedatenspeicher des Betriebssystems.
 native-login-web-detail = Öffnet die Discord-Anmeldeseite in einem temporären Fenster. Erforderlich für Sicherheitsschlüssel und Passkeys.
 native-login-web-open = Discord-Anmeldeseite öffnen
@@ -5461,9 +5461,9 @@ network-mode-system-description = Verwendet die Umgebungsvariablen HTTP_PROXY, H
 network-mode-auto = Automatisch
 network-mode-auto-description = Versucht beim Start zuerst eine direkte Verbindung, dann die DPI-Umgehung und dann einen bereits laufenden Proxy von Cloudflare WARP.
 network-mode-dpi = DPI-Umgehung
-network-mode-dpi-description = Teilt das TLS ClientHello auf und löst Namen über HTTPS auf, nur innerhalb von KaraChat. Keine Treiber oder Administratorrechte nötig.
+network-mode-dpi-description = Teilt das TLS ClientHello auf und löst Namen über HTTPS auf, nur innerhalb von DisIsCord. Keine Treiber oder Administratorrechte nötig.
 network-mode-warp = Cloudflare WARP
-network-mode-warp-description = Verwendet den lokalen Proxy-Modus von WARP. Stelle WARP selbst auf Proxy-Modus um. KaraChat ändert die Einstellung nie.
+network-mode-warp-description = Verwendet den lokalen Proxy-Modus von WARP. Stelle WARP selbst auf Proxy-Modus um. DisIsCord ändert die Einstellung nie.
 network-mode-custom = Eigener Proxy
 network-mode-custom-description = Verwendet einen SOCKS5- oder HTTP(S)-Proxy.
 network-auto-group = Automatische Prüfung
@@ -5474,7 +5474,7 @@ network-probe-checking = Prüfe, wie Discord erreichbar ist…
 network-probe-direct = Direkt verbunden.
 network-probe-dpi = Mit DPI-Umgehung verbunden ({ $size }-B-Fragmente).
 network-probe-warp = Über Cloudflare WARP verbunden.
-network-probe-failed = Die Prüfung hat Discord über keine Route erreicht. KaraChat behält die bisherige Route bei, sonst Direkt.
+network-probe-failed = Die Prüfung hat Discord über keine Route erreicht. DisIsCord behält die bisherige Route bei, sonst Direkt.
 network-dpi-group = DPI-Umgehung
 network-dpi-split = TLS ClientHello aufteilen
 network-dpi-split-description = Sendet den ersten TLS-Handshake in zwei Records und TCP-Segmenten. Das kann manche SNI-Filter umgehen, verbirgt den Servernamen aber nicht.
@@ -5503,7 +5503,7 @@ network-auth-busy = Warte, bis die aktuelle Änderung der Anmeldedaten abgeschlo
 network-auth-invalid = Der Benutzername braucht 1 bis 256 Bytes ohne Doppelpunkt, das Passwort höchstens 1024 Bytes. Steuerzeichen sind in beiden Feldern unzulässig. SOCKS5 erlaubt jeweils höchstens 255 Bytes und erfordert ein Passwort.
 network-apply = Anwenden
 network-revert = Verwerfen
-network-isolation-note = Nur KaraChats eigene Verbindungen nutzen diese Route. Andere Apps und die Netzwerkeinstellungen deines Systems bleiben unverändert. Sprach- und Videodaten laufen weiterhin direkt über UDP.
+network-isolation-note = Nur DisIsCords eigene Verbindungen nutzen diese Route. Andere Apps und die Netzwerkeinstellungen deines Systems bleiben unverändert. Sprach- und Videodaten laufen weiterhin direkt über UDP.
 network-error-too-long = Die Adresse ist zu lang.
 network-error-chunk = Die Fragmentgröße muss zwischen 1 und 64 Bytes liegen.
 network-error-proxy-missing = Proxy-Adresse eingeben.
@@ -5512,7 +5512,7 @@ network-error-proxy-scheme = Verwende socks5://, socks5h://, http:// oder https:
 network-error-proxy-port = Der Port muss zwischen 1 und 65535 liegen.
 network-error-doh = Der DNS-über-HTTPS-Server muss mit https:// beginnen.
 network-error-saved = Die gespeicherten Netzwerkeinstellungen sind ungültig. Discord-Anfragen bleiben pausiert, bis du die neuen Einstellungen übernimmst.
-network-error-relay = KaraChat konnte sein lokales Proxy-Relay nicht starten und versucht es erneut. Bis dahin schlagen Discord-Anfragen fehl. Wähle „Direkt“, um dich ohne Relay zu verbinden.
+network-error-relay = DisIsCord konnte sein lokales Proxy-Relay nicht starten und versucht es erneut. Bis dahin schlagen Discord-Anfragen fehl. Wähle „Direkt“, um dich ohne Relay zu verbinden.
 network-captcha-unavailable = Die Netzwerkroute ist noch nicht verfügbar. Die Verifizierungsseite wurde deshalb nicht geöffnet. Prüfe die Netzwerkeinstellungen und versuche es erneut.
 # Context: folded_messages
 timeline-folded-blocked-messages =
@@ -5928,7 +5928,7 @@ extensions-capability-server-control = Änderungen an Servereinstellungen, Einla
 extensions-capability-role-control = Änderungen an Serverrollen zur Bestätigung vorschlagen
 extensions-capability-moderation-control = Rollen-, Spitznamen-, Kick- und Bereinigungsaktionen für Mitglieder zur Bestätigung vorschlagen
 extensions-capability-media-control = Änderungen an Kamera, Bildschirmübertragung und lokalen Mediengeräten zur Bestätigung vorschlagen
-extensions-capability-action-feedback = Erfahren, ob eine bestätigte App-Aktion von KaraChat angenommen wurde
+extensions-capability-action-feedback = Erfahren, ob eine bestätigte App-Aktion von DisIsCord angenommen wurde
 extensions-capability-data-queries = Begrenzte Ergebnisse zu Suche, Anheftungen, Threads, Mitgliedern, Profilen und GIFs anfordern und lesen
 extensions-capability-messaging-settings = Datenschutzeinstellungen für Kontonachrichten lesen und Änderungen zur Bestätigung vorschlagen
 extensions-capability-guild-folders = Serverordner lesen und Änderungen zur Bestätigung vorschlagen
@@ -6403,11 +6403,11 @@ guild-tag-error-rate-limited = Ratenlimit erreicht. Warte einen Moment und versu
 guild-tag-error-network = Verbindung fehlgeschlagen.
 
 # Native system tray menu
-tray-show = KaraChat anzeigen
-tray-minimize = KaraChat minimieren
+tray-show = DisIsCord anzeigen
+tray-minimize = DisIsCord minimieren
 tray-mute = Mikrofon stummschalten
 tray-deafen = Ton stummschalten
-tray-restart = KaraChat neu starten
+tray-restart = DisIsCord neu starten
 tray-unread = Ungelesene Erwähnungen und Direktnachrichten: { $count }
 tray-in-voice = Im Sprachkanal: { $channel }
 
@@ -6456,7 +6456,7 @@ keybinds-action-push-to-mute = Zum Stummschalten drücken
 keybinds-action-toggle-mute = Mikrofonstummschaltung umschalten
 keybinds-action-toggle-deafen = Ton und Mikrofon stummschalten oder aktivieren
 keybinds-action-copy-issue-diagnostics = Diagnosedaten kopieren
-keybinds-section-navigation-description = Navigiere in KaraChat ohne Maus.
+keybinds-section-navigation-description = Navigiere in DisIsCord ohne Maus.
 keybinds-section-chat = Chat
 keybinds-section-chat-description = Führe Aktionen in der geöffneten Unterhaltung aus.
 keybinds-section-messages-description = Tastenkürzel im Eingabefeld sind nur beim Schreiben aktiv.
@@ -6466,7 +6466,7 @@ keybinds-section-voice-description = Steuere Mikrofon und eingehenden Ton währe
 keybinds-release-delay = Push-to-Talk-Nachlaufzeit
 keybinds-release-delay-description = Übertrage nach dem Loslassen noch kurz weiter, damit das Wortende nicht abgeschnitten wird.
 keybinds-conflict = Bereits der Aktion { $name } zugewiesen.
-keybinds-status-no-global-voice = Keine Sprach-Tastenkürzel sind global eingerichtet. Sie funktionieren, wenn KaraChat den Fokus hat.
+keybinds-status-no-global-voice = Keine Sprach-Tastenkürzel sind global eingerichtet. Sie funktionieren, wenn DisIsCord den Fokus hat.
 
 # Runtime settings localization
 messaging-permissions-spam-all = Gesamten Spam filtern
@@ -6514,13 +6514,13 @@ voice-camera-loaded = Kameras geladen
 voice-camera-discovery-stopped = Kamerasuche beendet
 voice-camera-discovery-failed = Kamerasuche fehlgeschlagen
 keybinds-status-ready = Globale Sprach-Tastenkürzel sind aktiviert.
-keybinds-status-disabled = Globale Tastenkürzel sind aus. Sie funktionieren, wenn KaraChat den Fokus hat.
+keybinds-status-disabled = Globale Tastenkürzel sind aus. Sie funktionieren, wenn DisIsCord den Fokus hat.
 keybinds-status-wayland-pending = Bestätige die globalen Sprach-Tastenkürzel im Desktop-Dialog.
-keybinds-status-wayland-unavailable = Globale Sprach-Tastenkürzel wurden verweigert oder das GlobalShortcuts-Portal ist nicht verfügbar; sie funktionieren weiterhin bei fokussiertem KaraChat.
-keybinds-status-unavailable = Globale Sprach-Tastenkürzel sind auf diesem System nicht verfügbar; sie funktionieren bei fokussiertem KaraChat.
-keybinds-status-invalid = Mindestens ein Sprach-Tastenkürzel kann nicht global registriert werden; es funktioniert weiterhin bei fokussiertem KaraChat.
-keybinds-status-modifier-required = Füge Strg, Alt, Umschalt oder Befehl für globale Sprach-Tastenkürzel hinzu; bei fokussiertem KaraChat funktionieren sie.
-keybinds-status-input-monitoring = Erlaube KaraChat unter Systemeinstellungen > Datenschutz & Sicherheit > Eingabeüberwachung, um einzelne Tasten in anderen Apps zu verwenden.
+keybinds-status-wayland-unavailable = Globale Sprach-Tastenkürzel wurden verweigert oder das GlobalShortcuts-Portal ist nicht verfügbar; sie funktionieren weiterhin bei fokussiertem DisIsCord.
+keybinds-status-unavailable = Globale Sprach-Tastenkürzel sind auf diesem System nicht verfügbar; sie funktionieren bei fokussiertem DisIsCord.
+keybinds-status-invalid = Mindestens ein Sprach-Tastenkürzel kann nicht global registriert werden; es funktioniert weiterhin bei fokussiertem DisIsCord.
+keybinds-status-modifier-required = Füge Strg, Alt, Umschalt oder Befehl für globale Sprach-Tastenkürzel hinzu; bei fokussiertem DisIsCord funktionieren sie.
+keybinds-status-input-monitoring = Erlaube DisIsCord unter Systemeinstellungen > Datenschutz & Sicherheit > Eingabeüberwachung, um einzelne Tasten in anderen Apps zu verwenden.
 extensions-ui-add-tool = Füge deinen Unterhaltungen ein neues Werkzeug hinzu.
 extensions-ui-description-anonymise-file-names = Gibt angehängten Dateien zufällige Namen, damit der Originalname nicht gesendet wird. Auf allen Plattformen verfügbar.
 extensions-ui-description-clear-urls = Entfernt automatisch Tracking-Elemente aus gesendeten URLs. Auf allen Plattformen verfügbar.
@@ -6636,13 +6636,13 @@ sign-in-status-crashed = Das Anmeldefenster wurde unerwartet geschlossen. Versuc
 sign-in-status-webkit = Zum Öffnen dieses Fensters wird WebKitGTK 6.0 benötigt. Installieren Sie es und versuchen Sie es erneut.
 sign-in-status-incomplete = Die Anmeldung wurde nicht abgeschlossen. Versuchen Sie es erneut.
 sign-in-status-expired = Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an.
-sign-in-status-challenged = Discord verlangt eine Sicherheitsprüfung, die KaraChat nicht durchführen kann. Schließen Sie sie in der offiziellen App ab.
+sign-in-status-challenged = Discord verlangt eine Sicherheitsprüfung, die DisIsCord nicht durchführen kann. Schließen Sie sie in der offiziellen App ab.
 sign-in-status-forbidden = Zugriff verweigert
 sign-in-status-restricted = Ihr Discord-Konto erfordert Ihre Aufmerksamkeit. Prüfen Sie es in der offiziellen App.
 sign-in-status-blocked = Discord hat diese Anfrage blockiert. Sehen Sie in der offiziellen App nach.
 sign-in-status-network = Verbindung fehlgeschlagen
 sign-in-status-ambiguous = Der Erfolg der Aktion konnte nicht bestätigt werden. Prüfen Sie das Ergebnis in der offiziellen App, bevor Sie es erneut versuchen.
-sign-in-status-protocol = Discord hat eine Antwort gesendet, die KaraChat nicht lesen kann.
+sign-in-status-protocol = Discord hat eine Antwort gesendet, die DisIsCord nicht lesen kann.
 sign-in-status-capacity = Die Datenmenge ist zu groß für eine sichere Verarbeitung. Die Verbindung wurde beendet.
 sign-in-status-invalid = Diese Benutzersitzung ist ungültig.
 sign-in-status-removing = Gespeicherte Anmeldedaten werden entfernt…
@@ -6653,7 +6653,7 @@ sign-in-status-account-removed = Gespeichertes Konto von diesem Gerät entfernt
 sign-in-status-missing = Für dieses Konto liegen keine Anmeldedaten vor. Melden Sie sich erneut an, um sie zu aktualisieren.
 sign-in-status-switch-failed = Das Konto konnte nicht für den Kontowechsel gespeichert werden. Melden Sie sich für einen neuen Versuch erneut an.
 sign-in-status-stored = Anmeldedaten im Anmeldedatenspeicher des Systems gespeichert
-sign-in-status-file = Kein Systemschlüsselbund gefunden. Die Anmeldedaten sind in einer privaten Datei im Datenordner von KaraChat gespeichert.
+sign-in-status-file = Kein Systemschlüsselbund gefunden. Die Anmeldedaten sind in einer privaten Datei im Datenordner von DisIsCord gespeichert.
 sign-in-status-save-failed = Die Anmeldedaten konnten nicht gespeichert werden. Beim nächsten Mal müssen Sie sich erneut anmelden.
 sign-in-status-removed = Gespeicherte Anmeldedaten entfernt
 sign-in-status-remove-failed = Die gespeicherten Anmeldedaten konnten nicht aus dem Anmeldedatenspeicher des Systems entfernt werden.

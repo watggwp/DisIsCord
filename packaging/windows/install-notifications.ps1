@@ -1,15 +1,15 @@
-# Run explicitly after extracting KaraChat to its final folder. No administrator rights required.
-# Creates only the current user's KaraChat Start Menu shortcut; does not enable OS alerts in KaraChat.
+# Run explicitly after extracting DisIsCord to its final folder. No administrator rights required.
+# Creates only the current user's DisIsCord Start Menu shortcut; does not enable OS alerts in DisIsCord.
 param([switch]$Remove, [switch]$Force)
 $ErrorActionPreference = 'Stop'
-$shortcut = Join-Path ([Environment]::GetFolderPath('Programs')) 'KaraChat.lnk'
+$shortcut = Join-Path ([Environment]::GetFolderPath('Programs')) 'DisIsCord.lnk'
 if ($Remove) {
     if (Test-Path -LiteralPath $shortcut) { Remove-Item -LiteralPath $shortcut }
     return
 }
-$executable = Join-Path $PSScriptRoot 'KaraChat.exe'
-if (!(Test-Path -LiteralPath $executable)) { throw 'Keep this script next to KaraChat.exe in its final folder.' }
-if ((Test-Path -LiteralPath $shortcut) -and !$Force) { throw 'KaraChat.lnk already exists. Remove it explicitly with -Remove before replacing it.' }
+$executable = Join-Path $PSScriptRoot 'DisIsCord.exe'
+if (!(Test-Path -LiteralPath $executable)) { throw 'Keep this script next to DisIsCord.exe in its final folder.' }
+if ((Test-Path -LiteralPath $shortcut) -and !$Force) { throw 'DisIsCord.lnk already exists. Remove it explicitly with -Remove before replacing it.' }
 if ($Force -and (Test-Path -LiteralPath $shortcut)) { Remove-Item -LiteralPath $shortcut -Force }
 
 # A desktop toast requires a Start Menu shortcut carrying the same AppUserModelID as the notifier.
@@ -17,7 +17,7 @@ if ($Force -and (Test-Path -LiteralPath $shortcut)) { Remove-Item -LiteralPath $
 Add-Type -TypeDefinition @'
 using System;
 using System.Runtime.InteropServices;
-public static class KaraChatShortcut {
+public static class DisIsCordShortcut {
     [StructLayout(LayoutKind.Sequential)] struct PropertyKey {
         public Guid format; public uint id;
     }
@@ -53,9 +53,9 @@ try {
     $link = $shell.CreateShortcut($shortcut)
     $link.TargetPath = $executable
     $link.WorkingDirectory = $PSScriptRoot
-    $link.Description = 'KaraChat'
+    $link.Description = 'DisIsCord'
     $link.Save()
-    [KaraChatShortcut]::SetAppId($shortcut)
+    [DisIsCordShortcut]::SetAppId($shortcut)
 } catch {
     if (Test-Path -LiteralPath $shortcut) { Remove-Item -LiteralPath $shortcut }
     throw
@@ -63,4 +63,4 @@ try {
     if ($null -ne $link) { [void][Runtime.InteropServices.Marshal]::FinalReleaseComObject($link) }
     [void][Runtime.InteropServices.Marshal]::FinalReleaseComObject($shell)
 }
-Write-Output 'KaraChat Start Menu shortcut registered. Enable system notifications separately in KaraChat for each session.'
+Write-Output 'DisIsCord Start Menu shortcut registered. Enable system notifications separately in DisIsCord for each session.'

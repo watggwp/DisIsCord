@@ -1,6 +1,6 @@
 # DisIsCord
 
-Personal Windows x64 build of [Serein](https://github.com/ViceVerse-cz/Serein). The app uses the KaraChat name and stores its settings separately.
+Personal Windows x64 build of [Serein](https://github.com/ViceVerse-cz/Serein). Supports an English or Thai interface. Select Thai under Settings → General → Display language.
 
 Open [GitHub Actions](https://github.com/watggwp/DisIsCord/actions/workflows/windows-x64.yml), select a successful run and download **DisIsCord-Windows-x64** under Artifacts. Extract the archive and run **DisIsCord.exe**. See the [theme editor and local build guide](KaraChat/README.md).
 
