@@ -541,7 +541,7 @@ fn main() -> eframe::Result {
 		diagnostics::Level::Info,
 		"started",
 		&[
-			("version", env!("CARGO_PKG_VERSION").into()),
+			("version", updater::BUILD_VERSION.into()),
 			("os", std::env::consts::OS.into()),
 			("arch", std::env::consts::ARCH.into()),
 		],
@@ -738,7 +738,7 @@ fn demo_check_updates() {
 		.unwrap();
 	let mut updater = updater::Updater::new(true, None);
 	let mut messaging = ui::MessagingUi::default();
-	messaging.build.version = env!("CARGO_PKG_VERSION");
+	messaging.build.version = updater::BUILD_VERSION;
 	messaging.updates.auto_update = false;
 	messaging.updates.check_requested = true;
 	assert!(!updater.sync(&ctx, &runtime, &mut messaging.updates, false));

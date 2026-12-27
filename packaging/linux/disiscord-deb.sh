@@ -14,6 +14,10 @@ case "$arch" in
     ;;
   armhf)
     host=armv7-unknown-linux-gnueabihf
+    # The 32-bit compiler ran out of address space compiling the UI in one unit.
+    export CARGO_BUILD_JOBS=2
+    export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
+    export CARGO_PROFILE_RELEASE_DEBUG=0
     # Keep the ARMv7 hard-float baseline on devices that lack NEON.
     export CMAKE_TOOLCHAIN_FILE_armv7_unknown_linux_gnueabihf="$PWD/packaging/linux/armhf-opus.cmake"
     ;;
