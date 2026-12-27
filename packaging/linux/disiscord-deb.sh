@@ -6,7 +6,12 @@ test "$arch" = "$EXPECTED_ARCH"
 case "$arch" in
   amd64) host=x86_64-unknown-linux-gnu ;;
   arm64) host=aarch64-unknown-linux-gnu ;;
-  i386) host=i686-unknown-linux-gnu ;;
+  i386)
+    host=i686-unknown-linux-gnu
+    # Match Rust's i686 baseline for the native BoringSSL build.
+    export CFLAGS="${CFLAGS:+$CFLAGS }-msse2"
+    export CXXFLAGS="${CXXFLAGS:+$CXXFLAGS }-msse2"
+    ;;
   armhf) host=armv7-unknown-linux-gnueabihf ;;
   *) exit 2 ;;
 esac

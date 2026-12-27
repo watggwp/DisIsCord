@@ -9,9 +9,9 @@ use windows::Win32::Graphics::Gdi::{BLACKNESS, GetDC, PatBlt, ReleaseDC};
 use windows::Win32::UI::Controls::MARGINS;
 use windows::Win32::UI::Shell::{DefSubclassProc, RemoveWindowSubclass, SetWindowSubclass};
 use windows::Win32::UI::WindowsAndMessaging::{
-	GWL_STYLE, GetPropW, GetWindowLongPtrW, HTCAPTION, RemovePropW, SC_MOVE, STYLESTRUCT,
+	GWL_STYLE, GetPropW, GetWindowLongW, HTCAPTION, RemovePropW, SC_MOVE, STYLESTRUCT,
 	SWP_FRAMECHANGED, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE, SWP_NOZORDER, SetPropW,
-	SetWindowLongPtrW, SetWindowPos, WM_NCDESTROY, WM_NCLBUTTONDOWN, WM_STYLECHANGING,
+	SetWindowLongW, SetWindowPos, WM_NCDESTROY, WM_NCLBUTTONDOWN, WM_STYLECHANGING,
 	WM_SYSCOMMAND, WS_SYSMENU,
 };
 use windows::core::{PCWSTR, w};
@@ -48,20 +48,20 @@ unsafe extern "system" fn custom_caption(
 		if (message == WM_NCLBUTTONDOWN && wparam.0 == HTCAPTION as usize)
 			|| (message == WM_SYSCOMMAND && (wparam.0 & 0xFFF0) == SC_MOVE as usize)
 		{
-			let style = GetWindowLongPtrW(hwnd, GWL_STYLE);
+			let style = GetWindowLongW(hwnd, GWL_STYLE);
 			let depth = GetPropW(hwnd, TEMPORARY_DRAG).0 as usize;
 			if let Some(next) = depth.checked_add(1)
 				&& SetPropW(hwnd, TEMPORARY_DRAG, Some(HANDLE(next as _))).is_ok()
 			{
-				let added_menu = style & WS_SYSMENU.0 as isize == 0;
+				let added_menu = style & WS_SYSMENU.0 as i32 == 0;
 				if added_menu {
-					SetWindowLongPtrW(hwnd, GWL_STYLE, style | WS_SYSMENU.0 as isize);
+					SetWindowLongW(hwnd, GWL_STYLE, style | WS_SYSMENU.0 as i32);
 				}
 				let result = DefSubclassProc(hwnd, message, wparam, lparam);
 				// Suppression may have been disabled while the modal move loop dispatched events.
 				if added_menu && !GetPropW(hwnd, REQUESTED_MENU).0.is_null() {
-					let current_style = GetWindowLongPtrW(hwnd, GWL_STYLE);
-					SetWindowLongPtrW(hwnd, GWL_STYLE, current_style & !(WS_SYSMENU.0 as isize));
+					let current_style = GetWindowLongW(hwnd, GWL_STYLE);
+					SetWindowLongW(hwnd, GWL_STYLE, current_style & !(WS_SYSMENU.0 as i32));
 				}
 				if !GetPropW(hwnd, TEMPORARY_DRAG).0.is_null() {
 					if depth == 0 {
@@ -97,7 +97,7 @@ fn set_custom_caption(hwnd: HWND, enabled: bool) -> Result<(), String> {
 		if enabled == installed {
 			return Ok(());
 		}
-		let style = GetWindowLongPtrW(hwnd, GWL_STYLE);
+		let style = GetWindowLongW(hwnd, GWL_STYLE);
 		if style == 0 {
 			return Err(windows::core::Error::from_win32().to_string());
 		}
@@ -116,9 +116,9 @@ fn set_custom_caption(hwnd: HWND, enabled: bool) -> Result<(), String> {
 				.ok()
 				.map_err(|error| error.to_string())?;
 			let _ = RemovePropW(hwnd, REQUESTED_MENU);
-			(style & !(WS_SYSMENU.0 as isize)) | (requested_menu.0 as isize & WS_SYSMENU.0 as isize)
+			(style & !(WS_SYSMENU.0 as i32)) | (requested_menu.0 as i32 & WS_SYSMENU.0 as i32)
 		};
-		if SetWindowLongPtrW(hwnd, GWL_STYLE, style) == 0 {
+		if SetWindowLongW(hwnd, GWL_STYLE, style) == 0 {
 			return Err(windows::core::Error::from_win32().to_string());
 		}
 	}
@@ -208,42 +208,42 @@ mod tests {
 				None,
 			)
 			.unwrap();
-			let style = GetWindowLongPtrW(hwnd, GWL_STYLE);
+			let style = GetWindowLongW(hwnd, GWL_STYLE);
 			set_custom_caption(hwnd, true).unwrap();
 			assert_eq!(
-				GetWindowLongPtrW(hwnd, GWL_STYLE),
-				style & !(WS_SYSMENU.0 as isize)
+				GetWindowLongW(hwnd, GWL_STYLE),
+				style & !(WS_SYSMENU.0 as i32)
 			);
 			// winit rewrites all style bits during maximize, restore and transparency changes.
-			SetWindowLongPtrW(hwnd, GWL_STYLE, style);
+			SetWindowLongW(hwnd, GWL_STYLE, style);
 			assert_eq!(
-				GetWindowLongPtrW(hwnd, GWL_STYLE),
-				style & !(WS_SYSMENU.0 as isize)
+				GetWindowLongW(hwnd, GWL_STYLE),
+				style & !(WS_SYSMENU.0 as i32)
 			);
 			set_custom_caption(hwnd, false).unwrap();
-			assert_eq!(GetWindowLongPtrW(hwnd, GWL_STYLE), style);
+			assert_eq!(GetWindowLongW(hwnd, GWL_STYLE), style);
 			set_custom_caption(hwnd, true).unwrap();
 			// Borderless fullscreen removes the menu while suppression is active.
-			let fullscreen_style = style & !(WS_OVERLAPPEDWINDOW.0 as isize);
-			SetWindowLongPtrW(hwnd, GWL_STYLE, fullscreen_style);
+			let fullscreen_style = style & !(WS_OVERLAPPEDWINDOW.0 as i32);
+			SetWindowLongW(hwnd, GWL_STYLE, fullscreen_style);
 			set_custom_caption(hwnd, false).unwrap();
-			assert_eq!(GetWindowLongPtrW(hwnd, GWL_STYLE), fullscreen_style);
+			assert_eq!(GetWindowLongW(hwnd, GWL_STYLE), fullscreen_style);
 			// Disabling twice, or enabling in fullscreen, must not invent a menu.
 			set_custom_caption(hwnd, false).unwrap();
 			set_custom_caption(hwnd, true).unwrap();
 			set_custom_caption(hwnd, false).unwrap();
-			assert_eq!(GetWindowLongPtrW(hwnd, GWL_STYLE), fullscreen_style);
+			assert_eq!(GetWindowLongW(hwnd, GWL_STYLE), fullscreen_style);
 			// Returning to windowed mode must restore the latest request, not the
 			// absent menu captured when the subclass was installed in fullscreen.
 			set_custom_caption(hwnd, true).unwrap();
-			SetWindowLongPtrW(hwnd, GWL_STYLE, style);
+			SetWindowLongW(hwnd, GWL_STYLE, style);
 			set_custom_caption(hwnd, true).unwrap();
 			assert_eq!(
-				GetWindowLongPtrW(hwnd, GWL_STYLE),
-				style & !(WS_SYSMENU.0 as isize)
+				GetWindowLongW(hwnd, GWL_STYLE),
+				style & !(WS_SYSMENU.0 as i32)
 			);
 			set_custom_caption(hwnd, false).unwrap();
-			assert_eq!(GetWindowLongPtrW(hwnd, GWL_STYLE), style);
+			assert_eq!(GetWindowLongW(hwnd, GWL_STYLE), style);
 			set_custom_caption(hwnd, true).unwrap();
 			DestroyWindow(hwnd).unwrap();
 		}
@@ -270,14 +270,14 @@ mod tests {
 			if (message == WM_NCLBUTTONDOWN && wparam.0 == HTCAPTION as usize)
 				|| (message == WM_SYSCOMMAND && (wparam.0 & 0xFFF0) == SC_MOVE as usize)
 			{
-				let style = GetWindowLongPtrW(hwnd, GWL_STYLE);
-				if style & WS_SYSMENU.0 as isize != 0 {
+				let style = GetWindowLongW(hwnd, GWL_STYLE);
+				if style & WS_SYSMENU.0 as i32 != 0 {
 					PROBE_SEEN_SYSMENU.set(PROBE_SEEN_SYSMENU.get() + 1);
 				}
 				if PROBE_OTHER_WINDOW.get() != 0 {
 					let other = HWND(PROBE_OTHER_WINDOW.get() as _);
-					let style = GetWindowLongPtrW(other, GWL_STYLE);
-					SetWindowLongPtrW(other, GWL_STYLE, style | WS_SYSMENU.0 as isize);
+					let style = GetWindowLongW(other, GWL_STYLE);
+					SetWindowLongW(other, GWL_STYLE, style | WS_SYSMENU.0 as i32);
 				}
 				if PROBE_NESTED.replace(false) {
 					use windows::Win32::UI::WindowsAndMessaging::SendMessageW;
@@ -294,7 +294,7 @@ mod tests {
 					return LRESULT(0);
 				}
 				if message == WM_SYSCOMMAND {
-					let _ = SetWindowLongPtrW(hwnd, GWL_STYLE, style | WS_MAXIMIZE.0 as isize);
+					let _ = SetWindowLongW(hwnd, GWL_STYLE, style | WS_MAXIMIZE.0 as i32);
 					return LRESULT(0);
 				}
 			}
@@ -321,12 +321,12 @@ mod tests {
 				None,
 			)
 			.unwrap();
-			let style = GetWindowLongPtrW(hwnd, GWL_STYLE);
+			let style = GetWindowLongW(hwnd, GWL_STYLE);
 			assert!(SetWindowSubclass(hwnd, Some(probe_subclass), 1, 0).as_bool());
 			set_custom_caption(hwnd, true).unwrap();
 			assert_eq!(
-				GetWindowLongPtrW(hwnd, GWL_STYLE),
-				style & !(WS_SYSMENU.0 as isize)
+				GetWindowLongW(hwnd, GWL_STYLE),
+				style & !(WS_SYSMENU.0 as i32)
 			);
 			let initial_menu = GetPropW(hwnd, REQUESTED_MENU);
 			PROBE_SEEN_SYSMENU.set(0);
@@ -341,8 +341,8 @@ mod tests {
 			assert_eq!(PROBE_SEEN_SYSMENU.get(), 1);
 			assert_eq!(GetPropW(hwnd, REQUESTED_MENU), initial_menu);
 			assert_eq!(
-				GetWindowLongPtrW(hwnd, GWL_STYLE),
-				style & !(WS_SYSMENU.0 as isize)
+				GetWindowLongW(hwnd, GWL_STYLE),
+				style & !(WS_SYSMENU.0 as i32)
 			);
 
 			let _ = SendMessageW(
@@ -353,13 +353,13 @@ mod tests {
 			);
 			assert_eq!(PROBE_SEEN_SYSMENU.get(), 2);
 			assert_eq!(GetPropW(hwnd, REQUESTED_MENU), initial_menu);
-			let expected_moved_style = (style | WS_MAXIMIZE.0 as isize) & !(WS_SYSMENU.0 as isize);
-			assert_eq!(GetWindowLongPtrW(hwnd, GWL_STYLE), expected_moved_style);
+			let expected_moved_style = (style | WS_MAXIMIZE.0 as i32) & !(WS_SYSMENU.0 as i32);
+			assert_eq!(GetWindowLongW(hwnd, GWL_STYLE), expected_moved_style);
 
 			set_custom_caption(hwnd, false).unwrap();
 			assert_eq!(
-				GetWindowLongPtrW(hwnd, GWL_STYLE),
-				style | WS_MAXIMIZE.0 as isize
+				GetWindowLongW(hwnd, GWL_STYLE),
+				style | WS_MAXIMIZE.0 as i32
 			);
 
 			let _ = RemoveWindowSubclass(hwnd, Some(probe_subclass), 1);
@@ -405,7 +405,7 @@ mod tests {
 			assert_eq!(PROBE_DEPTH.get(), 1);
 			assert!(GetPropW(hwnd, TEMPORARY_DRAG).0.is_null());
 			assert_eq!(
-				GetWindowLongPtrW(other, GWL_STYLE) & WS_SYSMENU.0 as isize,
+				GetWindowLongW(other, GWL_STYLE) & WS_SYSMENU.0 as i32,
 				0
 			);
 			assert_eq!(
@@ -437,7 +437,7 @@ mod tests {
 				None,
 			)
 			.unwrap();
-			let original = GetWindowLongPtrW(hwnd, GWL_STYLE);
+			let original = GetWindowLongW(hwnd, GWL_STYLE);
 			assert!(SetWindowSubclass(hwnd, Some(probe_subclass), 1, 0).as_bool());
 			set_custom_caption(hwnd, true).unwrap();
 			PROBE_DISABLE.set(true);
@@ -451,7 +451,7 @@ mod tests {
 			assert!(PROBE_DISABLED.get());
 			assert!(GetPropW(hwnd, REQUESTED_MENU).0.is_null());
 			assert!(GetPropW(hwnd, TEMPORARY_DRAG).0.is_null());
-			assert_eq!(GetWindowLongPtrW(hwnd, GWL_STYLE), original);
+			assert_eq!(GetWindowLongW(hwnd, GWL_STYLE), original);
 			DestroyWindow(hwnd).unwrap();
 		}
 	}

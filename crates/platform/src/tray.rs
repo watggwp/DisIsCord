@@ -446,7 +446,7 @@ mod native {
 				{
 					return Err(UNAVAILABLE);
 				}
-				let previous = GetWindowLongPtrW(hwnd, GWLP_WNDPROC);
+				let previous = GetWindowLongPtrW(hwnd, GWLP_WNDPROC) as isize;
 				if previous == 0 {
 					return Err(UNAVAILABLE);
 				}
@@ -493,9 +493,7 @@ mod native {
 				},
 				..Default::default()
 			};
-			for (slot, unit) in data.szTip.iter_mut().zip("DisIsCord".encode_utf16()) {
-				*slot = unit;
-			}
+			data.szTip = tooltip("DisIsCord");
 			let tray = Self {
 				state: Rc::new(State {
 					icon: data,
@@ -532,7 +530,7 @@ mod native {
 					drop(Rc::from_raw(reference));
 					return Err(UNAVAILABLE);
 				}
-				if SetWindowLongPtrW(hwnd, GWLP_WNDPROC, callback as *const () as isize) == 0 {
+				if SetWindowLongPtrW(hwnd, GWLP_WNDPROC, callback as *const () as isize as _) == 0 {
 					let _ = RemovePropW(hwnd, w!("DisIsCord.TrayState"));
 					drop(Rc::from_raw(reference));
 					return Err(UNAVAILABLE);
@@ -570,6 +568,14 @@ mod native {
 		}
 	}
 
+	fn tooltip(text: &str) -> [u16; 128] {
+		let mut buffer = [0; 128];
+		for (slot, unit) in buffer[..127].iter_mut().zip(text.encode_utf16()) {
+			*slot = unit;
+		}
+		buffer
+	}
+
 	fn voice_state_tip(state: super::VoiceState) -> &'static str {
 		match state {
 			super::VoiceState::Unmuted => "DisIsCord",
@@ -593,10 +599,7 @@ mod native {
 				},
 				..Default::default()
 			};
-			let tip = voice_state_tip(presentation.voice);
-			for (slot, unit) in data.szTip.iter_mut().zip(tip.encode_utf16()) {
-				*slot = unit;
-			}
+			data.szTip = tooltip(voice_state_tip(presentation.voice));
 			// SAFETY: the descriptor uses retained UI-thread handles and fixed tooltip text.
 			unsafe { Shell_NotifyIconW(NIM_MODIFY, &data).as_bool() }
 		}
@@ -629,14 +632,7 @@ mod native {
 			if let Some(hicon) = self.icons.get(presentation) {
 				icon_data.hIcon = hicon;
 			}
-			icon_data.szTip = [0; 128];
-			for (slot, unit) in icon_data
-				.szTip
-				.iter_mut()
-				.zip(voice_state_tip(state).encode_utf16())
-			{
-				*slot = unit;
-			}
+			icon_data.szTip = tooltip(voice_state_tip(state));
 			// SAFETY: this initialized descriptor contains only live borrowed handles and fixed text.
 			unsafe {
 				if !Shell_NotifyIconW(NIM_ADD, &icon_data).as_bool() {
@@ -787,11 +783,11 @@ mod native {
 				// SAFETY: Rc makes Tray !Send; only restore our hook if it is still atop the chain.
 				unsafe {
 					let hwnd = self.state.icon.hWnd;
-					if GetWindowLongPtrW(hwnd, GWLP_WNDPROC) == callback as *const () as isize
+					if GetWindowLongPtrW(hwnd, GWLP_WNDPROC) as isize == callback as *const () as isize
 						&& SetWindowLongPtrW(
 							hwnd,
 							GWLP_WNDPROC,
-							self.state.previous.unwrap() as *const () as isize,
+							self.state.previous.unwrap() as *const () as isize as _,
 						) != 0
 					{
 						self.state.hooked.set(false);
@@ -1225,7 +1221,7 @@ mod native {
 				assert!(IsWindowVisible(hwnd).as_bool());
 				assert!(GetPropW(hwnd, w!("DisIsCord.TrayState")).is_invalid());
 				assert_ne!(
-					GetWindowLongPtrW(hwnd, GWLP_WNDPROC),
+					GetWindowLongPtrW(hwnd, GWLP_WNDPROC) as isize,
 					callback as *const () as isize
 				);
 				assert!(!Shell_NotifyIconW(NIM_MODIFY, &icon).as_bool());
