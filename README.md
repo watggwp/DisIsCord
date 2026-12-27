@@ -2,11 +2,23 @@
 
 # DisIsCord
 
-DisIsCord คือแอปเดสก์ท็อปสำหรับใช้ Discord บน Windows x64 เขียนด้วย Rust คุณใช้บัญชี Discord ของตัวเองเพื่อคุยกับเพื่อน เข้าห้องเสียง และติดตามเซิร์ฟเวอร์ได้ พร้อมเลือกเมนูภาษาไทยและออกแบบสีห้องแชตให้เข้ากับหน้าจอของคุณ
+DisIsCord คือแอปเดสก์ท็อปสำหรับใช้ Discord บนเดสก์ท็อป เขียนด้วย Rust คุณใช้บัญชี Discord ของตัวเองเพื่อคุยกับเพื่อน เข้าห้องเสียง และติดตามเซิร์ฟเวอร์ได้ พร้อมเลือกเมนูภาษาไทยและออกแบบสีห้องแชตให้เข้ากับหน้าจอของคุณ
 
-## ดาวน์โหลดสำหรับ Windows
+## เลือกไฟล์ให้ตรงกับเครื่อง
 
-1. เปิด [GitHub Releases ของ DisIsCord](https://github.com/watggwp/DisIsCord/releases/latest) แล้วดาวน์โหลด **DisIsCord-Setup-x64.exe**
+ดูแพ็กเกจที่บิลด์สำเร็จใน [GitHub Releases](https://github.com/watggwp/DisIsCord/releases/latest)
+
+| ระบบ | สถาปัตยกรรมที่ตั้งให้บิลด์ | ไฟล์ |
+| --- | --- | --- |
+| Windows | x64, x86 (32 บิต), ARM64 | `DisIsCord-Setup-*.exe` |
+| macOS | Intel 64 บิต, Apple Silicon | `DisIsCord-macOS-*.dmg` |
+| Linux ตระกูล Debian | amd64, i386, arm64, armhf (ARMv7) | `DisIsCord-*.deb` |
+
+บน macOS เปิด DMG แล้วคัดลอก DisIsCord ไปที่ Applications รุ่นนี้ใช้ลายเซ็น ad hoc และยังไม่ผ่าน Apple notarization บน Debian ติดตั้งด้วย `sudo apt install ./ชื่อไฟล์.deb` การอัปเดตสองระบบนี้ทำโดยดาวน์โหลดแพ็กเกจรุ่นใหม่
+
+## ติดตั้งบน Windows
+
+1. เปิด [GitHub Releases ของ DisIsCord](https://github.com/watggwp/DisIsCord/releases/latest) แล้วดาวน์โหลดตัวติดตั้งที่ตรงกับเครื่อง เช่น **DisIsCord-Setup-x64.exe**
 2. เปิดตัวติดตั้ง กด **Install** แล้วเปิด **DisIsCord** จากเมนู Start
 3. ในการตั้งค่าอัปเดต ให้เปิดการดาวน์โหลดอัตโนมัติ เมื่อมีรุ่นใหม่ แอปจะตรวจ SHA-256 ของแพ็กเกจและแสดงปุ่ม **รีสตาร์ตเพื่ออัปเดต** เมื่อพร้อมติดตั้ง
 

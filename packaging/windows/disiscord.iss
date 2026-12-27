@@ -1,17 +1,23 @@
 #define AppVersion GetEnv("DISISCORD_VERSION")
+#define Arch GetEnv("DISISCORD_ARCH")
 [Setup]
 AppId=DisIsCord
 AppName=DisIsCord
 AppVersion={#AppVersion}
 DefaultDirName={localappdata}\Programs\DisIsCord
 PrivilegesRequired=lowest
+#if Arch == "ARM64"
+ArchitecturesAllowed=arm64
+ArchitecturesInstallIn64BitMode=arm64
+#elif Arch == "X64"
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
+#endif
 DisableProgramGroupPage=yes
 UninstallDisplayIcon={app}\DisIsCord.exe
 SetupIconFile=KaraChat.ico
 OutputDir=..\..\dist-installer
-OutputBaseFilename=DisIsCord-Setup-x64
+OutputBaseFilename=DisIsCord-Setup-{#GetEnv("SETUP_SUFFIX")}
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern

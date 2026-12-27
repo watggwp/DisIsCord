@@ -91,7 +91,6 @@ impl UpdateStatus {
 }
 
 pub struct Updates {
-	pub build_page: Option<u64>,
 	pub auto_update: bool,
 	pub nightly: bool,
 	pub status: UpdateStatus,
@@ -121,7 +120,6 @@ pub struct Updates {
 impl Default for Updates {
 	fn default() -> Self {
 		Self {
-			build_page: None,
 			auto_update: cfg!(windows),
 			nightly: true,
 			status: UpdateStatus::default(),
@@ -410,9 +408,9 @@ impl MessagingUi {
 				if ui.add_enabled(!self.updates.busy, egui::Button::new(crate::i18n::translate("updates-update-settings-check-for-updates"))).clicked() {
 					self.updates.check_requested = true;
 				}
-				if let Some(id) = self.updates.build_page {
+				if self.updates.available {
 					ui.hyperlink_to(crate::i18n::translate("updates-update-settings-download-update"),
-						format!("https://github.com/watggwp/DisIsCord/actions/runs/{id}"));
+						"https://github.com/watggwp/DisIsCord/releases/latest");
 				}
 			});
 			return;

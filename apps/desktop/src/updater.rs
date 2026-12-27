@@ -83,27 +83,28 @@ struct Job {
 	progress: Arc<AtomicU64>,
 	total: u64,
 }
-#[derive(Deserialize)]
-struct WindowsBuild {
-	id: u64,
-	run_number: u64,
-}
-
-#[derive(Deserialize)]
-struct WindowsBuilds {
-	workflow_runs: Vec<WindowsBuild>,
-}
-
-async fn latest_windows_build() -> Result<WindowsBuild, String> {
-	const ENDPOINT: &str = "https://api.github.com/repos/watggwp/DisIsCord/actions/workflows/windows-x64.yml/runs?branch=main&status=success&per_page=1";
-	let bytes = bounded_body(&client()?, ENDPOINT, MAX_METADATA, &AtomicBool::new(false)).await?;
-	serde_json::from_slice::<WindowsBuilds>(&bytes)
-		.map_err(|_| "Invalid GitHub response.".to_owned())?
-		.workflow_runs.into_iter().next().ok_or_else(|| "No successful build yet.".to_owned())
+async fn latest_desktop_version() -> Result<semver::Version, String> {
+	let endpoint = format!("{RELEASES}/latest");
+	let bytes = bounded_body(&client()?, &endpoint, MAX_METADATA, &AtomicBool::new(false)).await?;
+	let release: Release = serde_json::from_slice(&bytes).map_err(|_| "Invalid GitHub release.".to_owned())?;
+	let version = release_version(&release.tag_name).ok_or("Invalid release version.")?;
+	let suffix = match (std::env::consts::OS, std::env::consts::ARCH) {
+		("macos", "aarch64") => "-macOS-arm64.dmg",
+		("macos", "x86_64") => "-macOS-x86_64.dmg",
+		("linux", "aarch64") => "-arm64.deb",
+		("linux", "x86_64") => "-amd64.deb",
+		("linux", "arm") => "-armhf.deb",
+		("linux", "x86") => "-i386.deb",
+		_ => return Err("No package for this platform.".into()),
+	};
+	if !release.assets.iter().any(|asset| asset.name.ends_with(suffix)) {
+		return Err("No package for this platform in the latest release.".into());
+	}
+	Ok(version)
 }
 
 pub struct Updater {
-	build_check: Option<mpsc::Receiver<Result<WindowsBuild, String>>>,
+	build_check: Option<mpsc::Receiver<Result<semver::Version, String>>>,
 	demo: bool,
 	channel: Option<bool>,
 	next_check: Instant,
@@ -150,8 +151,8 @@ impl Updater {
 		}
 	}
 
-	/// Compare successful builds from the same workflow as the installed Windows binary.
-	pub fn check_windows_build(&mut self, ctx: &egui::Context, runtime: &Runtime, view: &mut ui::updates::Updates) {
+	/// Check for a downloadable release matching this desktop platform.
+	pub fn check_desktop_release(&mut self, ctx: &egui::Context, runtime: &Runtime, view: &mut ui::updates::Updates) {
 		let requested = std::mem::take(&mut view.check_requested);
 		if let Some(rx) = &self.build_check {
 			match rx.try_recv() {
@@ -159,12 +160,10 @@ impl Updater {
 					self.build_check = None;
 					view.busy = false;
 					match result {
-						Ok(build) => {
-							let local = option_env!("GITHUB_RUN_NUMBER").and_then(|n| n.parse::<u64>().ok());
-							view.build_page = Some(build.id);
-							view.available = local.is_some_and(|n| build.run_number > n);
-							view.status = if view.available || local.is_none() {
-								UpdateStatus::Available(format!("#{}", build.run_number))
+						Ok(version) => {
+							view.available = semver::Version::parse(BUILD_VERSION).is_ok_and(|local| version > local);
+							view.status = if view.available {
+								UpdateStatus::Available(version.to_string())
 							} else { UpdateStatus::UpToDate };
 						}
 						Err(error) => view.status = UpdateStatus::Failed(error),
@@ -187,7 +186,7 @@ impl Updater {
 			view.status = UpdateStatus::Checking;
 			let ctx = ctx.clone();
 			runtime.spawn(async move {
-				let _ = tx.send(latest_windows_build().await);
+				let _ = tx.send(latest_desktop_version().await);
 				ctx.request_repaint();
 			});
 		}
@@ -859,6 +858,8 @@ fn asset_name(tag: &str) -> Option<String> {
 	};
 	let arch = if cfg!(target_arch = "aarch64") {
 		"ARM64"
+	} else if cfg!(target_arch = "x86") {
+		"X86"
 	} else if cfg!(target_arch = "x86_64") {
 		"X64"
 	} else {
