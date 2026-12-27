@@ -4133,11 +4133,11 @@ updates-status-preparing = 다시 시작 준비 중…
 updates-status-downloading = Serein { $version } 다운로드 중…
 updates-status-rate-limited = 업데이트를 다시 확인하기 전에 1분 동안 기다리세요.
 updates-status-checking = 업데이트 확인 중…
-updates-status-up-to-date = 이 채널의 Serein은 최신 버전입니다.
+updates-status-up-to-date = 이 채널의 DisIsCord은 최신 버전입니다.
 updates-status-available-flatpak = Serein { $version }을 사용할 수 있습니다. `{ $command }` 또는 소프트웨어 센터로 업데이트하세요.
 updates-status-available-nix = Serein { $version }을 사용할 수 있습니다. Nix를 통해 업데이트하세요.
 updates-status-available-command = Serein { $version }을 사용할 수 있습니다. `{ $command }`를 실행해 업데이트하세요.
-updates-status-available = Serein { $version }을 사용할 수 있습니다.
+updates-status-available = DisIsCord { $version }을 사용할 수 있습니다.
 updates-status-failed = 업데이트 실패: { $detail }
 
 # Context: shows_update_banner

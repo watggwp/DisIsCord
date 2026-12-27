@@ -79,7 +79,27 @@ struct Job {
 	progress: Arc<AtomicU64>,
 	total: u64,
 }
+#[derive(Deserialize)]
+struct WindowsBuild {
+	id: u64,
+	run_number: u64,
+}
+
+#[derive(Deserialize)]
+struct WindowsBuilds {
+	workflow_runs: Vec<WindowsBuild>,
+}
+
+async fn latest_windows_build() -> Result<WindowsBuild, String> {
+	const ENDPOINT: &str = "https://api.github.com/repos/watggwp/DisIsCord/actions/workflows/windows-x64.yml/runs?branch=main&status=success&per_page=1";
+	let bytes = bounded_body(&client()?, ENDPOINT, MAX_METADATA, &AtomicBool::new(false)).await?;
+	serde_json::from_slice::<WindowsBuilds>(&bytes)
+		.map_err(|_| "Invalid GitHub response.".to_owned())?
+		.workflow_runs.into_iter().next().ok_or_else(|| "No successful build yet.".to_owned())
+}
+
 pub struct Updater {
+	build_check: Option<mpsc::Receiver<Result<WindowsBuild, String>>>,
 	demo: bool,
 	channel: Option<bool>,
 	next_check: Instant,
@@ -104,6 +124,7 @@ pub struct Updater {
 impl Updater {
 	pub fn new(demo: bool, cache_path: Option<PathBuf>) -> Self {
 		Self {
+			build_check: None,
 			demo,
 			channel: None,
 			next_check: Instant::now(),
@@ -123,6 +144,50 @@ impl Updater {
 			demo_ready: false,
 			log: None,
 		}
+	}
+
+	/// Compare successful builds from the same workflow as the installed Windows binary.
+	pub fn check_windows_build(&mut self, ctx: &egui::Context, runtime: &Runtime, view: &mut ui::updates::Updates) {
+		let requested = std::mem::take(&mut view.check_requested);
+		if let Some(rx) = &self.build_check {
+			match rx.try_recv() {
+				Ok(result) => {
+					self.build_check = None;
+					view.busy = false;
+					match result {
+						Ok(build) => {
+							let local = option_env!("GITHUB_RUN_NUMBER").and_then(|n| n.parse::<u64>().ok());
+							view.build_page = Some(build.id);
+							view.available = local.is_some_and(|n| build.run_number > n);
+							view.status = if view.available || local.is_none() {
+								UpdateStatus::Available(format!("#{}", build.run_number))
+							} else { UpdateStatus::UpToDate };
+						}
+						Err(error) => view.status = UpdateStatus::Failed(error),
+					}
+				}
+				Err(mpsc::TryRecvError::Empty) => return,
+				Err(mpsc::TryRecvError::Disconnected) => {
+					self.build_check = None;
+					view.busy = false;
+					view.status = UpdateStatus::WorkerStopped;
+				}
+			}
+		}
+		let now = Instant::now();
+		if now >= self.next_check || requested {
+			let (tx, rx) = mpsc::channel();
+			self.build_check = Some(rx);
+			self.next_check = now + CHECK_INTERVAL;
+			view.busy = true;
+			view.status = UpdateStatus::Checking;
+			let ctx = ctx.clone();
+			runtime.spawn(async move {
+				let _ = tx.send(latest_windows_build().await);
+				ctx.request_repaint();
+			});
+		}
+		ctx.request_repaint_after(self.next_check.saturating_duration_since(now));
 	}
 
 	/// Returns true only when a prepared restart should enter the normal close/draft gate.

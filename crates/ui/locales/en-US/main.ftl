@@ -33,7 +33,7 @@ description-registered-games = Share what you play, and fix or add the games Dis
 description-voice = Microphone, speakers, camera and voice processing.
 description-keybinds = Keyboard shortcuts for DisIsCord.
 description-storage = What DisIsCord keeps on this device.
-description-updates = Personal build of DisIsCord. Rebuild from source to update.
+description-updates = Check for new DisIsCord Windows builds.
 description-extensions = Manage community plugins.
 description-themes = Choose a community theme.
 theme-maker = Theme maker
@@ -4250,11 +4250,11 @@ updates-status-preparing = Preparing to restart…
 updates-status-downloading = Downloading Serein { $version }…
 updates-status-rate-limited = Please wait one minute between update checks.
 updates-status-checking = Checking for updates…
-updates-status-up-to-date = Serein is up to date on this channel.
+updates-status-up-to-date = DisIsCord is up to date.
 updates-status-available-flatpak = Serein { $version } is available. Update with `{ $command }` or your Software center.
 updates-status-available-nix = Serein { $version } is available. Update it through Nix.
 updates-status-available-command = Serein { $version } is available. Run `{ $command }` to update.
-updates-status-available = Serein { $version } is available.
+updates-status-available = Latest DisIsCord build: { $version }
 updates-status-failed = Update failed: { $detail }
 
 # Context: shows_update_banner

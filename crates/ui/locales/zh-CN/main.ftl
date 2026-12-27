@@ -4205,11 +4205,11 @@ updates-status-preparing = 正在准备重启…
 updates-status-downloading = 正在下载 Serein { $version }…
 updates-status-rate-limited = 请间隔一分钟再检查更新。
 updates-status-checking = 正在检查更新…
-updates-status-up-to-date = Serein 在此频道已是最新版本。
+updates-status-up-to-date = DisIsCord 在此频道已是最新版本。
 updates-status-available-flatpak = Serein { $version } 已可用。请使用 `{ $command }` 或软件中心更新。
 updates-status-available-nix = Serein { $version } 已可用。请通过 Nix 更新。
 updates-status-available-command = Serein { $version } 已可用。请运行 `{ $command }` 更新。
-updates-status-available = Serein { $version } 已可用。
+updates-status-available = DisIsCord { $version } 已可用。
 updates-status-failed = 更新失败：{ $detail }
 
 # Context: shows_update_banner

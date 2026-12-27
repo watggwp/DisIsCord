@@ -4201,11 +4201,11 @@ updates-status-preparing = Préparation du redémarrage…
 updates-status-downloading = Téléchargement de Serein { $version }…
 updates-status-rate-limited = Attendez une minute entre deux recherches de mises à jour.
 updates-status-checking = Recherche de mises à jour…
-updates-status-up-to-date = Serein est à jour sur ce canal.
+updates-status-up-to-date = DisIsCord est à jour sur ce canal.
 updates-status-available-flatpak = Serein { $version } est disponible. Mettez à jour avec `{ $command }` ou votre logithèque.
 updates-status-available-nix = Serein { $version } est disponible. Mettez-le à jour avec Nix.
 updates-status-available-command = Serein { $version } est disponible. Exécutez `{ $command }` pour le mettre à jour.
-updates-status-available = Serein { $version } est disponible.
+updates-status-available = DisIsCord { $version } est disponible.
 updates-status-failed = Échec de la mise à jour : { $detail }
 
 # Context: shows_update_banner

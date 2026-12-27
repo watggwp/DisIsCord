@@ -4070,11 +4070,11 @@ updates-status-preparing = 再起動の準備中…
 updates-status-downloading = Serein { $version } をダウンロード中…
 updates-status-rate-limited = アップデートの再確認まで1分間お待ちください。
 updates-status-checking = アップデートを確認中…
-updates-status-up-to-date = このチャンネルの Serein は最新です。
+updates-status-up-to-date = このチャンネルの DisIsCord は最新です。
 updates-status-available-flatpak = Serein { $version } が利用可能です。`{ $command }` またはソフトウェアセンターで更新してください。
 updates-status-available-nix = Serein { $version } が利用可能です。Nix で更新してください。
 updates-status-available-command = Serein { $version } が利用可能です。`{ $command }` を実行して更新してください。
-updates-status-available = Serein { $version } が利用可能です。
+updates-status-available = DisIsCord { $version } が利用可能です。
 updates-status-failed = アップデートに失敗しました：{ $detail }
 
 # Context: shows_update_banner

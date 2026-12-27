@@ -4091,11 +4091,11 @@ updates-status-preparing = Przygotowywanie do ponownego uruchomienia…
 updates-status-downloading = Pobieranie Serein { $version }…
 updates-status-rate-limited = Odczekaj minutę przed ponownym sprawdzeniem aktualizacji.
 updates-status-checking = Sprawdzanie aktualizacji…
-updates-status-up-to-date = Masz aktualną wersję Serein na tym kanale.
+updates-status-up-to-date = Masz aktualną wersję DisIsCord na tym kanale.
 updates-status-available-flatpak = Dostępny jest Serein { $version }. Zaktualizuj aplikację poleceniem `{ $command }` lub w centrum oprogramowania.
 updates-status-available-nix = Dostępny jest Serein { $version }. Zaktualizuj aplikację za pomocą Nix.
 updates-status-available-command = Dostępny jest Serein { $version }. Aby zaktualizować aplikację, uruchom `{ $command }`.
-updates-status-available = Dostępny jest Serein { $version }.
+updates-status-available = Dostępny jest DisIsCord { $version }.
 updates-status-failed = Aktualizacja nie powiodła się: { $detail }
 
 # Context: shows_update_banner

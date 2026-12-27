@@ -4179,11 +4179,11 @@ updates-status-preparing = Yeniden başlatma hazırlanıyor…
 updates-status-downloading = Serein { $version } indiriliyor…
 updates-status-rate-limited = Güncelleme denetimleri arasında bir dakika bekleyin.
 updates-status-checking = Güncellemeler denetleniyor…
-updates-status-up-to-date = Serein bu kanalda güncel.
+updates-status-up-to-date = DisIsCord bu kanalda güncel.
 updates-status-available-flatpak = Serein { $version } mevcut. `{ $command }` veya yazılım merkezinizle güncelleyin.
 updates-status-available-nix = Serein { $version } mevcut. Nix aracılığıyla güncelleyin.
 updates-status-available-command = Serein { $version } mevcut. Güncellemek için `{ $command }` komutunu çalıştırın.
-updates-status-available = Serein { $version } mevcut.
+updates-status-available = DisIsCord { $version } mevcut.
 updates-status-failed = Güncelleme başarısız oldu: { $detail }
 
 # Context: shows_update_banner

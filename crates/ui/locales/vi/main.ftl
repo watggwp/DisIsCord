@@ -4244,11 +4244,11 @@ updates-status-preparing = Đang chuẩn bị khởi động lại…
 updates-status-downloading = Đang tải xuống Serein { $version }…
 updates-status-rate-limited = Vui lòng đợi một phút giữa các lần kiểm tra cập nhật.
 updates-status-checking = Đang kiểm tra bản cập nhật…
-updates-status-up-to-date = Serein đã là phiên bản mới nhất trên kênh này.
+updates-status-up-to-date = DisIsCord đã là phiên bản mới nhất trên kênh này.
 updates-status-available-flatpak = Đã có Serein { $version }. Hãy cập nhật bằng `{ $command }` hoặc trung tâm phần mềm.
 updates-status-available-nix = Đã có Serein { $version }. Hãy cập nhật qua Nix.
 updates-status-available-command = Đã có Serein { $version }. Chạy `{ $command }` để cập nhật.
-updates-status-available = Đã có Serein { $version }.
+updates-status-available = Đã có DisIsCord { $version }.
 updates-status-failed = Cập nhật thất bại: { $detail }
 
 # Context: shows_update_banner

@@ -4226,11 +4226,11 @@ updates-status-preparing = Подготовка к перезапуску…
 updates-status-downloading = Загрузка Serein { $version }…
 updates-status-rate-limited = Подождите минуту между проверками обновлений.
 updates-status-checking = Проверка обновлений…
-updates-status-up-to-date = В этом канале установлена актуальная версия Serein.
+updates-status-up-to-date = В этом канале установлена актуальная версия DisIsCord.
 updates-status-available-flatpak = Доступен Serein { $version }. Обновите с помощью `{ $command }` или центра приложений.
 updates-status-available-nix = Доступен Serein { $version }. Обновите его через Nix.
 updates-status-available-command = Доступен Serein { $version }. Для обновления выполните `{ $command }`.
-updates-status-available = Доступен Serein { $version }.
+updates-status-available = Доступен DisIsCord { $version }.
 updates-status-failed = Не удалось обновить приложение: { $detail }
 
 # Context: shows_update_banner

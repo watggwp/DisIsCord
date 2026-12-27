@@ -4208,11 +4208,11 @@ updates-status-preparing = Příprava na restart…
 updates-status-downloading = Stahování Sereinu { $version }…
 updates-status-rate-limited = Mezi kontrolami aktualizací počkejte jednu minutu.
 updates-status-checking = Kontrola aktualizací…
-updates-status-up-to-date = Serein je v tomto kanálu aktuální.
+updates-status-up-to-date = DisIsCord je v tomto kanálu aktuální.
 updates-status-available-flatpak = Serein { $version } je k dispozici. Aktualizujte příkazem `{ $command }` nebo pomocí správce softwaru.
 updates-status-available-nix = Serein { $version } je k dispozici. Aktualizujte jej pomocí Nixu.
 updates-status-available-command = Serein { $version } je k dispozici. Aktualizujte příkazem `{ $command }`.
-updates-status-available = Serein { $version } je k dispozici.
+updates-status-available = DisIsCord { $version } je k dispozici.
 updates-status-failed = Aktualizace selhala: { $detail }
 
 # Context: shows_update_banner

@@ -7247,7 +7247,9 @@ impl eframe::App for Desktop {
 				.messaging
 				.voice_toggle_pressed(ctx, |action, chord| self.hotkeys.is_global(action, chord));
 		self.toggle_voice(voice_toggles);
-		if self.updater.sync(
+		if !self.state.demo && !self.fixture_only {
+			self.updater.check_windows_build(ctx, &self.runtime, &mut self.messaging.updates);
+		} else if self.updater.sync(
 			ctx,
 			&self.runtime,
 			&mut self.messaging.updates,
