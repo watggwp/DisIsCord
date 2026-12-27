@@ -83,7 +83,7 @@ struct Job {
 	progress: Arc<AtomicU64>,
 	total: u64,
 }
-async fn latest_desktop_version() -> Result<semver::Version, String> {
+async fn latest_desktop_release() -> Result<DesktopRelease, String> {
 	let endpoint = format!("{RELEASES}/latest");
 	let bytes = bounded_body(&client()?, &endpoint, MAX_METADATA, &AtomicBool::new(false)).await?;
 	let release: Release = serde_json::from_slice(&bytes).map_err(|_| "Invalid GitHub release.".to_owned())?;
@@ -100,11 +100,14 @@ async fn latest_desktop_version() -> Result<semver::Version, String> {
 	if !release.assets.iter().any(|asset| asset.name.ends_with(suffix)) {
 		return Err("No package for this platform in the latest release.".into());
 	}
-	Ok(version)
+	let entry = release_log_entry(&version, &release);
+	Ok((version, entry))
 }
 
+type DesktopRelease = (semver::Version, ui::updates::LogEntry);
+
 pub struct Updater {
-	build_check: Option<mpsc::Receiver<Result<semver::Version, String>>>,
+	build_check: Option<mpsc::Receiver<Result<DesktopRelease, String>>>,
 	demo: bool,
 	channel: Option<bool>,
 	next_check: Instant,
@@ -160,7 +163,8 @@ impl Updater {
 					self.build_check = None;
 					view.busy = false;
 					match result {
-						Ok(version) => {
+						Ok((version, entry)) => {
+							view.log = vec![entry];
 							view.available = semver::Version::parse(BUILD_VERSION).is_ok_and(|local| version > local);
 							view.status = if view.available {
 								UpdateStatus::Available(version.to_string())
@@ -186,7 +190,7 @@ impl Updater {
 			view.status = UpdateStatus::Checking;
 			let ctx = ctx.clone();
 			runtime.spawn(async move {
-				let _ = tx.send(latest_desktop_version().await);
+				let _ = tx.send(latest_desktop_release().await);
 				ctx.request_repaint();
 			});
 		}
@@ -909,18 +913,22 @@ fn release_log(
 	};
 	shown
 		.into_iter()
-		.map(|(version, release)| ui::updates::LogEntry {
-			version: version.to_string(),
-			date: release
-				.published_at
-				.as_deref()
-				.and_then(|date| date.get(..10))
-				.filter(|date| date.bytes().all(|b| b.is_ascii_digit() || b == b'-'))
-				.unwrap_or_default()
-				.to_owned(),
-			sections: release_notes(release.body.as_deref().unwrap_or_default()),
-		})
+		.map(|(version, release)| release_log_entry(version, release))
 		.collect()
+}
+
+fn release_log_entry(version: &semver::Version, release: &Release) -> ui::updates::LogEntry {
+	ui::updates::LogEntry {
+		version: version.to_string(),
+		date: release
+			.published_at
+			.as_deref()
+			.and_then(|date| date.get(..10))
+			.filter(|date| date.bytes().all(|b| b.is_ascii_digit() || b == b'-'))
+			.unwrap_or_default()
+			.to_owned(),
+		sections: release_notes(release.body.as_deref().unwrap_or_default()),
+	}
 }
 /// Release-please markdown to `(heading, bullets)`: links keep their text, commit hashes go.
 fn release_notes(body: &str) -> Vec<(String, Vec<String>)> {
@@ -930,7 +938,7 @@ fn release_notes(body: &str) -> Vec<(String, Vec<String>)> {
 	let mut sections: Vec<(String, Vec<String>)> = Vec::new();
 	let mut items = 0;
 	for line in body.lines().map(str::trim) {
-		if let Some(heading) = line.strip_prefix("### ") {
+		if let Some(heading) = line.strip_prefix("### ").or_else(|| line.strip_prefix("## ")) {
 			sections.push((plain_markdown(heading), Vec::new()));
 		} else if let Some(item) = line.strip_prefix("* ").or_else(|| line.strip_prefix("- ")) {
 			let item = plain_markdown(item);
@@ -1144,7 +1152,18 @@ async fn check_release(
 		};
 		(releases, package)
 	};
-	let log = release_log(&releases, nightly, &current);
+	let mut log = release_log(&releases, nightly, &current);
+	if let Some(package) = &package
+		&& let Some(release) = releases.iter().find(|release| {
+			release_version(&release.tag_name)
+				.is_some_and(|version| version.to_string() == package.version)
+		})
+		&& let Some(version) = release_version(&release.tag_name)
+	{
+		log.retain(|entry| entry.version != package.version);
+		log.insert(0, release_log_entry(&version, release));
+		log.truncate(SHOWN_RELEASES);
+	}
 	if let Some(path) = cache_path {
 		let now = unix_now();
 		let cache = UpdateCache {

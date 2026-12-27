@@ -412,6 +412,7 @@ impl MessagingUi {
 					ui.hyperlink_to(crate::i18n::translate("updates-update-settings-download-update"),
 						"https://github.com/watggwp/DisIsCord/releases/latest");
 				}
+				self.update_log(ui);
 			});
 			return;
 		}
@@ -822,7 +823,12 @@ impl MessagingUi {
 				design::card_divider(ui);
 			}
 			let open = expanded.as_deref() == Some(entry.version.as_str());
-			let title = if entry.version == self.build.version {
+			let title = if index == 0 && (self.updates.available || self.updates.ready) {
+				crate::i18n::translate_args(
+					"updates-update-log-whats-new",
+					&[("version", &entry.version)],
+				)
+			} else if entry.version == self.build.version {
 				crate::i18n::translate("updates-update-log-in-this-update")
 			} else {
 				format!("DisIsCord {}", entry.version)
@@ -857,6 +863,9 @@ impl MessagingUi {
 							.size(12.0)
 							.color(colors.muted),
 					);
+				}
+				if entry.sections.is_empty() {
+					ui.label(crate::i18n::translate("updates-update-log-no-notes"));
 				}
 				for (heading, items) in &entry.sections {
 					if !heading.is_empty() {
