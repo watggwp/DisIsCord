@@ -1084,7 +1084,7 @@ mod native {
 				event_loop
 					.create_window(
 						winit::window::Window::default_attributes()
-							.with_title("Serein synthetic tray test")
+							.with_title("DisIsCord synthetic tray test")
 							.with_inner_size(winit::dpi::LogicalSize::new(320., 200.))
 							.with_visible(false),
 					)
@@ -1297,7 +1297,7 @@ mod tests {
 			deafened: true,
 		};
 		let state = MenuState::new(&menu, |text| match text {
-			Text::Show => "Pokaż Serein".into(),
+			Text::Show => "Pokaż DisIsCord".into(),
 			Text::Unread(count) => format!("Pings: {count}"),
 			Text::InVoice(channel) => format!("Voice: {channel}"),
 			other => format!("{other:?}"),
@@ -1316,7 +1316,7 @@ mod tests {
 				_ => None,
 			})
 		};
-		assert_eq!(action(Event::Show), Some(("Pokaż Serein", None, true)));
+		assert_eq!(action(Event::Show), Some(("Pokaż DisIsCord", None, true)));
 		assert_eq!(action(Event::ToggleMute), Some(("Mute", Some(true), true)));
 		assert_eq!(
 			action(Event::ToggleDeafen),

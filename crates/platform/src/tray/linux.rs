@@ -120,7 +120,7 @@ impl Tray {
 		let worker_events = events.clone();
 		runtime.spawn(async move {
 			let Ok(icon) = image::load_from_memory_with_format(
-				include_bytes!("../../../../assets/brand/serein-tray.png"),
+				include_bytes!("../../../../assets/brand/disiscord-tray.png"),
 				image::ImageFormat::Png,
 			) else {
 				worker_events.push(Event::Unavailable);
@@ -389,7 +389,7 @@ fn write_symbolic_icon(icon_name: &str) -> Option<String> {
 	let stem = icon_name.strip_suffix("-symbolic")?;
 	safe_icon_id(stem)?;
 	let directory = tray_icon_directory(None)?;
-	let svg = recolorable_svg(include_str!("../../../../assets/brand/serein-mark.svg"));
+	let svg = recolorable_svg(include_str!("../../../../assets/brand/disiscord-mark.svg"));
 	std::fs::write(directory.join(format!("{icon_name}.svg")), svg).ok()?;
 	directory.to_str().map(str::to_owned)
 }
@@ -402,11 +402,11 @@ fn write_attention_icon(directory: &Path, light_background: bool) -> Option<Stri
 	};
 	let path = directory.join(name);
 	// GNOME can leave raw pixmap content behind when switching back to a named icon.
-	let svg = include_str!("../../../../assets/brand/serein-mark.svg")
+	let svg = include_str!("../../../../assets/brand/disiscord-mark.svg")
 		.replace("fill=\"#fff\"", &format!("fill=\"{fill}\""))
 		.replace(
 			"</svg>",
-			"<circle cx=\"710\" cy=\"698\" r=\"109\" fill=\"#f23f43\"/>\n</svg>",
+			"<circle cx=\"724\" cy=\"733\" r=\"77\" fill=\"#f23f43\"/>\n</svg>",
 		);
 	std::fs::write(&path, svg).ok()?;
 	path.to_str().map(str::to_owned)
@@ -475,7 +475,7 @@ impl ksni::Tray for Item {
 		"serein".into()
 	}
 	fn title(&self) -> String {
-		"Serein".into()
+		"DisIsCord".into()
 	}
 	fn icon_name(&self) -> String {
 		self.icon_name.clone()

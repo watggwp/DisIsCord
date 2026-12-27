@@ -198,7 +198,7 @@ in
             # (privacy usage descriptions, identifier and icon) from the launched binary.
             + lib.optionalString isDarwin ''
                 install -Dm444 packaging/macos/Info.plist "$app/Info.plist"
-                install -Dm444 packaging/macos/Serein.icns "$app/Resources/Serein.icns"
+                install -Dm444 packaging/macos/DisIsCord.icns "$app/Resources/DisIsCord.icns"
                 mkdir -p "$app/MacOS" "$out/share/doc"
                 mv "$out/bin/serein" "$app/MacOS/serein"
                 ln -s "$app/MacOS/serein" "$out/bin/serein"

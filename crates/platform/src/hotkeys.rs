@@ -744,11 +744,11 @@ fn portal_id(action: KeybindAction) -> &'static str {
 #[cfg(target_os = "linux")]
 fn portal_description(action: KeybindAction) -> &'static str {
 	match action {
-		KeybindAction::PushToTalk => "Serein push to talk",
-		KeybindAction::PushToMute => "Serein push to mute",
-		KeybindAction::ToggleMute => "Toggle Serein microphone mute",
-		KeybindAction::ToggleDeafen => "Toggle Serein deafen",
-		_ => "Serein voice shortcut",
+		KeybindAction::PushToTalk => "DisIsCord push to talk",
+		KeybindAction::PushToMute => "DisIsCord push to mute",
+		KeybindAction::ToggleMute => "Toggle DisIsCord microphone mute",
+		KeybindAction::ToggleDeafen => "Toggle DisIsCord deafen",
+		_ => "DisIsCord voice shortcut",
 	}
 }
 

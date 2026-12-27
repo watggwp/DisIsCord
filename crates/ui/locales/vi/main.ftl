@@ -4233,21 +4233,21 @@ updates-shows-update-banner-on-top = trên cùng
 # Host-owned updater status
 updates-not-checked = Chưa kiểm tra bản cập nhật.
 updates-status-channel-not-checked = Chưa kiểm tra bản cập nhật trên kênh này.
-updates-status-demo-available = Bản xem trước thử nghiệm: đã có Serein 99.0.0. Không gửi yêu cầu mạng nào.
+updates-status-demo-available = Bản xem trước thử nghiệm: đã có DisIsCord 99.0.0. Không gửi yêu cầu mạng nào.
 updates-status-demo-ready = Bản xem trước thử nghiệm: bản cập nhật đã sẵn sàng để khởi động lại. Không tải xuống tệp nào.
 updates-status-demo-restart = Bản xem trước thử nghiệm: đã mô phỏng khởi động lại. Bản cài đặt không thay đổi.
 updates-status-preferences-required = Tải tùy chọn cập nhật hoặc chọn thiết lập cập nhật để bật kiểm tra.
 updates-status-downloaded = Đã tải xuống và xác minh bản cập nhật. Hãy khởi động lại khi bạn sẵn sàng.
-updates-status-ready = Bản cập nhật đã sẵn sàng. Đóng Serein để cài đặt và khởi động lại.
+updates-status-ready = Bản cập nhật đã sẵn sàng. Đóng DisIsCord để cài đặt và khởi động lại.
 updates-status-worker-stopped = Tiến trình cập nhật đã dừng. Vui lòng thử lại.
 updates-status-preparing = Đang chuẩn bị khởi động lại…
-updates-status-downloading = Đang tải xuống Serein { $version }…
+updates-status-downloading = Đang tải xuống DisIsCord { $version }…
 updates-status-rate-limited = Vui lòng đợi một phút giữa các lần kiểm tra cập nhật.
 updates-status-checking = Đang kiểm tra bản cập nhật…
 updates-status-up-to-date = DisIsCord đã là phiên bản mới nhất trên kênh này.
-updates-status-available-flatpak = Đã có Serein { $version }. Hãy cập nhật bằng `{ $command }` hoặc trung tâm phần mềm.
-updates-status-available-nix = Đã có Serein { $version }. Hãy cập nhật qua Nix.
-updates-status-available-command = Đã có Serein { $version }. Chạy `{ $command }` để cập nhật.
+updates-status-available-flatpak = Đã có DisIsCord { $version }. Hãy cập nhật bằng `{ $command }` hoặc trung tâm phần mềm.
+updates-status-available-nix = Đã có DisIsCord { $version }. Hãy cập nhật qua Nix.
+updates-status-available-command = Đã có DisIsCord { $version }. Chạy `{ $command }` để cập nhật.
 updates-status-available = Đã có DisIsCord { $version }.
 updates-status-failed = Cập nhật thất bại: { $detail }
 
@@ -4274,11 +4274,11 @@ updates-update-settings-copy-system-and-client-environment-details-formatted-for
 # Context: update_settings
 updates-update-settings-could-not-load-or-save-update-preferences-changes-may-not = Không thể tải hoặc lưu tùy chọn cập nhật. Những thay đổi có thể không tồn tại khi khởi động lại.
 # Context: update_settings
-updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS đang chạy một bản sao tạm thời của Serein, không phải bản sao trong thư mục Ứng dụng của bạn. Hãy thoát Serein, sau đó trong Finder chuyển Serein.app gốc (trong Tải xuống hoặc nơi đã giải nén bản tải xuống) vào Ứng dụng, hoặc chuyển nó ra ngoài rồi vào lại bằng Finder nếu nó đã ở trong Ứng dụng; bạn cũng có thể tải một bản sao mới từ trang phát hành của Serein và chuyển nó vào Ứng dụng. Không thay thế bản cài đặt mới hơn bằng bản tải xuống cũ hơn. Sau đó mở Serein từ Ứng dụng. Di chuyển ứng dụng trong khi Serein đang chạy, hoặc bằng lệnh Terminal, sẽ không có tác dụng.
+updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS đang chạy một bản sao tạm thời của DisIsCord, không phải bản sao trong thư mục Ứng dụng của bạn. Hãy thoát DisIsCord, sau đó trong Finder chuyển DisIsCord.app gốc (trong Tải xuống hoặc nơi đã giải nén bản tải xuống) vào Ứng dụng, hoặc chuyển nó ra ngoài rồi vào lại bằng Finder nếu nó đã ở trong Ứng dụng; bạn cũng có thể tải một bản sao mới từ trang phát hành của DisIsCord và chuyển nó vào Ứng dụng. Không thay thế bản cài đặt mới hơn bằng bản tải xuống cũ hơn. Sau đó mở DisIsCord từ Ứng dụng. Di chuyển ứng dụng trong khi DisIsCord đang chạy, hoặc bằng lệnh Terminal, sẽ không có tác dụng.
 # Context: update_settings
 updates-update-settings-download-update = Tải xuống bản cập nhật
 # Context: update_settings
-updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Tải xuống các bản cập nhật trong nền. Khởi động lại khi bạn đã sẵn sàng. Serein vẫn kiểm tra khi khởi động và định kỳ khi tính năng này tắt.
+updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Tải xuống các bản cập nhật trong nền. Khởi động lại khi bạn đã sẵn sàng. DisIsCord vẫn kiểm tra khi khởi động và định kỳ khi tính năng này tắt.
 # Context: update_settings
 updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be = Bản dựng sớm với những thay đổi mới nhất. Bản phát hành hàng đêm có thể kém tin cậy hơn.
 # Context: update_settings
@@ -4304,7 +4304,7 @@ updates-update-settings-release-channel = Kênh phát hành
 # Context: update_settings
 updates-update-settings-restart-to-update = Khởi động lại để cập nhật
 # Context: update_settings
-updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = Serein đã được cài đặt thông qua bản phân phối của bạn. Chạy cái này trong một thiết bị đầu cuối để cập nhật.
+updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = DisIsCord đã được cài đặt thông qua bản phân phối của bạn. Chạy cái này trong một thiết bị đầu cuối để cập nhật.
 # Context: update_settings
 updates-update-settings-save-diagnostics = Lưu chẩn đoán
 # Context: update_settings
@@ -4326,7 +4326,7 @@ updates-update-settings-log-warnings = Lỗi và cảnh báo
 # Context: update_settings
 updates-update-settings-open-folder = Mở thư mục
 # Context: update_settings
-updates-update-settings-the-log-folder-could-not-be-written = Không thể ghi thư mục nhật ký. Hãy kiểm tra thư mục dữ liệu của Serein và thử lại.
+updates-update-settings-the-log-folder-could-not-be-written = Không thể ghi thư mục nhật ký. Hãy kiểm tra thư mục dữ liệu của DisIsCord và thử lại.
 # Context: update_settings
 updates-update-settings-timings-stages-and-failures-in-one-local-file-no-account-channel-or = Thời gian, giai đoạn và lỗi trong một tệp nhật ký cục bộ. Dữ liệu tài khoản, kênh, tin nhắn và thông tin xác thực không bao giờ được ghi và không có gì được tải lên.
 # Context: update_log
@@ -4334,9 +4334,9 @@ updates-update-log-in-this-update = Trong bản cập nhật này
 # Context: update_settings
 updates-update-settings-update-checks-are-disabled-in-debug-builds = Kiểm tra cập nhật bị vô hiệu hóa trong bản dựng gỡ lỗi.
 
-updates-helper-exited-with-code = Trình trợ giúp cập nhật đã thoát trước khi sẵn sàng (mã thoát { $code }). Serein sẽ vẫn mở.
-updates-helper-exited = Trình trợ giúp cập nhật đã thoát trước khi sẵn sàng. Serein sẽ vẫn mở.
-updates-helper-did-not-start-within-seconds = Trình trợ giúp cập nhật không khởi động trong { $seconds } giây. Serein sẽ vẫn mở.
+updates-helper-exited-with-code = Trình trợ giúp cập nhật đã thoát trước khi sẵn sàng (mã thoát { $code }). DisIsCord sẽ vẫn mở.
+updates-helper-exited = Trình trợ giúp cập nhật đã thoát trước khi sẵn sàng. DisIsCord sẽ vẫn mở.
+updates-helper-did-not-start-within-seconds = Trình trợ giúp cập nhật không khởi động trong { $seconds } giây. DisIsCord sẽ vẫn mở.
 updates-helper-output = Đầu ra của trình trợ giúp: { $output }
 
 ## crates/ui/src/user_menu.rs
@@ -5108,7 +5108,7 @@ app-menu-bring-all-to-front = Đưa tất cả lên phía trước
 # Context: macos_menu_bar
 app-menu-help = Trợ giúp
 # Context: macos_menu_bar
-app-menu-github = Serein trên GitHub
+app-menu-github = DisIsCord trên GitHub
 # Context: macos_menu_bar
 app-menu-report-issue = Báo cáo sự cố…
 

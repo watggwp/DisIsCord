@@ -123,6 +123,7 @@ impl OwnApplication {
 			&& ![Some(binary), name, app_id].into_iter().flatten().any(|v| {
 				v.len() > 256
 					|| v.to_ascii_lowercase().contains("serein")
+					|| v.to_ascii_lowercase().contains("disiscord")
 					|| v.eq_ignore_ascii_case("rustcord")
 			})
 	}
@@ -527,7 +528,7 @@ impl Native {
 			}
 			native.context = pulse::pa_context_new(
 				pulse::pa_mainloop_get_api(native.mainloop),
-				c"Serein screen audio".as_ptr(),
+				c"DisIsCord screen audio".as_ptr(),
 			);
 			if native.context.is_null()
 				|| pulse::pa_context_connect(
@@ -645,7 +646,7 @@ impl Capture {
 		let stream = unsafe {
 			pulse::pa_stream_new(
 				native.context,
-				c"Serein isolated screen audio".as_ptr(),
+				c"DisIsCord isolated screen audio".as_ptr(),
 				&spec,
 				null(),
 			)
@@ -1393,6 +1394,7 @@ pub(super) fn check_isolation() {
 	assert!(!own.allows(Some("42"), Some("renamed-client"), None, None));
 	assert!(!own.allows(Some("999"), Some("serein"), None, None));
 	assert!(!own.allows(Some("999"), Some("other"), Some("Serein call"), None));
+	assert!(!own.allows(Some("999"), Some("other"), Some("DisIsCord call"), None));
 	// PipeWire's PulseAudio server reports itself as the process of a proxied CPAL client, so
 	// only the client name still carries our own process ID (issue #1041).
 	assert!(!own.allows(

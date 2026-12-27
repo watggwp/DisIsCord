@@ -12,7 +12,11 @@ case "$arch" in
     export CFLAGS="${CFLAGS:+$CFLAGS }-msse2"
     export CXXFLAGS="${CXXFLAGS:+$CXXFLAGS }-msse2"
     ;;
-  armhf) host=armv7-unknown-linux-gnueabihf ;;
+  armhf)
+    host=armv7-unknown-linux-gnueabihf
+    # Keep the ARMv7 hard-float baseline on devices that lack NEON.
+    export CMAKE_TOOLCHAIN_FILE_armv7_unknown_linux_gnueabihf="$PWD/packaging/linux/armhf-opus.cmake"
+    ;;
   *) exit 2 ;;
 esac
 bash packaging/linux/install-build-deps.sh
@@ -23,18 +27,20 @@ cargo build --locked --release --target "$host" -p serein --bin serein
 exe="target/$host/release/serein"
 root=$(mktemp -d)
 install -Dm755 "$exe" "$root/usr/bin/disiscord"
-install -Dm644 packaging/windows/karachat.png "$root/usr/share/pixmaps/disiscord.png"
+install -Dm644 assets/brand/disiscord-window.png "$root/usr/share/pixmaps/disiscord.png"
 install -d "$root/usr/share/applications" "$root/DEBIAN" "$root/usr/share/doc/disiscord" "$root/debian"
-cat > "$root/usr/share/applications/disiscord.desktop" <<'DESKTOP'
+desktop_entry="$root/usr/share/applications/local.karamail.karachat.desktop"
+cat > "$desktop_entry" <<'DESKTOP'
 [Desktop Entry]
 Type=Application
 Name=DisIsCord
 Exec=disiscord
 Icon=disiscord
+StartupWMClass=local.karamail.karachat
 Terminal=false
 Categories=Network;InstantMessaging;
 DESKTOP
-desktop-file-validate "$root/usr/share/applications/disiscord.desktop"
+desktop-file-validate "$desktop_entry"
 cp LICENSE-* THIRD_PARTY_NOTICES.md assets/fonts/NotoSansThai-OFL.txt "$root/usr/share/doc/disiscord/"
 touch "$root/debian/control"
 deps=$(cd "$root" && dpkg-shlibdeps -O usr/bin/disiscord)

@@ -50,7 +50,7 @@ fn sign_in_text(language: ui::i18n::Language, status: &str) -> String {
 			"sign-in-status-switch-failed"
 		}
 		"Login saved in the OS credential store" => "sign-in-status-stored",
-		"No OS keyring found. The login is saved in a private file in Serein's data folder." => {
+		"No OS keyring found. The login is saved in a private file in DisIsCord's data folder." => {
 			"sign-in-status-file"
 		}
 		"Could not save the login. You will need to sign in again next time." => {
@@ -1323,7 +1323,7 @@ fn settings_button(ui: &mut egui::Ui, hint: &str, update: bool) -> egui::Respons
 	response.on_hover_text(hint)
 }
 
-/// The Serein mark on a solid accent tile; one shape at every size, no halo.
+/// The DisIsCord mark on a solid accent tile; one shape at every size, no halo.
 fn app_mark(ui: &mut egui::Ui, size: f32) {
 	let p = ui::design::palette(ui);
 	let (mark, _) = ui.allocate_exact_size(egui::Vec2::splat(size), egui::Sense::hover());
@@ -1331,7 +1331,7 @@ fn app_mark(ui: &mut egui::Ui, size: f32) {
 		.rect_filled(mark, (size * 0.25).round() as u8, p.accent);
 	ui::icons::paint(
 		ui.painter(),
-		ui::icons::Icon::Serein,
+		ui::icons::Icon::DisIsCord,
 		mark.shrink(size * 0.24),
 		p.accent_text,
 	);

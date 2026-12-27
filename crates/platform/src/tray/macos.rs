@@ -8,9 +8,9 @@ use objc2_foundation::{
 };
 use std::{cell::RefCell, sync::Arc};
 
-/// Serein's own mark, rasterized from `assets/brand/serein-mark.svg` as a menu bar template:
+/// DisIsCord's mark, rasterized from `assets/brand/disiscord-mark.svg` as a menu bar template:
 /// only its alpha matters, so macOS tints it for light, dark and highlighted menu bars.
-const MARK: &[u8] = include_bytes!("../../../../assets/brand/serein-tray.png");
+const MARK: &[u8] = include_bytes!("../../../../assets/brand/disiscord-tray.png");
 /// Menu bar images are measured in points; the render is larger so Retina scales stay sharp.
 const MARK_POINTS: f64 = 15.0;
 
@@ -121,9 +121,9 @@ impl Tray {
 			image.setSize(NSSize::new(MARK_POINTS, MARK_POINTS));
 			button.setImage(Some(&image));
 		} else {
-			button.setTitle(ns_string!("Serein"));
+			button.setTitle(ns_string!("DisIsCord"));
 		}
-		button.setToolTip(Some(ns_string!("Serein")));
+		button.setToolTip(Some(ns_string!("DisIsCord")));
 		tray.fill(mtm);
 		tray.item.setMenu(Some(&tray.menu));
 		Ok(tray)

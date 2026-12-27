@@ -75,9 +75,5 @@ The menu, channel settings and split-chat glyphs are unmodified Phosphor `bookma
 The Stage glyphs are unmodified Phosphor `hand-palm-fill.svg` and `microphone-stage-fill.svg`, fetched
 from the same pinned 2.1.1 package on December 22, 2026.
 
-The `serein-mark` cell is our own artwork, not an upstream icon: it is the solid silhouette of
-the Serein chat-wave from `assets/brand/serein-mark.svg`, trimmed to its bounding box so it
-matches Phosphor's glyph weight in the cell. It replaced the Discord brand mark that previously
-occupied cell 58; no third-party application logo is bundled any more. `tools/generate-icons.py`
-pins its SHA-256 like every upstream source and rasterizes it from the repository rather than a
-package mirror.
+The `disiscord-mark` cell is generated from `assets/brand/disiscord-mark.svg`.
+The atlas generator pins its SHA-256 and keeps it at cell 58 for the tray.

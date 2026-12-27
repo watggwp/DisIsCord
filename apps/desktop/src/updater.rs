@@ -1026,7 +1026,7 @@ fn select_release(
 			release.tag_name
 		);
 		if asset.browser_download_url != expected {
-			return Err("The asset is not from the Serein release repository.".into());
+			return Err("The asset is not from the DisIsCord release repository.".into());
 		}
 		Ok(asset.clone())
 	};

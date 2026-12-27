@@ -4176,21 +4176,21 @@ updates-shows-update-banner-on-top = oben
 # Host-owned updater status
 updates-not-checked = Es wurde noch nicht nach Updates gesucht.
 updates-status-channel-not-checked = In diesem Kanal wurde noch nicht nach Updates gesucht.
-updates-status-demo-available = Testvorschau: Serein 99.0.0 ist verfügbar. Es wurde keine Netzwerkanfrage gesendet.
+updates-status-demo-available = Testvorschau: DisIsCord 99.0.0 ist verfügbar. Es wurde keine Netzwerkanfrage gesendet.
 updates-status-demo-ready = Testvorschau: Das Update ist zum Neustart bereit. Es wurden keine Dateien heruntergeladen.
 updates-status-demo-restart = Testvorschau: Neustart simuliert. Die Installation wurde nicht verändert.
 updates-status-preferences-required = Lade die Update-Einstellungen oder lege sie fest, um die Suche zu aktivieren.
-updates-status-downloaded = Das Update wurde heruntergeladen und geprüft. Starte Serein neu, wenn es dir passt.
-updates-status-ready = Das Update ist bereit. Schließe Serein zur Installation und zum Neustart.
+updates-status-downloaded = Das Update wurde heruntergeladen und geprüft. Starte DisIsCord neu, wenn es dir passt.
+updates-status-ready = Das Update ist bereit. Schließe DisIsCord zur Installation und zum Neustart.
 updates-status-worker-stopped = Der Update-Prozess wurde beendet. Versuche es erneut.
 updates-status-preparing = Neustart wird vorbereitet…
-updates-status-downloading = Serein { $version } wird heruntergeladen…
+updates-status-downloading = DisIsCord { $version } wird heruntergeladen…
 updates-status-rate-limited = Warte eine Minute zwischen Update-Prüfungen.
 updates-status-checking = Suche nach Updates…
 updates-status-up-to-date = DisIsCord ist in diesem Kanal auf dem neuesten Stand.
-updates-status-available-flatpak = Serein { $version } ist verfügbar. Aktualisiere mit `{ $command }` oder über deine Softwareverwaltung.
-updates-status-available-nix = Serein { $version } ist verfügbar. Aktualisiere über Nix.
-updates-status-available-command = Serein { $version } ist verfügbar. Führe `{ $command }` aus, um zu aktualisieren.
+updates-status-available-flatpak = DisIsCord { $version } ist verfügbar. Aktualisiere mit `{ $command }` oder über deine Softwareverwaltung.
+updates-status-available-nix = DisIsCord { $version } ist verfügbar. Aktualisiere über Nix.
+updates-status-available-command = DisIsCord { $version } ist verfügbar. Führe `{ $command }` aus, um zu aktualisieren.
 updates-status-available = DisIsCord { $version } ist verfügbar.
 updates-status-failed = Update fehlgeschlagen: { $detail }
 
@@ -4217,11 +4217,11 @@ updates-update-settings-copy-system-and-client-environment-details-formatted-for
 # Context: update_settings
 updates-update-settings-could-not-load-or-save-update-preferences-changes-may-not = Update-Einstellungen konnten nicht geladen oder gespeichert werden. Änderungen überstehen den Neustart möglicherweise nicht.
 # Context: update_settings
-updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS führt eine temporäre Kopie von Serein aus, nicht die Kopie in Ihrem Ordner „Programme“. Beenden Sie Serein und verschieben Sie dann im Finder die ursprüngliche Serein.app (in „Downloads“ oder dort, wo das Archiv entpackt wurde) in „Programme“; wenn sie bereits in „Programme“ liegt, verschieben Sie sie im Finder heraus und wieder zurück. Alternativ können Sie eine frische Kopie von der Serein-Releases-Seite herunterladen und in „Programme“ verschieben. Ersetzen Sie eine neuere Installation nicht durch einen älteren Download. Öffnen Sie Serein danach aus „Programme“. Ein Verschieben bei laufendem Serein oder mit Terminal-Befehlen hilft nicht.
+updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS führt eine temporäre Kopie von DisIsCord aus, nicht die Kopie in Ihrem Ordner „Programme“. Beenden Sie DisIsCord und verschieben Sie dann im Finder die ursprüngliche DisIsCord.app (in „Downloads“ oder dort, wo das Archiv entpackt wurde) in „Programme“; wenn sie bereits in „Programme“ liegt, verschieben Sie sie im Finder heraus und wieder zurück. Alternativ können Sie eine frische Kopie von der DisIsCord-Releases-Seite herunterladen und in „Programme“ verschieben. Ersetzen Sie eine neuere Installation nicht durch einen älteren Download. Öffnen Sie DisIsCord danach aus „Programme“. Ein Verschieben bei laufendem DisIsCord oder mit Terminal-Befehlen hilft nicht.
 # Context: update_settings
 updates-update-settings-download-update = Update herunterladen
 # Context: update_settings
-updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Updates im Hintergrund herunterladen. Starte Serein neu, wenn es für dich passt. Ist die Funktion aus, sucht Serein trotzdem beim Start und in regelmäßigen Abständen nach Updates.
+updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Updates im Hintergrund herunterladen. Starte DisIsCord neu, wenn es für dich passt. Ist die Funktion aus, sucht DisIsCord trotzdem beim Start und in regelmäßigen Abständen nach Updates.
 # Context: update_settings
 updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be = Nightly-Builds enthalten die neuesten Änderungen und können weniger stabil sein.
 # Context: update_settings
@@ -4247,7 +4247,7 @@ updates-update-settings-release-channel = Release-Kanal
 # Context: update_settings
 updates-update-settings-restart-to-update = Zum Aktualisieren neu starten
 # Context: update_settings
-updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = Serein wurde über deine Distribution installiert. Führe den Befehl im Terminal aus, um Serein zu aktualisieren.
+updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = DisIsCord wurde über deine Distribution installiert. Führe den Befehl im Terminal aus, um DisIsCord zu aktualisieren.
 # Context: update_settings
 updates-update-settings-save-diagnostics = Diagnose speichern
 # Context: update_settings
@@ -4269,7 +4269,7 @@ updates-update-settings-log-warnings = Fehler und Warnungen
 # Context: update_settings
 updates-update-settings-open-folder = Ordner öffnen
 # Context: update_settings
-updates-update-settings-the-log-folder-could-not-be-written = Der Protokollordner konnte nicht geschrieben werden. Prüfe Sereins Datenordner und versuche es erneut.
+updates-update-settings-the-log-folder-could-not-be-written = Der Protokollordner konnte nicht geschrieben werden. Prüfe DisIsCord Datenordner und versuche es erneut.
 # Context: update_settings
 updates-update-settings-timings-stages-and-failures-in-one-local-file-no-account-channel-or = Zeitangaben, Phasen und Fehler in einer lokalen Protokolldatei. Konto-, Kanal-, Nachrichten- und Anmeldedaten werden nie geschrieben, und nichts wird hochgeladen.
 # Context: update_log
@@ -4277,9 +4277,9 @@ updates-update-log-in-this-update = In diesem Update
 # Context: update_settings
 updates-update-settings-update-checks-are-disabled-in-debug-builds = Update-Prüfungen sind in Debug-Builds deaktiviert.
 
-updates-helper-exited-with-code = Der Update-Assistent wurde beendet, bevor er bereit war (Exit-Code { $code }). Serein bleibt geöffnet.
-updates-helper-exited = Der Update-Assistent wurde beendet, bevor er bereit war. Serein bleibt geöffnet.
-updates-helper-did-not-start-within-seconds = Der Update-Assistent wurde nicht innerhalb von { $seconds } Sekunden gestartet. Serein bleibt geöffnet.
+updates-helper-exited-with-code = Der Update-Assistent wurde beendet, bevor er bereit war (Exit-Code { $code }). DisIsCord bleibt geöffnet.
+updates-helper-exited = Der Update-Assistent wurde beendet, bevor er bereit war. DisIsCord bleibt geöffnet.
+updates-helper-did-not-start-within-seconds = Der Update-Assistent wurde nicht innerhalb von { $seconds } Sekunden gestartet. DisIsCord bleibt geöffnet.
 updates-helper-output = Assistentenausgabe: { $output }
 
 ## crates/ui/src/user_menu.rs
@@ -5057,7 +5057,7 @@ app-menu-bring-all-to-front = Alle nach vorne bringen
 # Context: macos_menu_bar
 app-menu-help = Hilfe
 # Context: macos_menu_bar
-app-menu-github = Serein auf GitHub
+app-menu-github = DisIsCord auf GitHub
 # Context: macos_menu_bar
 app-menu-report-issue = Problem melden…
 

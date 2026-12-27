@@ -1,4 +1,4 @@
-<p align="center"><img src="packaging/windows/karachat.png" width="104" height="104" alt="โลโก้ DisIsCord"></p>
+<p align="center"><img src="assets/brand/disiscord.png" width="104" height="104" alt="โลโก้ DisIsCord"></p>
 
 # DisIsCord
 

@@ -833,7 +833,7 @@ mod tests {
 			assert_eq!(fallback[0].name, "usercmd");
 			assert_eq!(
 				partial.map(|failure| failure.label()),
-				Some("Discord sent a response Serein cannot read."),
+				Some("Discord sent a response DisIsCord cannot read."),
 				"a dropped channel index is surfaced, not hidden"
 			);
 			// Account-only discovery that fails: error, not an empty catalog.

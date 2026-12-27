@@ -4059,21 +4059,21 @@ updates-shows-update-banner-on-top = 上に
 # Host-owned updater status
 updates-not-checked = まだアップデートを確認していません。
 updates-status-channel-not-checked = このチャンネルではまだアップデートを確認していません。
-updates-status-demo-available = テストプレビュー：Serein 99.0.0 が利用可能です。ネットワーク要求は送信されていません。
+updates-status-demo-available = テストプレビュー：DisIsCord 99.0.0 が利用可能です。ネットワーク要求は送信されていません。
 updates-status-demo-ready = テストプレビュー：アップデートの再起動準備ができました。ファイルはダウンロードされていません。
 updates-status-demo-restart = テストプレビュー：再起動をシミュレートしました。インストールは変更されていません。
 updates-status-preferences-required = 確認を有効にするには、アップデート設定を読み込むか設定を選択してください。
 updates-status-downloaded = アップデートのダウンロードと検証が完了しました。都合のよいときに再起動してください。
-updates-status-ready = アップデートの準備ができました。Serein を終了してインストールし、再起動してください。
+updates-status-ready = アップデートの準備ができました。DisIsCord を終了してインストールし、再起動してください。
 updates-status-worker-stopped = アップデート処理が停止しました。もう一度お試しください。
 updates-status-preparing = 再起動の準備中…
-updates-status-downloading = Serein { $version } をダウンロード中…
+updates-status-downloading = DisIsCord { $version } をダウンロード中…
 updates-status-rate-limited = アップデートの再確認まで1分間お待ちください。
 updates-status-checking = アップデートを確認中…
 updates-status-up-to-date = このチャンネルの DisIsCord は最新です。
-updates-status-available-flatpak = Serein { $version } が利用可能です。`{ $command }` またはソフトウェアセンターで更新してください。
-updates-status-available-nix = Serein { $version } が利用可能です。Nix で更新してください。
-updates-status-available-command = Serein { $version } が利用可能です。`{ $command }` を実行して更新してください。
+updates-status-available-flatpak = DisIsCord { $version } が利用可能です。`{ $command }` またはソフトウェアセンターで更新してください。
+updates-status-available-nix = DisIsCord { $version } が利用可能です。Nix で更新してください。
+updates-status-available-command = DisIsCord { $version } が利用可能です。`{ $command }` を実行して更新してください。
 updates-status-available = DisIsCord { $version } が利用可能です。
 updates-status-failed = アップデートに失敗しました：{ $detail }
 
@@ -4100,11 +4100,11 @@ updates-update-settings-copy-system-and-client-environment-details-formatted-for
 # Context: update_settings
 updates-update-settings-could-not-load-or-save-update-preferences-changes-may-not = 更新設定をロードまたは保存できませんでした。変更は再起動後に存続しない可能性があります。
 # Context: update_settings
-updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS は「アプリケーション」フォルダー内のコピーではなく、Serein の一時コピーを実行しています。Serein を終了し、Finder で元の Serein.app（ダウンロードフォルダー内、またはダウンロードを展開した場所）を「アプリケーション」フォルダーに移動してください。すでに「アプリケーション」にある場合は、Finder でいったん外に出してから戻してください。また、Serein のリリースページから新しいコピーをダウンロードして「アプリケーション」フォルダーに移動することもできます。新しいインストールを古いダウンロードで置き換えないでください。その後、「アプリケーション」から Serein を開いてください。Serein の実行中にアプリを移動したり、ターミナルコマンドで移動したりしても効果はありません。
+updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS は「アプリケーション」フォルダー内のコピーではなく、DisIsCord の一時コピーを実行しています。DisIsCord を終了し、Finder で元の DisIsCord.app（ダウンロードフォルダー内、またはダウンロードを展開した場所）を「アプリケーション」フォルダーに移動してください。すでに「アプリケーション」にある場合は、Finder でいったん外に出してから戻してください。また、DisIsCord のリリースページから新しいコピーをダウンロードして「アプリケーション」フォルダーに移動することもできます。新しいインストールを古いダウンロードで置き換えないでください。その後、「アプリケーション」から DisIsCord を開いてください。DisIsCord の実行中にアプリを移動したり、ターミナルコマンドで移動したりしても効果はありません。
 # Context: update_settings
 updates-update-settings-download-update = アップデートをダウンロード
 # Context: update_settings
-updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = バックグラウンドでアップデートをダウンロードします。準備ができたら再起動します。 Serein は起動時と、これがオフの場合でも定期的にチェックします。
+updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = バックグラウンドでアップデートをダウンロードします。準備ができたら再起動します。 DisIsCord は起動時と、これがオフの場合でも定期的にチェックします。
 # Context: update_settings
 updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be = 最新の変更を加えた初期のビルド。夜間リリースは信頼性が低くなる可能性があります。
 # Context: update_settings
@@ -4130,7 +4130,7 @@ updates-update-settings-release-channel = リリースチャンネル
 # Context: update_settings
 updates-update-settings-restart-to-update = 更新するには再起動してください
 # Context: update_settings
-updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = Serein はディストリビューション経由でインストールされました。ターミナルでこれを実行して更新します。
+updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = DisIsCord はディストリビューション経由でインストールされました。ターミナルでこれを実行して更新します。
 # Context: update_settings
 updates-update-settings-save-diagnostics = 診断を保存
 # Context: update_settings
@@ -4152,7 +4152,7 @@ updates-update-settings-log-warnings = エラーと警告
 # Context: update_settings
 updates-update-settings-open-folder = フォルダーを開く
 # Context: update_settings
-updates-update-settings-the-log-folder-could-not-be-written = ログフォルダーに書き込めませんでした。Serein のデータフォルダーを確認して、もう一度お試しください。
+updates-update-settings-the-log-folder-could-not-be-written = ログフォルダーに書き込めませんでした。DisIsCord のデータフォルダーを確認して、もう一度お試しください。
 # Context: update_settings
 updates-update-settings-timings-stages-and-failures-in-one-local-file-no-account-channel-or = タイミング、段階、失敗を 1 つのローカルログファイルに記録します。アカウント、チャンネル、メッセージ、認証情報は書き込まれず、どこにも送信されません。
 # Context: update_log
@@ -4160,9 +4160,9 @@ updates-update-log-in-this-update = このアップデート
 # Context: update_settings
 updates-update-settings-update-checks-are-disabled-in-debug-builds = デバッグ ビルドでは更新チェックが無効になります。
 
-updates-helper-exited-with-code = アップデートヘルパーが準備できる前に終了しました（終了コード { $code }）。Serein は開いたままになります。
-updates-helper-exited = アップデートヘルパーが準備できる前に終了しました。Serein は開いたままになります。
-updates-helper-did-not-start-within-seconds = アップデートヘルパーは { $seconds } 秒以内に開始しませんでした。Serein は開いたままになります。
+updates-helper-exited-with-code = アップデートヘルパーが準備できる前に終了しました（終了コード { $code }）。DisIsCord は開いたままになります。
+updates-helper-exited = アップデートヘルパーが準備できる前に終了しました。DisIsCord は開いたままになります。
+updates-helper-did-not-start-within-seconds = アップデートヘルパーは { $seconds } 秒以内に開始しませんでした。DisIsCord は開いたままになります。
 updates-helper-output = ヘルパーの出力：{ $output }
 
 ## crates/ui/src/user_menu.rs
@@ -4799,7 +4799,7 @@ app-menu-bring-all-to-front = すべてを手前に移動
 # Context: macos_menu_bar
 app-menu-help = ヘルプ
 # Context: macos_menu_bar
-app-menu-github = GitHubのSerein
+app-menu-github = GitHubのDisIsCord
 # Context: macos_menu_bar
 app-menu-report-issue = 問題を報告…
 

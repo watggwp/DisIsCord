@@ -4122,21 +4122,21 @@ updates-shows-update-banner-on-top = 맨 위
 # Host-owned updater status
 updates-not-checked = 아직 업데이트를 확인하지 않았습니다.
 updates-status-channel-not-checked = 이 채널에서는 아직 업데이트를 확인하지 않았습니다.
-updates-status-demo-available = 테스트 미리 보기: Serein 99.0.0을 사용할 수 있습니다. 네트워크 요청을 보내지 않았습니다.
+updates-status-demo-available = 테스트 미리 보기: DisIsCord 99.0.0을 사용할 수 있습니다. 네트워크 요청을 보내지 않았습니다.
 updates-status-demo-ready = 테스트 미리 보기: 업데이트를 위해 다시 시작할 준비가 되었습니다. 다운로드된 파일은 없습니다.
 updates-status-demo-restart = 테스트 미리 보기: 다시 시작을 시뮬레이션했습니다. 설치는 변경되지 않았습니다.
 updates-status-preferences-required = 업데이트 확인을 활성화하려면 업데이트 기본 설정을 불러오거나 설정을 선택하세요.
 updates-status-downloaded = 업데이트를 다운로드하고 검증했습니다. 준비되면 다시 시작하세요.
-updates-status-ready = 업데이트 준비가 완료되었습니다. 설치하고 다시 시작하려면 Serein을 종료하세요.
+updates-status-ready = 업데이트 준비가 완료되었습니다. 설치하고 다시 시작하려면 DisIsCord을 종료하세요.
 updates-status-worker-stopped = 업데이트 작업이 중단되었습니다. 다시 시도하세요.
 updates-status-preparing = 다시 시작 준비 중…
-updates-status-downloading = Serein { $version } 다운로드 중…
+updates-status-downloading = DisIsCord { $version } 다운로드 중…
 updates-status-rate-limited = 업데이트를 다시 확인하기 전에 1분 동안 기다리세요.
 updates-status-checking = 업데이트 확인 중…
 updates-status-up-to-date = 이 채널의 DisIsCord은 최신 버전입니다.
-updates-status-available-flatpak = Serein { $version }을 사용할 수 있습니다. `{ $command }` 또는 소프트웨어 센터로 업데이트하세요.
-updates-status-available-nix = Serein { $version }을 사용할 수 있습니다. Nix를 통해 업데이트하세요.
-updates-status-available-command = Serein { $version }을 사용할 수 있습니다. `{ $command }`를 실행해 업데이트하세요.
+updates-status-available-flatpak = DisIsCord { $version }을 사용할 수 있습니다. `{ $command }` 또는 소프트웨어 센터로 업데이트하세요.
+updates-status-available-nix = DisIsCord { $version }을 사용할 수 있습니다. Nix를 통해 업데이트하세요.
+updates-status-available-command = DisIsCord { $version }을 사용할 수 있습니다. `{ $command }`를 실행해 업데이트하세요.
 updates-status-available = DisIsCord { $version }을 사용할 수 있습니다.
 updates-status-failed = 업데이트 실패: { $detail }
 
@@ -4163,7 +4163,7 @@ updates-update-settings-copy-system-and-client-environment-details-formatted-for
 # Context: update_settings
 updates-update-settings-could-not-load-or-save-update-preferences-changes-may-not = 업데이트 설정을 불러오거나 저장하지 못했습니다. 다시 시작하면 변경 사항이 유지되지 않을 수 있습니다.
 # Context: update_settings
-updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS는 응용 프로그램 폴더의 복사본이 아닌 Serein의 임시 복사본을 실행 중입니다. Serein을 종료한 뒤 Finder에서 원래 Serein.app(다운로드 폴더나 다운로드 압축을 푼 위치)을 응용 프로그램 폴더로 이동하거나, 이미 응용 프로그램 폴더에 있다면 Finder에서 밖으로 옮겼다가 다시 넣으세요. Serein 릴리스 페이지에서 새 복사본을 다운로드해 응용 프로그램 폴더로 이동할 수도 있습니다. 더 새로운 설치를 오래된 다운로드로 교체하지 마세요. 그런 다음 응용 프로그램에서 Serein을 여세요. Serein이 실행 중일 때 앱을 이동하거나 터미널 명령으로 이동해도 도움이 되지 않습니다.
+updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS는 응용 프로그램 폴더의 복사본이 아닌 DisIsCord의 임시 복사본을 실행 중입니다. DisIsCord을 종료한 뒤 Finder에서 원래 DisIsCord.app(다운로드 폴더나 다운로드 압축을 푼 위치)을 응용 프로그램 폴더로 이동하거나, 이미 응용 프로그램 폴더에 있다면 Finder에서 밖으로 옮겼다가 다시 넣으세요. DisIsCord 릴리스 페이지에서 새 복사본을 다운로드해 응용 프로그램 폴더로 이동할 수도 있습니다. 더 새로운 설치를 오래된 다운로드로 교체하지 마세요. 그런 다음 응용 프로그램에서 DisIsCord을 여세요. DisIsCord이 실행 중일 때 앱을 이동하거나 터미널 명령으로 이동해도 도움이 되지 않습니다.
 # Context: update_settings
 updates-update-settings-download-update = 업데이트 다운로드
 # Context: update_settings
@@ -4193,7 +4193,7 @@ updates-update-settings-release-channel = 릴리스 채널
 # Context: update_settings
 updates-update-settings-restart-to-update = 다시 시작해 업데이트
 # Context: update_settings
-updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = 배포판을 통해 Serein이 설치되었습니다. 터미널에서 이 명령어를 실행해 업데이트하세요.
+updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = 배포판을 통해 DisIsCord이 설치되었습니다. 터미널에서 이 명령어를 실행해 업데이트하세요.
 # Context: update_settings
 updates-update-settings-save-diagnostics = 진단 정보 저장
 # Context: update_settings
@@ -4215,7 +4215,7 @@ updates-update-settings-log-warnings = 오류 및 경고
 # Context: update_settings
 updates-update-settings-open-folder = 폴더 열기
 # Context: update_settings
-updates-update-settings-the-log-folder-could-not-be-written = 로그 폴더에 기록하지 못했습니다. Serein의 데이터 폴더를 확인하고 다시 시도하세요.
+updates-update-settings-the-log-folder-could-not-be-written = 로그 폴더에 기록하지 못했습니다. DisIsCord의 데이터 폴더를 확인하고 다시 시도하세요.
 # Context: update_settings
 updates-update-settings-timings-stages-and-failures-in-one-local-file-no-account-channel-or = 소요 시간, 단계, 실패 정보를 하나의 로컬 로그 파일에 기록합니다. 계정, 채널, 메시지, 자격 증명 데이터는 기록하지 않으며 업로드하지 않습니다.
 # Context: update_log
@@ -4223,9 +4223,9 @@ updates-update-log-in-this-update = 이 업데이트
 # Context: update_settings
 updates-update-settings-update-checks-are-disabled-in-debug-builds = 디버그 빌드에서는 업데이트 확인이 비활성화됩니다.
 
-updates-helper-exited-with-code = 업데이트 도우미가 준비되기 전에 종료되었습니다(종료 코드 { $code }). Serein은 열린 상태로 유지됩니다.
-updates-helper-exited = 업데이트 도우미가 준비되기 전에 종료되었습니다. Serein은 열린 상태로 유지됩니다.
-updates-helper-did-not-start-within-seconds = 업데이트 도우미가 { $seconds }초 이내에 시작되지 않았습니다. Serein은 열린 상태로 유지됩니다.
+updates-helper-exited-with-code = 업데이트 도우미가 준비되기 전에 종료되었습니다(종료 코드 { $code }). DisIsCord은 열린 상태로 유지됩니다.
+updates-helper-exited = 업데이트 도우미가 준비되기 전에 종료되었습니다. DisIsCord은 열린 상태로 유지됩니다.
+updates-helper-did-not-start-within-seconds = 업데이트 도우미가 { $seconds }초 이내에 시작되지 않았습니다. DisIsCord은 열린 상태로 유지됩니다.
 updates-helper-output = 도우미 출력: { $output }
 
 ## crates/ui/src/user_menu.rs
@@ -4985,7 +4985,7 @@ app-menu-bring-all-to-front = 모두 앞으로 가져오기
 # Context: macos_menu_bar
 app-menu-help = 도움말
 # Context: macos_menu_bar
-app-menu-github = GitHub의 Serein
+app-menu-github = GitHub의 DisIsCord
 # Context: macos_menu_bar
 app-menu-report-issue = 문제 신고…
 

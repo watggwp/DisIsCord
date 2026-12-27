@@ -78,7 +78,7 @@ pub enum Icon {
 	Copy,
 	Verified,
 	Calendar,
-	Serein,
+	DisIsCord,
 	File,
 	FileImage,
 	FilePdf,
@@ -234,7 +234,7 @@ impl Icon {
 		Icon::Copy,
 		Icon::Verified,
 		Icon::Calendar,
-		Icon::Serein,
+		Icon::DisIsCord,
 		Icon::File,
 		Icon::FileImage,
 		Icon::FilePdf,
@@ -385,7 +385,7 @@ impl Icon {
 			Icon::Copy => "copy",
 			Icon::Verified => "seal-check",
 			Icon::Calendar => "calendar-blank",
-			Icon::Serein => "serein-mark",
+			Icon::DisIsCord => "disiscord-mark",
 			Icon::File => "file",
 			Icon::FileImage => "file-image",
 			Icon::FilePdf => "file-pdf",
@@ -542,21 +542,6 @@ fn layer(ctx: &egui::Context, cell: u32) -> TextureHandle {
 /// Paint `icon` centred in `rect` with `color`.
 pub fn paint(painter: &egui::Painter, icon: Icon, rect: Rect, color: Color32) {
 	let size = rect.width().min(rect.height());
-	if icon == Icon::Serein {
-		// D-shaped speech mark with a signal dot.
-		let origin = rect.center() - Vec2::splat(size * 0.5);
-		let point = |x: f32, y: f32| origin + egui::vec2(x, y) * size;
-		let stroke = egui::Stroke::new(size * 0.10, color);
-		let mut points = vec![point(0.30, 0.76), point(0.30, 0.24)];
-		for step in 0..=20 {
-			let angle = std::f32::consts::PI * (step as f32 / 20.0 - 0.5);
-			points.push(point(0.47 + 0.26 * angle.cos(), 0.50 + 0.26 * angle.sin()));
-		}
-		points.push(point(0.30, 0.76));
-		painter.add(egui::Shape::line(points, stroke));
-		painter.circle_filled(point(0.49, 0.50), size * 0.05, color);
-		return;
-	}
 	let ppp = painter.pixels_per_point();
 	let drawn = size * (CELL / GLYPH);
 	let rect = Rect::from_center_size(rect.center(), Vec2::splat(drawn)).round_to_pixels(ppp);

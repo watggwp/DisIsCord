@@ -54,7 +54,7 @@ pub enum Status {
 impl Status {
 	pub fn label(self) -> &'static str {
 		match self {
-			Self::Disabled => "System notifications are off in Serein settings.",
+			Self::Disabled => "System notifications are off in DisIsCord settings.",
 			Self::Enabling => "Checking system notification permission…",
 			Self::Ready => "",
 			Self::Denied => "System notifications are disabled in your OS settings.",
@@ -64,7 +64,7 @@ impl Status {
 			Self::Unavailable => {
 				#[cfg(target_os = "macos")]
 				{
-					"System notifications unavailable. Run the packaged Serein.app and check System Settings > Notifications."
+					"System notifications unavailable. Run the packaged DisIsCord.app and check System Settings > Notifications."
 				}
 				#[cfg(target_os = "windows")]
 				{

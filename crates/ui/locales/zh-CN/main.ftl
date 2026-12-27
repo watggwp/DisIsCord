@@ -4194,21 +4194,21 @@ updates-shows-update-banner-on-top = 最上层
 # Host-owned updater status
 updates-not-checked = 尚未检查更新。
 updates-status-channel-not-checked = 尚未检查此频道的更新。
-updates-status-demo-available = 测试预览：Serein 99.0.0 已可用。未发送网络请求。
+updates-status-demo-available = 测试预览：DisIsCord 99.0.0 已可用。未发送网络请求。
 updates-status-demo-ready = 测试预览：更新已准备就绪，可以重启。未下载任何文件。
 updates-status-demo-restart = 测试预览：已模拟重启。安装未发生更改。
 updates-status-preferences-required = 请加载更新偏好设置或选择更新设置以启用检查。
 updates-status-downloaded = 更新已下载并验证。请在方便时重启。
-updates-status-ready = 更新已准备就绪。请关闭 Serein 以安装并重启。
+updates-status-ready = 更新已准备就绪。请关闭 DisIsCord 以安装并重启。
 updates-status-worker-stopped = 更新进程已停止。请重试。
 updates-status-preparing = 正在准备重启…
-updates-status-downloading = 正在下载 Serein { $version }…
+updates-status-downloading = 正在下载 DisIsCord { $version }…
 updates-status-rate-limited = 请间隔一分钟再检查更新。
 updates-status-checking = 正在检查更新…
 updates-status-up-to-date = DisIsCord 在此频道已是最新版本。
-updates-status-available-flatpak = Serein { $version } 已可用。请使用 `{ $command }` 或软件中心更新。
-updates-status-available-nix = Serein { $version } 已可用。请通过 Nix 更新。
-updates-status-available-command = Serein { $version } 已可用。请运行 `{ $command }` 更新。
+updates-status-available-flatpak = DisIsCord { $version } 已可用。请使用 `{ $command }` 或软件中心更新。
+updates-status-available-nix = DisIsCord { $version } 已可用。请通过 Nix 更新。
+updates-status-available-command = DisIsCord { $version } 已可用。请运行 `{ $command }` 更新。
 updates-status-available = DisIsCord { $version } 已可用。
 updates-status-failed = 更新失败：{ $detail }
 
@@ -4235,11 +4235,11 @@ updates-update-settings-copy-system-and-client-environment-details-formatted-for
 # Context: update_settings
 updates-update-settings-could-not-load-or-save-update-preferences-changes-may-not = 无法加载或保存更新偏好设置。重启后变更可能不会保留。
 # Context: update_settings
-updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS 运行的是 Serein 的临时副本，而不是“应用程序”文件夹中的副本。请退出 Serein，然后在 Finder 中将原始的 Serein.app（在“下载”文件夹或下载解压的位置）移到“应用程序”文件夹；如果它已经在“应用程序”中，请用 Finder 将其移出再移回。也可以从 Serein 发布页面下载一份新的副本并将其移到“应用程序”文件夹。不要用较旧的下载替换较新的安装。之后从“应用程序”打开 Serein。在 Serein 运行期间移动应用，或用终端命令移动，都没有帮助。
+updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS 运行的是 DisIsCord 的临时副本，而不是“应用程序”文件夹中的副本。请退出 DisIsCord，然后在 Finder 中将原始的 DisIsCord.app（在“下载”文件夹或下载解压的位置）移到“应用程序”文件夹；如果它已经在“应用程序”中，请用 Finder 将其移出再移回。也可以从 DisIsCord 发布页面下载一份新的副本并将其移到“应用程序”文件夹。不要用较旧的下载替换较新的安装。之后从“应用程序”打开 DisIsCord。在 DisIsCord 运行期间移动应用，或用终端命令移动，都没有帮助。
 # Context: update_settings
 updates-update-settings-download-update = 下载更新
 # Context: update_settings
-updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = 在后台下载更新，准备好再重启。关闭此项后 Serein 仍会在启动与定期检查更新。
+updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = 在后台下载更新，准备好再重启。关闭此项后 DisIsCord 仍会在启动与定期检查更新。
 # Context: update_settings
 updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be = 包含最新改动的早期版本。Nightly 可能较不稳定。
 # Context: update_settings
@@ -4265,7 +4265,7 @@ updates-update-settings-release-channel = 发布渠道
 # Context: update_settings
 updates-update-settings-restart-to-update = 重启以更新
 # Context: update_settings
-updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = Serein 是以发行版方式安装的。请在终端中执行此命令更新。
+updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = DisIsCord 是以发行版方式安装的。请在终端中执行此命令更新。
 # Context: update_settings
 updates-update-settings-save-diagnostics = 保存诊断信息
 # Context: update_settings
@@ -4287,7 +4287,7 @@ updates-update-settings-log-warnings = 错误与警告
 # Context: update_settings
 updates-update-settings-open-folder = 打开文件夹
 # Context: update_settings
-updates-update-settings-the-log-folder-could-not-be-written = 无法写入日志文件夹。请检查 Serein 的数据文件夹后重试。
+updates-update-settings-the-log-folder-could-not-be-written = 无法写入日志文件夹。请检查 DisIsCord 的数据文件夹后重试。
 # Context: update_settings
 updates-update-settings-timings-stages-and-failures-in-one-local-file-no-account-channel-or = 耗时、阶段与失败记录在单个本地日志文件中。绝不写入账户、频道、消息与凭据数据，也不会上传任何内容。
 # Context: update_log
@@ -4295,9 +4295,9 @@ updates-update-log-in-this-update = 在此更新中
 # Context: update_settings
 updates-update-settings-update-checks-are-disabled-in-debug-builds = 调试版已禁用更新检查。
 
-updates-helper-exited-with-code = 更新助手在准备就绪前已退出（退出代码 { $code }）。Serein 将保持打开。
-updates-helper-exited = 更新助手在准备就绪前已退出。Serein 将保持打开。
-updates-helper-did-not-start-within-seconds = 更新助手未在 { $seconds } 秒内启动。Serein 将保持打开。
+updates-helper-exited-with-code = 更新助手在准备就绪前已退出（退出代码 { $code }）。DisIsCord 将保持打开。
+updates-helper-exited = 更新助手在准备就绪前已退出。DisIsCord 将保持打开。
+updates-helper-did-not-start-within-seconds = 更新助手未在 { $seconds } 秒内启动。DisIsCord 将保持打开。
 updates-helper-output = 助手输出：{ $output }
 
 ## crates/ui/src/user_menu.rs
@@ -5068,7 +5068,7 @@ app-menu-bring-all-to-front = 前置全部窗口
 # Context: macos_menu_bar
 app-menu-help = 帮助
 # Context: macos_menu_bar
-app-menu-github = GitHub 上的 Serein
+app-menu-github = GitHub 上的 DisIsCord
 # Context: macos_menu_bar
 app-menu-report-issue = 报告问题…
 

@@ -398,7 +398,7 @@ impl MessagingUi {
 		};
 		crate::icons::paint(
 			ui.painter(),
-			crate::icons::Icon::Serein,
+			crate::icons::Icon::DisIsCord,
 			egui::Rect::from_center_size(rect.center(), egui::Vec2::splat(18.0)),
 			color,
 		);
@@ -468,7 +468,7 @@ impl MessagingUi {
 				);
 				crate::icons::paint(
 					ui.painter(),
-					crate::icons::Icon::Serein,
+					crate::icons::Icon::DisIsCord,
 					rect.shrink(9.0),
 					colors.text.lerp_to_gamma(colors.accent_text, lit),
 				);

@@ -15,7 +15,7 @@ ArchitecturesInstallIn64BitMode=x64compatible
 #endif
 DisableProgramGroupPage=yes
 UninstallDisplayIcon={app}\DisIsCord.exe
-SetupIconFile=KaraChat.ico
+SetupIconFile=DisIsCord.ico
 OutputDir=..\..\dist-installer
 OutputBaseFilename=DisIsCord-Setup-{#GetEnv("SETUP_SUFFIX")}
 Compression=lzma2

@@ -4215,21 +4215,21 @@ updates-shows-update-banner-on-top = сверху
 # Host-owned updater status
 updates-not-checked = Проверка обновлений ещё не выполнялась.
 updates-status-channel-not-checked = Проверка обновлений в этом канале ещё не выполнялась.
-updates-status-demo-available = Тестовый предпросмотр: доступен Serein 99.0.0. Сетевой запрос не отправлялся.
+updates-status-demo-available = Тестовый предпросмотр: доступен DisIsCord 99.0.0. Сетевой запрос не отправлялся.
 updates-status-demo-ready = Тестовый предпросмотр: обновление готово к перезапуску. Файлы не скачивались.
 updates-status-demo-restart = Тестовый предпросмотр: перезапуск имитирован. Установка не изменена.
 updates-status-preferences-required = Загрузите параметры обновления или выберите настройки, чтобы включить проверку.
 updates-status-downloaded = Обновление скачано и проверено. Перезапустите приложение, когда вам будет удобно.
-updates-status-ready = Обновление готово. Закройте Serein для установки и перезапуска.
+updates-status-ready = Обновление готово. Закройте DisIsCord для установки и перезапуска.
 updates-status-worker-stopped = Процесс обновления остановился. Попробуйте снова.
 updates-status-preparing = Подготовка к перезапуску…
-updates-status-downloading = Загрузка Serein { $version }…
+updates-status-downloading = Загрузка DisIsCord { $version }…
 updates-status-rate-limited = Подождите минуту между проверками обновлений.
 updates-status-checking = Проверка обновлений…
 updates-status-up-to-date = В этом канале установлена актуальная версия DisIsCord.
-updates-status-available-flatpak = Доступен Serein { $version }. Обновите с помощью `{ $command }` или центра приложений.
-updates-status-available-nix = Доступен Serein { $version }. Обновите его через Nix.
-updates-status-available-command = Доступен Serein { $version }. Для обновления выполните `{ $command }`.
+updates-status-available-flatpak = Доступен DisIsCord { $version }. Обновите с помощью `{ $command }` или центра приложений.
+updates-status-available-nix = Доступен DisIsCord { $version }. Обновите его через Nix.
+updates-status-available-command = Доступен DisIsCord { $version }. Для обновления выполните `{ $command }`.
 updates-status-available = Доступен DisIsCord { $version }.
 updates-status-failed = Не удалось обновить приложение: { $detail }
 
@@ -4256,11 +4256,11 @@ updates-update-settings-copy-system-and-client-environment-details-formatted-for
 # Context: update_settings
 updates-update-settings-could-not-load-or-save-update-preferences-changes-may-not = Не удалось загрузить или сохранить настройки обновлений. Изменения могут не сохраниться после перезапуска.
 # Context: update_settings
-updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS запускает временную копию Serein, а не копию в папке «Программы». Закройте Serein, затем в Finder переместите оригинальный Serein.app (из папки «Загрузки» или из места, куда был распакован загруженный файл) в папку «Программы» или переместите его наружу и обратно, если он уже в «Программах»; также можно скачать свежую копию со страницы релизов Serein и переместить её в папку «Программы». Не заменяйте более новую установку более старой загрузкой. После этого откройте Serein из папки «Программы». Перемещение приложения во время работы Serein или командами Терминала не помогает.
+updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS запускает временную копию DisIsCord, а не копию в папке «Программы». Закройте DisIsCord, затем в Finder переместите оригинальный DisIsCord.app (из папки «Загрузки» или из места, куда был распакован загруженный файл) в папку «Программы» или переместите его наружу и обратно, если он уже в «Программах»; также можно скачать свежую копию со страницы релизов DisIsCord и переместить её в папку «Программы». Не заменяйте более новую установку более старой загрузкой. После этого откройте DisIsCord из папки «Программы». Перемещение приложения во время работы DisIsCord или командами Терминала не помогает.
 # Context: update_settings
 updates-update-settings-download-update = Скачать обновление
 # Context: update_settings
-updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Скачивать обновления в фоне и перезапускаться, когда вам удобно. Если выключено, Serein всё равно проверяет обновления при запуске и периодически.
+updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Скачивать обновления в фоне и перезапускаться, когда вам удобно. Если выключено, DisIsCord всё равно проверяет обновления при запуске и периодически.
 # Context: update_settings
 updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be = Ранние сборки с самыми свежими изменениями. Ночные сборки могут быть менее стабильными.
 # Context: update_settings
@@ -4286,7 +4286,7 @@ updates-update-settings-release-channel = Канал выпусков
 # Context: update_settings
 updates-update-settings-restart-to-update = Перезапустить для обновления
 # Context: update_settings
-updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = Serein установлен через ваш дистрибутив. Чтобы обновить его, выполните эту команду в терминале.
+updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = DisIsCord установлен через ваш дистрибутив. Чтобы обновить его, выполните эту команду в терминале.
 # Context: update_settings
 updates-update-settings-save-diagnostics = Сохранить диагностику
 # Context: update_settings
@@ -4308,7 +4308,7 @@ updates-update-settings-log-warnings = Ошибки и предупрежден�
 # Context: update_settings
 updates-update-settings-open-folder = Открыть папку
 # Context: update_settings
-updates-update-settings-the-log-folder-could-not-be-written = Не удалось записать в папку журнала. Проверьте папку данных Serein и повторите попытку.
+updates-update-settings-the-log-folder-could-not-be-written = Не удалось записать в папку журнала. Проверьте папку данных DisIsCord и повторите попытку.
 # Context: update_settings
 updates-update-settings-timings-stages-and-failures-in-one-local-file-no-account-channel-or = Тайминги, этапы и сбои в одном локальном файле журнала. Данные аккаунта, каналов, сообщений и учётные данные не записываются, и ничего не отправляется.
 # Context: update_log
@@ -4316,9 +4316,9 @@ updates-update-log-in-this-update = В этом обновлении
 # Context: update_settings
 updates-update-settings-update-checks-are-disabled-in-debug-builds = Проверки обновлений отключены в отладочных сборках.
 
-updates-helper-exited-with-code = Помощник обновления завершился до готовности (код выхода { $code }). Serein останется открытым.
-updates-helper-exited = Помощник обновления завершился до готовности. Serein останется открытым.
-updates-helper-did-not-start-within-seconds = Помощник обновления не запустился за { $seconds } секунд. Serein останется открытым.
+updates-helper-exited-with-code = Помощник обновления завершился до готовности (код выхода { $code }). DisIsCord останется открытым.
+updates-helper-exited = Помощник обновления завершился до готовности. DisIsCord останется открытым.
+updates-helper-did-not-start-within-seconds = Помощник обновления не запустился за { $seconds } секунд. DisIsCord останется открытым.
 updates-helper-output = Вывод помощника: { $output }
 
 ## crates/ui/src/user_menu.rs
@@ -5093,7 +5093,7 @@ app-menu-bring-all-to-front = Все окна — на передний план
 # Context: macos_menu_bar
 app-menu-help = Справка
 # Context: macos_menu_bar
-app-menu-github = Serein на GitHub
+app-menu-github = DisIsCord на GitHub
 # Context: macos_menu_bar
 app-menu-report-issue = Сообщить о проблеме…
 

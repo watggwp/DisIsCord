@@ -4168,21 +4168,21 @@ updates-shows-update-banner-on-top = üstte
 # Host-owned updater status
 updates-not-checked = Henüz güncelleme denetlenmedi.
 updates-status-channel-not-checked = Bu kanalda henüz güncelleme denetlenmedi.
-updates-status-demo-available = Test önizlemesi: Serein 99.0.0 mevcut. Ağ isteği gönderilmedi.
+updates-status-demo-available = Test önizlemesi: DisIsCord 99.0.0 mevcut. Ağ isteği gönderilmedi.
 updates-status-demo-ready = Test önizlemesi: güncelleme yeniden başlatmaya hazır. Hiçbir dosya indirilmedi.
 updates-status-demo-restart = Test önizlemesi: yeniden başlatma simüle edildi. Kurulum değiştirilmedi.
 updates-status-preferences-required = Denetimi etkinleştirmek için güncelleme tercihlerini yükleyin veya güncelleme ayarlarını seçin.
 updates-status-downloaded = Güncelleme indirildi ve doğrulandı. Hazır olduğunuzda yeniden başlatın.
-updates-status-ready = Güncelleme hazır. Yüklemek ve yeniden başlatmak için Serein’i kapatın.
+updates-status-ready = Güncelleme hazır. Yüklemek ve yeniden başlatmak için DisIsCord’i kapatın.
 updates-status-worker-stopped = Güncelleme işlemi durdu. Lütfen tekrar deneyin.
 updates-status-preparing = Yeniden başlatma hazırlanıyor…
-updates-status-downloading = Serein { $version } indiriliyor…
+updates-status-downloading = DisIsCord { $version } indiriliyor…
 updates-status-rate-limited = Güncelleme denetimleri arasında bir dakika bekleyin.
 updates-status-checking = Güncellemeler denetleniyor…
 updates-status-up-to-date = DisIsCord bu kanalda güncel.
-updates-status-available-flatpak = Serein { $version } mevcut. `{ $command }` veya yazılım merkezinizle güncelleyin.
-updates-status-available-nix = Serein { $version } mevcut. Nix aracılığıyla güncelleyin.
-updates-status-available-command = Serein { $version } mevcut. Güncellemek için `{ $command }` komutunu çalıştırın.
+updates-status-available-flatpak = DisIsCord { $version } mevcut. `{ $command }` veya yazılım merkezinizle güncelleyin.
+updates-status-available-nix = DisIsCord { $version } mevcut. Nix aracılığıyla güncelleyin.
+updates-status-available-command = DisIsCord { $version } mevcut. Güncellemek için `{ $command }` komutunu çalıştırın.
 updates-status-available = DisIsCord { $version } mevcut.
 updates-status-failed = Güncelleme başarısız oldu: { $detail }
 
@@ -4209,11 +4209,11 @@ updates-update-settings-copy-system-and-client-environment-details-formatted-for
 # Context: update_settings
 updates-update-settings-could-not-load-or-save-update-preferences-changes-may-not = Güncelleme tercihleri ​​yüklenemedi veya kaydedilemedi. Değişiklikler yeniden başlatmadan sağ çıkamayabilir.
 # Context: update_settings
-updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS, Uygulamalar klasöründeki kopya yerine Serein’in geçici bir kopyasını çalıştırıyor. Serein’den çıkın, ardından Finder’da özgün Serein.app’i (İndirilenler’de veya indirilenin açıldığı yerde) Uygulamalar’a taşıyın; zaten Uygulamalar’daysa dışarı ve tekrar içeri taşıyın. Ayrıca Serein sürüm sayfasından yeni bir kopya indirip Uygulamalar’a taşıyabilirsiniz. Yeni bir kurulumu daha eski bir indirmeyle değiştirmeyin. Sonrasında Serein’i Uygulamalar’dan açın. Serein çalışırken uygulamayı taşımak ya da Terminal komutlarıyla taşımak işe yaramaz.
+updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS, Uygulamalar klasöründeki kopya yerine DisIsCord’in geçici bir kopyasını çalıştırıyor. DisIsCord’den çıkın, ardından Finder’da özgün DisIsCord.app’i (İndirilenler’de veya indirilenin açıldığı yerde) Uygulamalar’a taşıyın; zaten Uygulamalar’daysa dışarı ve tekrar içeri taşıyın. Ayrıca DisIsCord sürüm sayfasından yeni bir kopya indirip Uygulamalar’a taşıyabilirsiniz. Yeni bir kurulumu daha eski bir indirmeyle değiştirmeyin. Sonrasında DisIsCord’i Uygulamalar’dan açın. DisIsCord çalışırken uygulamayı taşımak ya da Terminal komutlarıyla taşımak işe yaramaz.
 # Context: update_settings
 updates-update-settings-download-update = Güncellemeyi indir
 # Context: update_settings
-updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Güncellemeleri arka planda indirin. Hazır olduğunuzda yeniden başlayın. Serein hala başlangıçta ve bu kapalı olduğunda periyodik olarak kontrol ediyor.
+updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Güncellemeleri arka planda indirin. Hazır olduğunuzda yeniden başlayın. DisIsCord hala başlangıçta ve bu kapalı olduğunda periyodik olarak kontrol ediyor.
 # Context: update_settings
 updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be = En yeni değişikliklerle erken sürümler. Gecelik sürümler daha az güvenilir olabilir.
 # Context: update_settings
@@ -4239,7 +4239,7 @@ updates-update-settings-release-channel = Yayın kanalı
 # Context: update_settings
 updates-update-settings-restart-to-update = Güncellemek için yeniden başlatın
 # Context: update_settings
-updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = Serein dağıtımınız aracılığıyla kuruldu. Güncellemek için bunu bir terminalde çalıştırın.
+updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = DisIsCord dağıtımınız aracılığıyla kuruldu. Güncellemek için bunu bir terminalde çalıştırın.
 # Context: update_settings
 updates-update-settings-save-diagnostics = Tanılamayı kaydet
 # Context: update_settings
@@ -4261,7 +4261,7 @@ updates-update-settings-log-warnings = Hatalar ve uyarılar
 # Context: update_settings
 updates-update-settings-open-folder = Klasörü aç
 # Context: update_settings
-updates-update-settings-the-log-folder-could-not-be-written = Günlük klasörü yazılamadı. Serein'in veri klasörünü denetleyip yeniden deneyin.
+updates-update-settings-the-log-folder-could-not-be-written = Günlük klasörü yazılamadı. DisIsCord'in veri klasörünü denetleyip yeniden deneyin.
 # Context: update_settings
 updates-update-settings-timings-stages-and-failures-in-one-local-file-no-account-channel-or = Süreler, aşamalar ve hatalar tek bir yerel günlük dosyasında. Hesap, kanal, mesaj ve kimlik bilgileri asla yazılmaz ve hiçbir şey yüklenmez.
 # Context: update_log
@@ -4269,9 +4269,9 @@ updates-update-log-in-this-update = Bu güncellemede
 # Context: update_settings
 updates-update-settings-update-checks-are-disabled-in-debug-builds = Hata ayıklama yapılarında güncelleme kontrolleri devre dışı bırakılır.
 
-updates-helper-exited-with-code = Güncelleme yardımcısı hazır olmadan çıktı (çıkış kodu { $code }). Serein açık kalacak.
-updates-helper-exited = Güncelleme yardımcısı hazır olmadan çıktı. Serein açık kalacak.
-updates-helper-did-not-start-within-seconds = Güncelleme yardımcısı { $seconds } saniye içinde başlamadı. Serein açık kalacak.
+updates-helper-exited-with-code = Güncelleme yardımcısı hazır olmadan çıktı (çıkış kodu { $code }). DisIsCord açık kalacak.
+updates-helper-exited = Güncelleme yardımcısı hazır olmadan çıktı. DisIsCord açık kalacak.
+updates-helper-did-not-start-within-seconds = Güncelleme yardımcısı { $seconds } saniye içinde başlamadı. DisIsCord açık kalacak.
 updates-helper-output = Yardımcı çıktısı: { $output }
 
 ## crates/ui/src/user_menu.rs
@@ -5044,7 +5044,7 @@ app-menu-bring-all-to-front = Tümünü Öne Getir
 # Context: macos_menu_bar
 app-menu-help = Yardım
 # Context: macos_menu_bar
-app-menu-github = GitHub'da Serein
+app-menu-github = GitHub'da DisIsCord
 # Context: macos_menu_bar
 app-menu-report-issue = Sorun Bildir…
 

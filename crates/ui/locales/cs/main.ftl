@@ -4197,21 +4197,21 @@ updates-shows-update-banner-on-top = nahoře
 # Host-owned updater status
 updates-not-checked = Aktualizace zatím nebyly zkontrolovány.
 updates-status-channel-not-checked = Aktualizace v tomto kanálu zatím nebyly zkontrolovány.
-updates-status-demo-available = Zkušební náhled: Serein 99.0.0 je k dispozici. Nebyl odeslán žádný síťový požadavek.
+updates-status-demo-available = Zkušební náhled: DisIsCord 99.0.0 je k dispozici. Nebyl odeslán žádný síťový požadavek.
 updates-status-demo-ready = Zkušební náhled: aktualizace je připravena k restartu. Nebyly staženy žádné soubory.
 updates-status-demo-restart = Zkušební náhled: restart byl simulován. Instalace se nezměnila.
 updates-status-preferences-required = Načtěte předvolby aktualizací nebo zvolte nastavení aktualizací, abyste povolili kontrolu.
 updates-status-downloaded = Aktualizace byla stažena a ověřena. Restartujte, až vám to bude vyhovovat.
-updates-status-ready = Aktualizace je připravena. Ukončete Serein a nainstalujte ji restartem.
+updates-status-ready = Aktualizace je připravena. Ukončete DisIsCord a nainstalujte ji restartem.
 updates-status-worker-stopped = Proces aktualizace se zastavil. Zkuste to znovu.
 updates-status-preparing = Příprava na restart…
-updates-status-downloading = Stahování Sereinu { $version }…
+updates-status-downloading = Stahování DisIsCord { $version }…
 updates-status-rate-limited = Mezi kontrolami aktualizací počkejte jednu minutu.
 updates-status-checking = Kontrola aktualizací…
 updates-status-up-to-date = DisIsCord je v tomto kanálu aktuální.
-updates-status-available-flatpak = Serein { $version } je k dispozici. Aktualizujte příkazem `{ $command }` nebo pomocí správce softwaru.
-updates-status-available-nix = Serein { $version } je k dispozici. Aktualizujte jej pomocí Nixu.
-updates-status-available-command = Serein { $version } je k dispozici. Aktualizujte příkazem `{ $command }`.
+updates-status-available-flatpak = DisIsCord { $version } je k dispozici. Aktualizujte příkazem `{ $command }` nebo pomocí správce softwaru.
+updates-status-available-nix = DisIsCord { $version } je k dispozici. Aktualizujte jej pomocí Nixu.
+updates-status-available-command = DisIsCord { $version } je k dispozici. Aktualizujte příkazem `{ $command }`.
 updates-status-available = DisIsCord { $version } je k dispozici.
 updates-status-failed = Aktualizace selhala: { $detail }
 
@@ -4238,11 +4238,11 @@ updates-update-settings-copy-system-and-client-environment-details-formatted-for
 # Context: update_settings
 updates-update-settings-could-not-load-or-save-update-preferences-changes-may-not = Nelze načíst nebo uložit předvolby aktualizace. Změny nemusí přežít restart.
 # Context: update_settings
-updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS spouští dočasnou kopii Sereinu, ne tu ve složce Aplikace. Ukončete Serein a pak ve Finderu přesuňte původní Serein.app (ze složky Stažené položky nebo odkud byl archiv rozbalen) do složky Aplikace, případně ji ve Finderu přeneste ven a zpět, pokud už ve složce Aplikace je; můžete si také stáhnout čerstvou kopii ze stránky vydání Sereinu a přesunout ji do složky Aplikace. Novější instalaci nenahrazujte starším staženým souborem. Poté otevřete Serein ze složky Aplikace. Přesunutí aplikace za běhu Sereinu nebo příkazy v Terminálu nepomůže.
+updates-update-settings-macos-is-running-a-temporary-copy-of-serein-not-the-copy-in-your-applications-folder-quit-serein-then-in-finder-drag-the-original-serein-app-in-downloads-or-wherever-the-download-was-unpacked-into-applications-replacing-the-copy-there-if-asked-and-open-serein-from-applications-moving-the-app-while-serein-is-running-or-with-terminal-commands = macOS spouští dočasnou kopii DisIsCord, ne tu ve složce Aplikace. Ukončete DisIsCord a pak ve Finderu přesuňte původní DisIsCord.app (ze složky Stažené položky nebo odkud byl archiv rozbalen) do složky Aplikace, případně ji ve Finderu přeneste ven a zpět, pokud už ve složce Aplikace je; můžete si také stáhnout čerstvou kopii ze stránky vydání DisIsCord a přesunout ji do složky Aplikace. Novější instalaci nenahrazujte starším staženým souborem. Poté otevřete DisIsCord ze složky Aplikace. Přesunutí aplikace za běhu DisIsCord nebo příkazy v Terminálu nepomůže.
 # Context: update_settings
 updates-update-settings-download-update = Stáhnout aktualizaci
 # Context: update_settings
-updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Stahujte aktualizace na pozadí. Restartujte, až budete připraveni. Serein stále kontroluje při spuštění a pravidelně, když je vypnutý.
+updates-update-settings-download-updates-in-the-background-restart-when-you-are-ready = Stahujte aktualizace na pozadí. Restartujte, až budete připraveni. DisIsCord stále kontroluje při spuštění a pravidelně, když je vypnutý.
 # Context: update_settings
 updates-update-settings-early-builds-with-the-newest-changes-nightly-releases-can-be = Brzy staví s nejnovějšími změnami. Noční vydání může být méně spolehlivé.
 # Context: update_settings
@@ -4268,7 +4268,7 @@ updates-update-settings-release-channel = Uvolněte kanál
 # Context: update_settings
 updates-update-settings-restart-to-update = Pro aktualizaci restartujte
 # Context: update_settings
-updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = Serein byl nainstalován prostřednictvím vaší distribuce. Spusťte to v terminálu pro aktualizaci.
+updates-update-settings-serein-was-installed-via-your-distribution-run-this-in-a = DisIsCord byl nainstalován prostřednictvím vaší distribuce. Spusťte to v terminálu pro aktualizaci.
 # Context: update_settings
 updates-update-settings-save-diagnostics = Uložit diagnostiku
 # Context: update_settings
@@ -4290,7 +4290,7 @@ updates-update-settings-log-warnings = Chyby a varování
 # Context: update_settings
 updates-update-settings-open-folder = Otevřít složku
 # Context: update_settings
-updates-update-settings-the-log-folder-could-not-be-written = Složku protokolu se nepodařilo zapsat. Zkontrolujte složku dat Serein a zkuste to znovu.
+updates-update-settings-the-log-folder-could-not-be-written = Složku protokolu se nepodařilo zapsat. Zkontrolujte složku dat DisIsCord a zkuste to znovu.
 # Context: update_settings
 updates-update-settings-timings-stages-and-failures-in-one-local-file-no-account-channel-or = Časy, fáze a selhání v jednom místním souboru protokolu. Údaje o účtu, kanálech, zprávách a přihlašovací údaje se nikdy nezapisují a nic se neodesílá.
 # Context: update_log
@@ -4298,9 +4298,9 @@ updates-update-log-in-this-update = V této aktualizaci
 # Context: update_settings
 updates-update-settings-update-checks-are-disabled-in-debug-builds = Kontroly aktualizací jsou v ladicích sestaveních zakázány.
 
-updates-helper-exited-with-code = Pomocný program aktualizace skončil před připraveností (kód ukončení { $code }). Serein zůstane otevřený.
-updates-helper-exited = Pomocný program aktualizace skončil před připraveností. Serein zůstane otevřený.
-updates-helper-did-not-start-within-seconds = Pomocný program aktualizace se nespustil do { $seconds } sekund. Serein zůstane otevřený.
+updates-helper-exited-with-code = Pomocný program aktualizace skončil před připraveností (kód ukončení { $code }). DisIsCord zůstane otevřený.
+updates-helper-exited = Pomocný program aktualizace skončil před připraveností. DisIsCord zůstane otevřený.
+updates-helper-did-not-start-within-seconds = Pomocný program aktualizace se nespustil do { $seconds } sekund. DisIsCord zůstane otevřený.
 updates-helper-output = Výstup pomocného programu: { $output }
 
 ## crates/ui/src/user_menu.rs
@@ -5074,7 +5074,7 @@ app-menu-bring-all-to-front = Převést vše do popředí
 # Context: macos_menu_bar
 app-menu-help = Nápověda
 # Context: macos_menu_bar
-app-menu-github = Serein na GitHubu
+app-menu-github = DisIsCord na GitHubu
 # Context: macos_menu_bar
 app-menu-report-issue = Nahlásit problém…
 

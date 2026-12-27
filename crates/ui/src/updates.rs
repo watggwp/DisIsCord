@@ -425,7 +425,7 @@ impl MessagingUi {
 					.rect_filled(badge, 12, colors.accent.gamma_multiply(0.16));
 				crate::icons::paint(
 					ui.painter(),
-					crate::icons::Icon::Serein,
+					crate::icons::Icon::DisIsCord,
 					badge.shrink(10.0),
 					colors.accent,
 				);
@@ -825,7 +825,7 @@ impl MessagingUi {
 			let title = if entry.version == self.build.version {
 				crate::i18n::translate("updates-update-log-in-this-update")
 			} else {
-				format!("Serein {}", entry.version)
+				format!("DisIsCord {}", entry.version)
 			};
 			let mut state = egui::collapsing_header::CollapsingState::load_with_default_open(
 				ui.ctx(),
@@ -1092,7 +1092,7 @@ mod tests {
 		assert!(!text.iter().any(|(label, _)| label == "notes for 2.0.0"));
 		let second = text
 			.iter()
-			.find(|(label, _)| label == "Serein 2.0.0")
+			.find(|(label, _)| label == "DisIsCord 2.0.0")
 			.map(|(_, rect)| rect.center())
 			.expect("second entry title");
 		let click = |ctx: &egui::Context, view: &mut MessagingUi, state: &mut State, pos| {

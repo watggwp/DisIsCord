@@ -161,11 +161,11 @@ fn install_macos(exe: PathBuf) -> Result<PathBuf, String> {
 		Some(app.to_owned())
 	}
 	let running = bundle_of(&exe).ok_or(
-		"Run the installed Serein.app to install updates; source builds cannot replace themselves.",
+		"Run the installed DisIsCord.app to install updates; source builds cannot replace themselves.",
 	)?;
 	if platform::translocation::on_disk_image(&running) {
 		return Err(
-			"Move Serein to Applications or another writable folder before updating.".into(),
+			"Move DisIsCord to Applications or another writable folder before updating.".into(),
 		);
 	}
 	if running
@@ -201,7 +201,7 @@ fn installation() -> Result<PathBuf, String> {
 				);
 			}
 			return Err(
-				"Use your package manager to update Serein, or run a release AppImage.".into(),
+				"Use your package manager to update DisIsCord, or run a release AppImage.".into(),
 			);
 		}
 		let appdir = PathBuf::from(std::env::var_os("APPDIR").ok_or("Missing AppImage mount.")?);
@@ -210,7 +210,7 @@ fn installation() -> Result<PathBuf, String> {
 			.as_ref()
 			!= Some(&exe)
 		{
-			return Err("Run Serein from its AppImage to install updates.".into());
+			return Err("Run DisIsCord from its AppImage to install updates.".into());
 		}
 		let image = PathBuf::from(std::env::var_os("APPIMAGE").ok_or("Missing AppImage path.")?);
 		let image = fs::canonicalize(image).map_err(|_| "Cannot locate the installed AppImage.")?;
@@ -244,13 +244,13 @@ fn installation() -> Result<PathBuf, String> {
 			|| !root.join("THIRD_PARTY_NOTICES.md").is_file()
 			|| !root.join("LICENSE-MIT").is_file()
 		{
-			return Err("Run Serein from an extracted release package to install updates; source builds cannot replace themselves.".into());
+			return Err("Run DisIsCord from an extracted release package to install updates; source builds cannot replace themselves.".into());
 		}
 		Ok(root.to_owned())
 	}
 	#[cfg(not(any(target_os = "macos", windows)))]
 	{
-		Err("Use your package manager to update Serein on Linux.".into())
+		Err("Use your package manager to update DisIsCord on Linux.".into())
 	}
 }
 
@@ -275,7 +275,7 @@ pub(super) fn create_stage() -> Result<Staged, String> {
 		.open(&lock_path)
 		.map_err(|_| "The installation folder is not writable.".to_owned())?;
 	lock.try_lock()
-		.map_err(|_| "Another Serein instance is preparing update storage.".to_owned())?;
+		.map_err(|_| "Another DisIsCord instance is preparing update storage.".to_owned())?;
 	// One bounded staging directory per installation; discard leftovers only after their owner exits.
 	let mut count = 0;
 	for entry in
@@ -283,7 +283,7 @@ pub(super) fn create_stage() -> Result<Staged, String> {
 	{
 		count += 1;
 		if count > 16_384 {
-			return Err("The installation folder contains too many entries. Move Serein into its own folder.".into());
+			return Err("The installation folder contains too many entries. Move DisIsCord into its own folder.".into());
 		}
 		let entry = entry.map_err(|_| "Cannot inspect update storage.".to_owned())?;
 		let name = entry.file_name();
@@ -309,7 +309,7 @@ pub(super) fn create_stage() -> Result<Staged, String> {
 			.is_some_and(process_alive);
 		if helper_alive || (pid != std::process::id() && process_alive(pid)) {
 			return Err(
-				"Another Serein instance is preparing an update. Close it and try again.".into(),
+				"Another DisIsCord instance is preparing an update. Close it and try again.".into(),
 			);
 		}
 		if fs::read(entry.path().join("owner")).ok().as_deref() != Some(b"serein-updater-v1") {
@@ -346,7 +346,7 @@ pub(super) fn create_stage() -> Result<Staged, String> {
 		use std::os::unix::fs::DirBuilderExt;
 		builder.mode(0o700);
 	}
-	builder.create(&directory).map_err(|_| "The installation folder is not writable. Move Serein to a writable folder and try again.".to_owned())?;
+	builder.create(&directory).map_err(|_| "The installation folder is not writable. Move DisIsCord to a writable folder and try again.".to_owned())?;
 	fs::write(directory.join("owner"), b"serein-updater-v1")
 		.map_err(|_| "Cannot mark update storage ownership.".to_owned())?;
 	Ok(Staged {
@@ -767,7 +767,7 @@ pub(super) fn unpack(
 			.join("Serein.app/Contents/MacOS/serein")
 			.is_file()
 		{
-			return Err("The update does not contain Serein.app.".into());
+			return Err("The update does not contain DisIsCord.app.".into());
 		}
 		verify_mac(&destination.join("Serein.app"), installed)?;
 	} else if !destination.join("DisIsCord.exe").is_file()
@@ -808,7 +808,7 @@ fn verify_mac(candidate: &Path, installed: &Path) -> Result<(), String> {
 			.lines()
 			.find_map(|line| line.strip_prefix("TeamIdentifier="))
 			.filter(|team| team.len() == 10 && team.bytes().all(|b| b.is_ascii_alphanumeric()))
-			.ok_or("In-app installation requires a Developer ID signed release of Serein.")?;
+			.ok_or("In-app installation requires a Developer ID signed release of DisIsCord.")?;
 		let identifier = text
 			.lines()
 			.find_map(|line| line.strip_prefix("Identifier="))
@@ -818,7 +818,7 @@ fn verify_mac(candidate: &Path, installed: &Path) -> Result<(), String> {
 	let old = identity(installed)?;
 	let new = identity(candidate)?;
 	if old != new || new.1 != "cz.viceverse.serein" {
-		return Err("The update was not signed by this Serein publisher.".into());
+		return Err("The update was not signed by this DisIsCord publisher.".into());
 	}
 	let status = Command::new("/usr/sbin/spctl")
 		.args(["--assess", "--type", "execute"])
@@ -1109,7 +1109,7 @@ pub(super) fn prepare_restart(
 		}
 		#[cfg(not(windows))]
 		{
-			Err("The update helper did not start. Serein will remain open.".into())
+			Err("The update helper did not start. DisIsCord will remain open.".into())
 		}
 	}
 }
@@ -1385,15 +1385,15 @@ mod tests {
 		assert!(tail.len() <= usize::try_from(super::MAX_HELPER_LOG_TAIL).unwrap());
 		let message = super::helper_failure_message(Some(1), None, &tail);
 		assert!(message.starts_with(
-			"The update helper exited before it was ready (exit code \u{2068}1\u{2069}). Serein will remain open. Helper output: \u{2068}"
+			"The update helper exited before it was ready (exit code \u{2068}1\u{2069}). DisIsCord will remain open. Helper output: \u{2068}"
 		));
 		assert_eq!(
 			super::helper_failure_message(None, None, ""),
-			"The update helper exited before it was ready. Serein will remain open."
+			"The update helper exited before it was ready. DisIsCord will remain open."
 		);
 		assert_eq!(
 			super::helper_failure_message(None, Some(60), ""),
-			"The update helper did not start within \u{2068}60\u{2069} seconds. Serein will remain open."
+			"The update helper did not start within \u{2068}60\u{2069} seconds. DisIsCord will remain open."
 		);
 		let _ = std::fs::remove_file(&path);
 	}

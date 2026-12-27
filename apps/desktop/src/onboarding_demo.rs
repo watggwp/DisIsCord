@@ -48,7 +48,7 @@ fn form(state: &State, guild: Id) -> Form {
 	Form {
 		verification: Some(Verification {
 			version: None,
-			description: Some("A calm synthetic workspace for trying Serein offline.".into()),
+			description: Some("A calm synthetic workspace for trying DisIsCord offline.".into()),
 			fields: vec![Field {
 				kind: FieldKind::Terms,
 				wire_kind: "TERMS".into(),
@@ -156,7 +156,7 @@ fn guide(state: &State, guild: Id) -> Guide {
 		author_id: state.user.as_ref().map(|user| user.id),
 		profile: Some(model::GuildTagProfile {
 			guild,
-			name: "Serein Workspace".into(),
+			name: "DisIsCord Workspace".into(),
 			icon: None,
 			brand_color: Some(0x245ae8),
 			description: "A synthetic workspace for friends, games and conversation.".into(),
