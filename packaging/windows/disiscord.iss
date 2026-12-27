@@ -29,7 +29,11 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 [Files]
 Source: "..\..\portable\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs; Excludes: "SHA256SUMS.txt"
 
+[Tasks]
+Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"
+
 [Icons]
+Name: "{userdesktop}\DisIsCord"; Filename: "{app}\DisIsCord.exe"; Tasks: desktopicon
 Name: "{userprograms}\DisIsCord"; Filename: "{app}\DisIsCord.exe"
 
 [Run]

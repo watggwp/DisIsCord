@@ -56,7 +56,15 @@ jobs:
       - name: Check the offline theme editor
         run: node KaraChat/check-studio.cjs
       - name: Build the native client
-        run: cargo build --locked --release --target $env:BUILD_TARGET -p serein --bin serein
+        shell: pwsh
+        run: |
+          cargo build --locked --release --target $env:BUILD_TARGET -p serein --bin serein 2>&1 | Tee-Object build.log
+          exit $LASTEXITCODE
+      - uses: actions/upload-artifact@v7.0.2
+        if: failure()
+        with:
+          name: diagnostics-Windows-${{ matrix.arch }}
+          path: build.log
       - name: Prepare portable Windows files
         shell: pwsh
         run: |
@@ -87,8 +95,14 @@ jobs:
           & $compiler packaging/windows/disiscord.iss
           if ($LASTEXITCODE) { throw "Installer compilation failed" }
           $target = Join-Path $env:RUNNER_TEMP DisIsCord-test
-          $setup = Start-Process dist-installer/DisIsCord-Setup-$env:SETUP_SUFFIX.exe -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR=`"$target`"" -Wait -PassThru
+          $setup = Start-Process dist-installer/DisIsCord-Setup-$env:SETUP_SUFFIX.exe -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /TASKS=desktopicon /DIR=`"$target`"" -Wait -PassThru
           if ($setup.ExitCode) { throw "Silent installation failed" }
+          $shortcut = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'DisIsCord.lnk'
+          if (!(Test-Path -LiteralPath $shortcut)) { throw "Desktop shortcut was not created" }
+          $shell = New-Object -ComObject WScript.Shell
+          if ($shell.CreateShortcut($shortcut).TargetPath -ne (Join-Path $target DisIsCord.exe)) {
+            throw "Desktop shortcut points to the wrong executable"
+          }
           foreach ($name in 'DisIsCord.exe','LICENSE-MIT','THIRD_PARTY_NOTICES.md') {
             if ((Get-FileHash "$target/$name").Hash -ne (Get-FileHash "portable/$name").Hash) { throw "Invalid installed file $name" }
           }
@@ -143,6 +157,11 @@ jobs:
           hdiutil create -srcfolder disk-image -volname DisIsCord -format UDZO "DisIsCord-macOS-${{ matrix.arch }}.dmg"
           hdiutil verify DisIsCord-*.dmg
       - uses: actions/upload-artifact@v7.0.2
+        if: failure()
+        with:
+          name: diagnostics-macOS-${{ matrix.arch }}
+          path: build.log
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: release-macOS-${{ matrix.arch }}
           path: DisIsCord-*.dmg
@@ -165,9 +184,15 @@ jobs:
         if: matrix.arch == 'armhf'
       - name: Build Debian package for target ABI
         run: |
+          set -o pipefail
           docker run --rm --platform "${{ matrix.platform }}" -v "$PWD:/src" -w /src \
             -e DISISCORD_VERSION=1.0.${{ github.run_number }} -e EXPECTED_ARCH=${{ matrix.arch }} \
-            debian:bookworm bash packaging/linux/disiscord-deb.sh
+            debian:bookworm bash packaging/linux/disiscord-deb.sh 2>&1 | tee build.log
+      - uses: actions/upload-artifact@v7.0.2
+        if: failure()
+        with:
+          name: diagnostics-Linux-${{ matrix.arch }}
+          path: build.log
       - uses: actions/upload-artifact@v7.0.2
         with:
           name: release-Linux-${{ matrix.arch }}
